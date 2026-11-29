@@ -5,13 +5,14 @@ description: The rules that decide whether a Local Services Ads lead is billable
 resource: https://support.google.com/localservices/answer/7195435
 publisher: Google (Local Services Help)
 published: living document (no effective date or changelog entry published)
-accessed: 2026-10-25
+accessed: 2026-11-29
 confidence: high
 scope: Covers which contacts count as valid billable leads under Local Services Ads, how the 20-second missed-call rule interacts with IVR menus and voicemail, the four per-lead charge statuses, the 30-day reassessment window that can produce automatic credits, and the 15-day rule against re-charging the same customer. Records the documented regional and vertical carve-outs. Does not cover pricing levels, bidding economics, ranking or ad-position mechanics, and makes no claim about visibility effects. Lead credit availability is stated by Google as unavailable in EEA countries and, for lead credits and call recordings, unavailable for tax specialists and health-care verticals.
 tags: [reference, lsa, local-services-ads, billing, gbp, policy]
 generated: { by: iris/2026-W43, at: 2026-10-25T00:00:00Z }
+verified:  { by: iris/2026-W48, at: 2026-11-29T00:00:00Z }
 status: draft
-stale_after: 2026-11-25
+stale_after: 2027-03-01
 sources:
   - id: google-lsa-how-leads-work
     resource: https://support.google.com/localservices/answer/7195435
@@ -110,6 +111,8 @@ The page is a living help document with **no effective date and no changelog ent
 The archived snapshot is a real render of the page (it contains the page heading and the opening "you pay for valid leads" text), so the absence is a content absence, not a failed retrieval.
 
 **Bracket:** the charging mechanics were absent on 2026-02-25 and present on 2026-10-25. No intermediate snapshot was checked, so the change is bounded to that window and precisely dated by neither Google nor this page.
+
+Re-checked on **2026-11-29**: every quoted rule above is unchanged at the live source — the valid-lead list, the 20-second missed-call rule and both of its narrowings, the IVR timer behaviour, the voicemail treatment, the four charge statuses, the 30-day reassessment, the 15-day no-recharge window, the GBP business-hours definition and the carve-outs. The page has since added message-lead pricing factors and proxy-number routing for messages; those are pricing and privacy mechanics rather than changes to which contacts are billable, and they stay outside this page's scope.
 
 # What this source does not establish
 

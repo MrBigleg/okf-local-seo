@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-02
+
+* **Recorded-video verification through partner portals**: Google's [1 December 2026 API release](https://developers.google.com/my-business/content/latest-updates#2026-12-01) added `OFFLINE_VIDEO` and an output-only Google capture link to eligible options returned by `locations.fetchVerificationOptions`. Updated the [verification playbook](/gbp/verification.md) and [reference](/references/google-gbp-verification.md) with branch-level auditing, portal hand-off and client instructions. The release covers API partners without a stated country restriction. Google determines method eligibility per location.
+
 ## 2026-11-29
 
 * **Google Posts view reporting** (PR #39): [Google Posts](/gbp/google-posts.md) now records the post-level view reporting Google announced in its September 2026 Small Business Bulletin — a rolling 18-month window, all three post types (updates, offers, events), views aggregated across Google Search and Google Maps, and the view count shown on each post card in the dashboard. Recorded with the announcement's own two limits, in Google's words: "currently rolling out globally" and "not yet available in the API". The bulletin is the only published description of the 18-month window and of the Search-plus-Maps aggregation; no Help Center page states either, so the page says that rather than presenting them as documented help-centre behaviour. Google calls the metric "views" and publishes no separate click, action-button or unique-viewer figure, so the page treats it as a reach signal only and claims no ranking or visibility effect. Source: Google Business Profile Community — "Google Small Business Bulletin 📈 Track your Google Post views", https://support.google.com/business/thread/466498475?hl=en (announcement posted 10 September 2026 by a named Google employee; accessed 2026-11-29).

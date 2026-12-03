@@ -17,6 +17,7 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 * [Ahrefs AI Overview brand-correlation study](/references/ahrefs-ai-overviews.md) - 75,000-brand study on what correlates with AI Overview visibility.
 * [Seer Interactive ChatGPT conversion case study](/references/seer-chatgpt-conversion.md) - How ChatGPT traffic converts vs organic (single-client data).
 * [Google AI features & your website](/references/google-ai-optimization-guide.md) - Google's primary-source guidance on AI search.
+* [Google — Influencing title links](/references/google-title-links.md) - How Google builds and rewrites search result titles; best practices for `<title>` elements.
 
 # Agentic & maps AI (primary sources)
 

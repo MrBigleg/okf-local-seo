@@ -17,7 +17,7 @@ Dedicated, genuinely useful service pages are among the strongest local on-page 
 
 # What to check
 
-* Title tag and H1 carry the city + service intent.
+* Title tag and H1 carry the city + service intent. Give the title a reason to click too: see [Title tag formulas](/local-seo/title-tag-formulas.md).
 * NAP (name, address, phone) visible in the page HTML — footer, contact section, or header. See [NAP consistency & citations](/local-seo/nap-citations.md).
 * One dedicated page per core service, with real, specific content.
 * Click-to-call (`tel:`) and a contact form above the fold.

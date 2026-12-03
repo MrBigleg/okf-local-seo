@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-03
+
+* **Title tag formulas**: Added a [playbook](/local-seo/title-tag-formulas.md) for writing page titles that lead with the keyword and add one hook — curiosity, an outcome or a real number — with a local version (service + city first, under about 60 characters, numbers only from real facts such as the Google rating). Backed by a new primary-source [reference](/references/google-title-links.md) on how Google builds and rewrites title links (Search Central, last updated 10 December 2025, accessed 3 December 2026). Google gives no character limit, only truncation to the device width, so the page labels 60 characters a working limit. The formulas themselves are copywriting practice with no primary source measuring them; the page says so and recommends testing against Search Console click-through. Linked from [Local on-page SEO](/local-seo/local-onpage.md). Awaiting human review.
+
 ## 2026-12-02
 
 * **Recorded-video verification through partner portals**: Google's [1 December 2026 API release](https://developers.google.com/my-business/content/latest-updates#2026-12-01) added `OFFLINE_VIDEO` and an output-only Google capture link to eligible options returned by `locations.fetchVerificationOptions`. Updated the [verification playbook](/gbp/verification.md) and [reference](/references/google-gbp-verification.md) with branch-level auditing, portal hand-off and client instructions. The release covers API partners without a stated country restriction. Google determines method eligibility per location.

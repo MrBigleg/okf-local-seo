@@ -1,9 +1,9 @@
 ---
 type: Playbook
 title: Google Posts
-description: Update, Offer and Event posts on a Business Profile — mechanics, cadence, advanced tactics, and the visibility evidence.
+description: Update, Offer and Event posts on a Business Profile — mechanics, cadence, post view reporting, advanced tactics, and the visibility evidence.
 tags: [local-seo, gbp, posts, content]
-generated: { by: openai/gpt-6, at: 2026-11-28T02:39:39Z }
+generated: { by: iris/2026-W48, at: 2026-11-29T00:00:00Z }
 status: stable
 stale_after: 2027-05-16
 sources:
@@ -26,6 +26,9 @@ sources:
   - id: google-gbp-playbook-2026-official
     resource: https://services.google.com/fh/files/helpcenter/1_official_gbp_best_practices_playbook_2026.pdf
     title: Google — How Businesses Can Make the Most of Google, GBP best practices playbook, 2026 edition (PDF; accessed 2026-11-16)
+  - id: google-gbp-bulletin-2026-09-10
+    resource: https://support.google.com/business/thread/466498475?hl=en
+    title: Google Small Business Bulletin — Track your Google Post views (Google Business Profile Community announcement by a named Google employee, posted 10 September 2026; accessed 2026-11-29)
 ---
 
 Posts are the publishing surface of a [Google Business Profile](/gbp/google-business-profile.md): short, dated announcements that appear on the profile itself. On mobile Search and Maps they show in the **Updates** (or Overview) tab; on desktop they show in the **"From the owner"** section. Posts without a date range are archived after six months.[^google-create-and-manage-posts-on]
@@ -75,6 +78,20 @@ Google's posts help page and posts content policy set no required frequency.[^go
 * **Use Offer and Event types when they apply** rather than defaulting to Updates: the automatic "View Offer" button and the date-scoped display are free structure.
 * **Plan from the promotions calendar, not ad hoc.** The published case study team reviews the week's planned events every Monday and drafts the week's posts in one sitting.
 * **Multi-location: centralise drafting, localise details.** Posts can be drafted centrally and varied per location; AI-assisted drafting under human approval is covered in [HITL GBP management](/agentic/hitl-gbp-management.md).
+
+# Post view reporting
+
+Google added post-level view reporting to the Business Profile dashboard, announced in the September 2026 Small Business Bulletin. Google describes it as "Google Posts Reporting directly inside your Google Business Profile dashboard", where an owner can "see exactly how many times local customers viewed your posts".[^google-gbp-bulletin-2026-09-10]
+
+The bulletin lists three things that are tracked:[^google-gbp-bulletin-2026-09-10]
+
+* **A rolling 18-month window** — performance metrics for posts published over the past 18 months.
+* **All post types** — views counted across regular updates, special offers and events.
+* **Aggregated across surfaces** — views from customers discovering the business on both Google Search and Google Maps are combined into one figure.
+
+The dashboard route is **Posts → the view count on each post card**. Google's own note records both limits that matter for planning: the feature is "currently rolling out globally" and is "not yet available in the API".[^google-gbp-bulletin-2026-09-10]
+
+Read the number as a reach signal and nothing more. Google calls it "views"; the bulletin reports no separate click, action-button or unique-viewer figures, so a view cannot be attributed to a call, a booking or a sale. It is also, at present, a single Google-authored statement: no Help Center page independently states the 18-month window or the Search-plus-Maps aggregation, so both should be treated as Google's announcement rather than as documented help-centre behaviour. No ranking or visibility effect is claimed in either direction, and none is implied here.
 
 # What posts do for visibility
 

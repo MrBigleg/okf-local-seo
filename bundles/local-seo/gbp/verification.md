@@ -1,10 +1,9 @@
 ---
 type: Playbook
 title: GBP Verification
-description: The verification methods, how Google auto-assigns them, review timing, claiming an existing profile, and service-area edge cases.
+description: The verification methods, how Google auto-assigns them, review timing, claiming an existing profile, service-area edge cases and the API video hand-off.
 tags: [local-seo, gbp, verification]
-generated: { by: iris/2026-W47, at: 2026-11-16T00:00:00Z }
-verified:  { by: anthropic/claude-fable-5-2, at: 2026-11-16T00:00:00Z }
+generated: { by: openai/gpt-6, at: 2026-12-02T02:13:43Z }
 status: stable
 stale_after: 2027-05-16
 sources:
@@ -49,6 +48,14 @@ Video has become the workhorse method, and most rejections are avoidable. The re
 1. **Location** — the surroundings and the business name on permanent signage (signboard, wall or window — not a paper sign).
 2. **Business evidence** — for service-area businesses: tools, equipment, stock, branded vehicle or apparel.
 3. **Proof of management** — something only a representative can do or access: unlocking a van that carries the business branding, opening the till or point-of-sale, or a business permit, invoice or utility bill matching the profile name.
+
+# Recorded-video verification in agency and chain portals
+
+Google added an [API hand-off for recorded video](/references/google-gbp-verification.md#api-hand-off-for-recorded-video) on 1 December 2026. It applies to partner onboarding or re-verification flows using `locations.fetchVerificationOptions`. Use the response for each location to determine which methods Google offers.[^google-gbp-verification]
+
+* **Audit:** Check how each portal reads `options[]`. Test a response containing `OFFLINE_VIDEO` and `offlineVideoData.videoCaptureUrl`, one without the method and one with unusable link data. Confirm that the parser preserves other eligible options and that the hand-off link opens Google's flow for the correct branch. Record the location ID, offered method and status in the branch tracker.
+* **Training and SOP:** Add a recorded-video option that passes Google's returned link to the authorised branch representative. Have them follow Google's mobile capture prompts at their location. Keep hand-off, submission and Google's final status distinct in the tracker. If the link is unusable, re-fetch that branch's options and direct the representative to the live Business Profile verification prompts as needed.
+* **Client advice:** Branches should use the Google link when it is offered and prepare their location, business and authorisation evidence before recording. Google determines the available methods per branch and reviews the result before verification is confirmed.
 
 # Claiming and ownership
 

@@ -5,13 +5,14 @@ description: The October 2026 Google Ads business-name policy change allowing an
 resource: https://support.google.com/adspolicy/answer/14847993
 publisher: Google (Advertising Policies Help)
 published: 2026-10-01 (change notice, "Update to Editorial Policy (October 2026)")
-accessed: 2026-10-25
+accessed: 2026-11-29
 confidence: high
 scope: Covers the Google Ads business-name field rules as published for ads formats that carry a business name — the standing prohibition, the October 2026 provision allowing a business name to differ from the destination domain in three defined cases, the explicit exclusion of resellers, intermediaries, affiliate distributors and secondary sellers, the 25-character field limit, and the Advertiser Verification interaction. This is a paid-advertising editorial policy, not the Google Business Profile business-name guidelines, which are a separate surface with separate rules. Google publishes no effective date beyond "October 2026", and this page does not assert an enforcement date or that enforcement has begun.
 tags: [reference, google-ads, policy, business-name, local-ads]
 generated: { by: iris/2026-W43, at: 2026-10-25T00:00:00Z }
+verified:  { by: iris/2026-W48, at: 2026-11-29T00:00:00Z }
 status: draft
-stale_after: 2026-11-25
+stale_after: 2027-03-01
 sources:
   - id: google-ads-business-name-policy
     resource: https://support.google.com/adspolicy/answer/14847993
@@ -55,6 +56,7 @@ The policy page itself now carries the same three conditions under a heading tit
 
 * The change notice is dated **"(Posted on October 1, 2026)"** and is written in future tense ("will update").
 * As accessed **2026-10-25**, the policy page **does** contain the three-condition provision and the exclusion list.
+* Re-checked **2026-11-29**: both pages are unchanged. The notice still carries the future-tense wording ("In October 2026, Google will update…") and the policy page still carries the provision plus the exclusion list, phrased from the advertiser's side ("your business name", "a verified direct relationship between your business and the destination domain").
 * Google publishes **no effective date** beyond the month name, and states no enforcement start date. This page therefore records the policy *as published*, not as enforced.
 
 # The notice is easy to miss

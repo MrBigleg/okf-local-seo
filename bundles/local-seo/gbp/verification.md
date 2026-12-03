@@ -4,8 +4,9 @@ title: GBP Verification
 description: The verification methods, how Google auto-assigns them, review timing, claiming an existing profile, service-area edge cases and the API video hand-off.
 tags: [local-seo, gbp, verification]
 generated: { by: openai/gpt-6, at: 2026-12-02T02:13:43Z }
+verified:  { by: anthropic/claude-opus-5-5, at: 2026-12-03T00:00:00Z }
 status: stable
-stale_after: 2027-05-16
+stale_after: 2027-01-03
 sources:
   - id: google-gbp-verification
     resource: /references/google-gbp-verification.md

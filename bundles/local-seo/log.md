@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-03
+
+* **Title tag formulas**: Added a [playbook](/local-seo/title-tag-formulas.md) for writing page titles that lead with the keyword and add one hook — curiosity, an outcome or a real number — with a local version (service + city first, under about 60 characters, numbers only from real facts such as the Google rating). Backed by a new primary-source [reference](/references/google-title-links.md) on how Google builds and rewrites title links (Search Central, last updated 10 December 2025, accessed 3 December 2026). Google gives no character limit, only truncation to the device width, so the page labels 60 characters a working limit. The formulas themselves are copywriting practice with no primary source measuring them; the page says so and recommends testing against Search Console click-through. Linked from [Local on-page SEO](/local-seo/local-onpage.md). Awaiting human review.
+
 ## 2026-11-28
 
 * **Google Maps merchant advertising rules**: Added the merchant-specific wording to the [policy reference](/references/google-review-policy.md), the [Google Posts playbook](/gbp/google-posts.md) and the [GBP profile audit](/maps/gbp-profile-audit.md). Networks should remove promotional prices, limited-time offers and direct calls to action from permanent listing copy, and check branch eligibility and destinations before publishing promotions as Posts. Compared [Google's current policy](https://support.google.com/contributionpolicy/answer/7400114) with the earlier Google wording captured in [6 October reporting](https://www.seroundtable.com/google-maps-policy-listings-or-posts-42228.html). Confirmed on 28 November 2026. Google states no effective date or market limitation in the section.

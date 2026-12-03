@@ -4,7 +4,7 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 
 # Local SEO & reviews
 
-* [Whitespark Local Search Ranking Factors](/references/whitespark-2026.md) - Annual ranking-factors study. Used qualitatively — exact weightings are not public.
+* [Whitespark Local Search Ranking Factors](/references/whitespark-2026.md) - Annual ranking-factors study. Used qualitatively — factor scores are published, percentage weightings are not.
 * [Whitespark business-name keywords study](/references/whitespark-business-name-keywords-2026.md) - 1.4M-listing correlative study of keywords in GBP business titles against top-3 local pack visibility, by industry.
 * [SOCi 2025 Consumer Behavior Index](/references/soci-cbi-2025.md) - US consumer survey behind the 91% reviews and 65% respond-to-reviews figures.
 * [Sterling Sky review research](/references/sterling-sky.md) - Joy Hawkins' agency research; the 18-day rule on review recency.
@@ -61,6 +61,7 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 
 # Bundle governance
 
+* [Verification report — 2026-11-29, reference refresh](/references/verification-report-2026-11-29-reference-refresh.md) - Four reference pages reviewed claim by claim; Whitespark weightings claim corrected, DataForSEO Reviews endpoint qualified, Ads and LSA pages reconfirmed unchanged.
 * [Verification report — 2026-11-16, reviews, spam and remaining references](/references/verification-report-2026-11-16-reviews-and-references.md) - ftc.gov citations removed; three GBP pages and eleven reference pages reviewed claim by claim.
 * [Verification report — 2026-11-16, GBP core pages](/references/verification-report-2026-11-16-gbp-core.md) - Claim-by-claim review of four GBP pages and seven reference pages; wording aligned to live sources.
 * [Verification report — 2026-11-16, agentic](/references/verification-report-2026-11-16-agentic.md) - Claim-by-claim review of the seven agentic documents and their seven reference pages; unsupported claims pruned.

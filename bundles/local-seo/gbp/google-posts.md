@@ -4,8 +4,9 @@ title: Google Posts
 description: Update, Offer and Event posts on a Business Profile — mechanics, cadence, post view reporting, advanced tactics, and the visibility evidence.
 tags: [local-seo, gbp, posts, content]
 generated: { by: iris/2026-W48, at: 2026-11-29T00:00:00Z }
+verified:  { by: anthropic/claude-opus-5-5, at: 2026-12-03T00:00:00Z }
 status: stable
-stale_after: 2027-05-16
+stale_after: 2027-01-03
 sources:
   - id: google-create-and-manage-posts-on
     resource: https://support.google.com/business/answer/7342169
@@ -45,7 +46,7 @@ Content rules worth knowing before drafting: contact details in post text are su
 
 # Publishing promotions across a network
 
-Google's [merchant advertising policy](/references/google-review-policy.md#merchant-advertising-and-solicitation) explicitly prohibits promotional or commercial copy containing limited-time offers, pricing or direct calls to action in the listing. Promotional Offers and Updates are permitted in Posts where eligible. The listing rule applies to promotional copy. Keep legitimate prices in supported structured fields such as menus and services where those fields allow them. Google specifies no market limitation for this wording.[^google-maps-merchant-advertising]
+Google's [merchant advertising policy](/references/google-review-policy.md#merchant-advertising-and-solicitation) explicitly prohibits promotional or commercial copy containing time-bound promotions, pricing or direct calls to action in the listing. Promotional Offers and Updates are permitted in Posts where eligible. The listing rule applies to promotional copy. Keep legitimate prices in supported structured fields such as menus and services where those fields allow them. Google specifies no market limitation for this wording.[^google-maps-merchant-advertising]
 
 * **Audit:** Compare the headquarters template and branch or franchise overrides with the live listings. Flag sale prices, expiry dates and commands such as “book today” in permanent copy. Check recent Posts for business relevance, verifiable contact details and the correct destination for each branch.
 * **Training and SOP:** Keep permanent listing templates factual. Route eligible campaigns through Posts. Before a bulk publish, confirm which locations are taking part, the local dates and whether the landing page serves that branch. Use the post's action button with the relevant business destination, or **Call now** with the verified profile number. The dedicated Posts policy bars hotel Offers and Posts that mention or link to deals, promotions, special offers or discounts.[^google-posts-content-policy]

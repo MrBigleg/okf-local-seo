@@ -26,7 +26,7 @@ Bad: "Canva SEO strategy". Good: "Canva SEO Strategy: How They Drive Millions of
 
 # Local version
 
-* **Lead with service + city.** The keyword for a local page is what the customer types: "tonkatsu restaurant Bangkok", "emergency plumber Liverpool". This matches the [local on-page](/local-seo/local-onpage.md) rule that the title carries the city and service intent.
+* **Lead with service + city.** The keyword for a local page is what the customer types: "emergency plumber Liverpool", "dentist Leeds". This matches the [local on-page](/local-seo/local-onpage.md) rule that the title carries the city and service intent.
 * **Then one hook.** Curiosity ("Why Locals Choose Us"), an outcome ("Fixed Fast, Done Right") or a number.
 * **Numbers must be true.** Use the Google rating, review count, years trading or a list the page really contains. Never invent a figure, and keep it current when the rating changes.
 * **Keep it under about 60 characters.** Google sets no limit but cuts the title link to the device width ([Google](/references/google-title-links.md)); about 50–60 characters is a practical working limit for desktop, not a Google rule. Put the keyword first so a cut title still says what the page is.
@@ -40,10 +40,10 @@ Bad: "Canva SEO strategy". Good: "Canva SEO Strategy: How They Drive Millions of
 | Verdict | What it looks like | What to do |
 |---|---|---|
 | Missing or generic | No title, "Home", "Welcome", or only the business name | Write one: service + city + hook |
-| Keyword only | "Plumber Liverpool", "Tonkatsu Restaurant Bangkok – Katsukura" | Add one hook from the three formulas |
+| Keyword only | "Plumber Liverpool", "Dentist Leeds – Smile Studio" | Add one hook from the three formulas |
 | Too long | A good title over about 60 characters | Shorten the hook, keep the keyword first |
 | Good | Keyword first, one hook, fits | Leave it; re-check when the facts in it change |
 
 # Limits
 
-This is copywriting practice for click-through, not a ranking factor. Google documents how it displays and rewrites titles, not how a title's wording affects ranking or click-through, and we know of no primary source that measures these formulas. Treat any lift as something to test on the site's own Search Console click-through rate, comparing the same queries before and after the change. Google may still show a different title link than the one written.
+This is copywriting practice for click-through, not a ranking factor. Google documents how it displays and rewrites titles, not how a title's wording affects ranking or click-through, and we know of no primary source that measures these formulas. Treat any lift as something to test on the site's own Search Console click-through rate, comparing the same queries before and after the change. Google may still display a different title link than the one written.

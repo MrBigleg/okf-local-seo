@@ -3,7 +3,7 @@ type: Playbook
 title: Google Business Profile 2026 Playbook for Restaurants & Food Businesses
 description: RIM's learning adaptation of Google's 2026 restaurant playbook, covering menus, confirmed dietary information, ordering, reservations, and posts.
 tags: [playbook, gbp, local-seo, restaurants, food-and-beverage, gbp-2026]
-generated: { by: antigravity/2026-10-13, at: 2026-10-13T00:00:00Z }
+generated: { by: openai/gpt-6, at: 2026-12-04T02:49:37Z }
 verification_scope: source-and-policy-review; no human approval or live learner acceptance recorded
 status: stable
 stale_after: 2027-04-13
@@ -24,6 +24,9 @@ sources:
     title: The Lowdown on Local Search (2025), as cited in Google's PDF
     resource: https://services.google.com/fh/files/helpcenter/1_restaurant_gbp_best_practices_playbook_2026.pdf
     publisher: Uberall
+  - id: google-gbp-local-business-links
+    resource: /references/google-gbp-local-business-links.md
+    title: Google — Manage local business links and third-party providers
 ---
 
 # Google Business Profile 2026: Restaurants, Cafes & Food Businesses
@@ -71,6 +74,8 @@ Use dining attributes actually offered in your profile and confirm each answer w
 ### C. Direct Ordering & Table Reservations
 * **Reserve with Google**: Check the current supported provider list and the profile's eligibility before connecting an existing booking service. A custom reservation URL is a different route from a provider-integrated reservation button.
 * **Online Ordering Links**: Configure primary pickup/delivery partners (or direct restaurant ordering URL) and set your preferred direct provider to reduce third-party commission leakage.
+
+* **Third-party providers across branches**: Use **Booking** to hide an individual dining-reservation provider. Use **Food ordering** to control collection and delivery separately. Follow the [branch audit and removal procedure](/playbooks/gbp-2026/master-overview.md#third-party-booking-and-ordering-providers-across-locations).[^google-gbp-local-business-links]
 
 ### D. Google Posts for Dining Establishments
 **RIM planning practice**: Rotate useful posts across the following formats. The PDF's enhanced food-and-drink post presentation was described for single-location businesses in the US, UK, Australia, Canada, and New Zealand; confirm current availability rather than promise it everywhere [1, PDF p. 11].

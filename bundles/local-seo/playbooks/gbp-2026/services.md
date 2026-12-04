@@ -3,7 +3,7 @@ type: Playbook
 title: Google Business Profile 2026 Playbook for Service Businesses & Trades
 description: RIM's learning adaptation of Google's 2026 service-business playbook, covering accurate service areas, service lists, booking options, and optional paid Local Services Ads.
 tags: [playbook, gbp, local-seo, service-businesses, trades, sab, gbp-2026]
-generated: { by: antigravity/2026-10-13, at: 2026-10-13T00:00:00Z }
+generated: { by: openai/gpt-6, at: 2026-12-04T02:49:37Z }
 verification_scope: source-and-policy-review; no human approval or live learner acceptance recorded
 status: stable
 stale_after: 2027-04-13
@@ -28,6 +28,9 @@ sources:
     title: Local Services Ads overview
     resource: https://support.google.com/localservices/answer/7549347?hl=en
     publisher: Google Local Services Help
+  - id: google-gbp-local-business-links
+    resource: /references/google-gbp-local-business-links.md
+    title: Google — Manage local business links and third-party providers
 ---
 
 # Google Business Profile 2026: Service Businesses & Trades
@@ -65,6 +68,8 @@ Treat your service list like an e-commerce catalog:
 ### C. Online Appointment Booking & Reserve with Google
 * **Booking Integration**: Check Google's current supported partners and profile eligibility. The provider-integrated "Book Online" button differs from a manually added booking URL [1, PDF p. 14]. Do not promise that any scheduling app can enable that button.
 * **Direct Scheduling URLs**: Where the profile supports it, add the business's relevant booking-page URL. Inspect the published link and destination before recording completion.
+
+* **Third-party providers across branches**: Use **Booking** to hide an appointment provider. Follow the [branch audit and removal procedure](/playbooks/gbp-2026/master-overview.md#third-party-booking-and-ordering-providers-across-locations) before changing a live link.[^google-gbp-local-business-links]
 
 ### D. Local Services Ads (LSA): Optional Paid Channel
 Local Services Ads are separate from the free Business Profile and are available only in supported service categories and areas [1, PDF p. 16; 5]. Learning about them does not require buying ads or completing an advertiser signup.

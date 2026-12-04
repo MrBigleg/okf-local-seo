@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-04
+
+* **Third-party booking and ordering providers**: Added the [Google Help reference](/references/google-gbp-local-business-links.md) and [branch audit and removal procedure](/playbooks/gbp-2026/master-overview.md#third-party-booking-and-ordering-providers-across-locations), with links from the restaurant and service playbooks. Google’s 3 December bulletin confirmed that eligible profiles can hide individual appointment and dining-reservation providers. Recorded the separate pickup and delivery controls Google confirmed on 5 November and the provider-side removal process that remains in Help. Live controls documented on 4 December. Google gave no country list for the switches.
+
 ## 2026-12-03
 
 * **Google Posts re-verified**: the network-promotions section (2026-11-28) and the post view reporting section (2026-11-29) were checked claim by claim against Google's [Maps contribution policy](https://support.google.com/contributionpolicy/answer/7400114), the [posts content policy](https://support.google.com/business/answer/7213077) and the [September 2026 bulletin](https://support.google.com/business/thread/466498475?hl=en). One wording fix: Google's rule says "time-bound promotions", not "limited-time offers". [Google Posts](/gbp/google-posts.md) carries `verified` again, with `stale_after` 2027-01-03 while view reporting is still rolling out. See the [verification report](/references/verification-report-2026-12-03-google-posts.md).

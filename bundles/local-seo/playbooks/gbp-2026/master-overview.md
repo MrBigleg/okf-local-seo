@@ -3,7 +3,7 @@ type: Playbook
 title: Google Business Profile 2026 Master Playbook (Universal Best Practices)
 description: RIM's learning adaptation of Google's 2026 Google Business Profile playbook, with official guidance separated from research and RIM coaching practices.
 tags: [playbook, gbp, local-seo, gbp-2026, master-guide, rim-adaptation]
-generated: { by: openai/gpt-6, at: 2026-12-04T02:49:37Z }
+generated: { by: openai/gpt-6, at: 2026-12-04T02:54:02Z }
 verification_scope: source-and-policy-review; no human approval or live learner acceptance recorded
 status: stable
 stale_after: 2027-04-13
@@ -138,7 +138,7 @@ Google's PDF lists 13 areas of profile information and customer interaction [1, 
 
 * **Audit:** For each branch, inventory the public booking, reservation, collection and delivery links on Search and Maps. Record the provider, transaction type and destination. Check that the link lands on the correct branch and offers current availability. Flag unauthorised or retired providers.
 * **Training and SOP:** Have an authorised operator confirm the approved providers with the branch or franchise owner. For reservations and appointments, open **Booking**, turn off the relevant provider and confirm. For food ordering, open **Food ordering** and change the provider's collection and delivery switches separately. Verify the result on Search and Maps and record the switch state so it can be reversed. Repeat in the profile for each affected branch. Google documents no API or spreadsheet route for local business links.[^google-gbp-local-business-links]
-* **Client advice:** Keep trusted partners and a working direct link where appropriate. Hide an unwanted booking provider through the profile when the switch is available. For removal at source, contact the provider and use Google's violation form if a booking or reservation removal request is still unresolved after five working days. Hiding a provider controls its display on the profile. Confirm any contract or integration changes separately.[^google-gbp-local-business-links]
+* **Client advice:** Keep trusted partners and a working direct link where appropriate. Hide an unwanted booking provider through the profile when the switch is available. For removal at source, contact the provider directly. Check the live Help guidance for any escalation route, since the wording varies by locale. Hiding a provider controls its display on the profile. Confirm any contract or integration changes separately.[^google-gbp-local-business-links]
 
 ### 13. Review Generation & Reputation Response
 * Google recommends replying to **both positive and negative reviews** [1, PDF p. 15]. **RIM coaching target**: Aim for replies within 48 to 72 hours when staffing permits; Google does not prescribe this response SLA.

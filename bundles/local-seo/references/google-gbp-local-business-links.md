@@ -9,14 +9,17 @@ accessed: 2026-12-04
 confidence: high
 scope: Eligible Business Profiles with booking, dining-reservation or food-ordering providers. Google gives no country list for the switches in these sources.
 tags: [reference, gbp, booking, ordering, third-party, multi-location]
-generated: { by: openai/gpt-6, at: 2026-12-04T02:49:37Z }
-verified: { by: openai/gpt-6, at: 2026-12-04T02:49:37Z }
+generated: { by: openai/gpt-6, at: 2026-12-04T02:54:02Z }
+verified: { by: openai/gpt-6, at: 2026-12-04T02:54:02Z }
 status: stable
 stale_after: 2027-01-04
 sources:
   - id: google-manage-local-business-links
     resource: https://support.google.com/business/answer/6218037
     title: Google Business Profile Help — Manage your local business links
+  - id: google-manage-local-business-links-uk
+    resource: https://support.google.com/business/answer/6218037?hl=en-GB
+    title: Google Business Profile Help — British English provider-removal instructions
   - id: google-manage-online-ordering
     resource: https://support.google.com/business/answer/10842217
     title: Google Business Profile Help — Manage online ordering options
@@ -34,9 +37,9 @@ sources:
     title: Business Profile Community — earlier Help instructions reproduced in a discussion of provider opt-outs
 ---
 
-Google had documented a provider-side removal request, with a five-day response window in the earlier wording reproduced in the Help Community.[^previous-provider-removal-instructions] The current Help page adds a reversible switch for what appears publicly and retains a provider-side process for removing booking and reservation feeds.[^google-manage-local-business-links]
+Google had documented a provider-side removal request, with a five-day response window in the earlier wording reproduced in the Help Community.[^previous-provider-removal-instructions] The current English Help page documents a reversible switch for what appears publicly. The British English version also describes a provider-side removal process.[^google-manage-local-business-links]
 
-* **Dining reservations and appointments:** Under **Booking**, switch the selected third-party provider off and confirm. Turn the switch back on to show the provider again. For removal of a booking or reservation link at source, contact the provider. Google gives providers five working days to process the request and supplies a violation form if it is unresolved.[^google-manage-local-business-links]
+* **Dining reservations and appointments:** Under **Booking**, switch the selected third-party provider off and confirm. Turn the switch back on to show the provider again. Contact the provider directly for removal at source. The British English Help page, as checked on 4 December, still gives providers five working days and links to a violation form. The default English page does not publish those steps. Check current Help for the branch before advising on escalation.[^google-manage-local-business-links][^google-manage-local-business-links-uk]
 * **Restaurant food orders:** Under **Food ordering**, open the provider's **Show provider to customers** settings. Switch off collection, delivery or both, then save and confirm. The booking switch and the food-ordering switches are managed separately.[^google-manage-online-ordering]
 * Google's Help says local business links are unavailable via the Business Profile API and spreadsheet upload. Check the live controls for each profile. The notices give no country list for the controls. Hotel Center free booking links are a separate product surface.[^google-manage-local-business-links]
 

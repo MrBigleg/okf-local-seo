@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-05
+
+* **Four-day review window for notified edits**: [Google Help](https://support.google.com/business/answer/3480441) gives teams four days from notification to respond to certain user suggestions. Google's 16 April announcement introduced proactive alerts without a response period, and reporting on 23 September documented the added Help wording. Confirmed on 5 December. Updated [Profile Shielding](/gbp/profile-shielding.md) and its [source notes](/references/google-manage-google-updates.md) with a branch audit, daily cover and client advice. The window applies to suggestions Google sends for review.
+
 ## 2026-12-04
 
 * **Third-party booking and ordering providers**: Added the [Google Help reference](/references/google-gbp-local-business-links.md) and [branch audit and removal procedure](/playbooks/gbp-2026/master-overview.md#third-party-booking-and-ordering-providers-across-locations), with links from the restaurant and service playbooks. Google’s 3 December bulletin confirmed that eligible profiles can hide individual appointment and dining-reservation providers. Recorded the separate pickup and delivery controls Google confirmed on 5 November and the provider-side removal process that remains in Help. Live controls documented on 4 December. Google gave no country list for the switches.

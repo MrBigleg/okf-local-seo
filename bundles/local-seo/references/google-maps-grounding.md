@@ -45,16 +45,16 @@ Google announced the general-availability launch on 3 December 2026: "Now genera
 Documented tools:[^google-maps-platform-maps-experience-agent-tools]
 
 * **Search places** — places with AI-generated summaries, plus place IDs, coordinates and Google Maps links.
-* **Search along route** — places along a route given as a `retrieval_token` from `compute_routes`, `route_endpoints` or an `encoded_polyline`, returning an AI-generated summary, place details, detour distance and travel time, and an agentic data visualisation token. Documented as Preview; every `search_along_route` request is billed under the Pro SKU.
+* **Search along route** — places along a route given as a `retrieval_token` from `compute_routes`, `route_endpoints` or an `encoded_polyline`, returning an AI-generated summary, place details, detour distance and travel time, and an agentic data visualisation token. The token is the Preview-labelled piece; the tool itself is not marked Preview on this page. Every `search_along_route` request is billed under the Pro SKU.
 * **Lookup weather** — current conditions, 24-hour hourly history, up to 10-day hourly and daily forecasts, and current or up-to-four-day air-quality forecasts.
 * **Compute routes** — distance, duration and a `retrievalToken` for `DRIVE` routes.
 * **Resolution API** — `resolve_names` and `resolve_maps_urls` on the MCP server, also available as REST methods, resolving names, addresses and Maps URLs to place IDs. Billed under Places API Text Search (IDs Only) at no charge.
 
 ## Essentials and Pro
 
-One product, two SKUs. "Every request is billed under Essentials unless it uses a Pro option." Pro adds: places searched along a route, extended place details "such as insights from reviews", up to 10 places per search, routing with live traffic, more intermediate stops, up to 5-day daily pollen forecasts with plant-species details, and up to 30 days of hourly air-quality history. Both SKUs share tools, MCP server, REST methods and credentials.[^google-maps-platform-maps-experience-agent-tools]
+One product, two SKUs. "Every request is billed under Essentials unless it uses a Pro option." Pro adds: places searched along a route, extended place details "such as insights from reviews", up to 10 places per search, traffic-aware routing durations, more intermediate stops, up to 5-day daily pollen forecasts with plant-species details, and up to 30 days of hourly air-quality history. Both SKUs share tools, MCP server, REST methods and credentials.[^google-maps-platform-maps-experience-agent-tools]
 
-Pro is a set of request options rather than a separate integration, so an agent can use Pro capabilities without changing its endpoint — and Google documents controls for keeping an agent on Essentials, by instructing the model not to request Pro options or call `search_along_route`.[^google-maps-platform-maps-experience-agent-tools]
+Pro changes travel-time estimation, not the output's scope: the service returns no step-by-step directions or navigation instructions at either SKU. Pro is a set of request options rather than a separate integration, so an agent can use Pro capabilities without changing its endpoint — and Google documents controls for keeping an agent on Essentials, by instructing the model not to request Pro options or call `search_along_route`.[^google-maps-platform-maps-experience-agent-tools]
 
 ## Limits on the documentation
 

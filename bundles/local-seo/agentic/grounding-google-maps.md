@@ -3,17 +3,20 @@ type: Concept
 title: Grounding with Google Maps
 description: Google's developer services for adding Google Maps place, route, weather and review context to AI applications.
 tags: [google-maps, ai, grounding, developer]
-generated: { by: iris/2026-W47, at: 2026-11-16T00:00:00Z }
-verified:  { by: anthropic/claude-fable-5-2, at: 2026-11-16T00:00:00Z }
+generated: { by: iris/2026-W49, at: 2026-12-06T00:00:00Z }
+verified:  { by: iris/2026-W49, at: 2026-12-06T00:00:00Z }
 status: stable
-stale_after: 2026-12-16
+stale_after: 2027-01-06
 sources:
   - id: google-cloud-grounding-with-google-maps
     resource: /references/google-maps-grounding.md
     title: Google Cloud — Grounding with Google Maps
-  - id: google-maps-platform-maps-grounding-lite
+  - id: google-maps-platform-maps-experience-agent-tools
     resource: /references/google-maps-grounding.md
-    title: Google Maps Platform — Maps Grounding Lite
+    title: Google Maps Platform — Maps Experience agent tools (documentation)
+  - id: google-maps-platform-agent-tools-launch
+    resource: /references/google-maps-grounding.md
+    title: Google Maps Platform Blog — Introducing Maps Experience agent tools (3 December 2026)
   - id: google-maps-platform-ai-powered-place
     resource: /references/google-maps-grounding.md
     title: Google Maps Platform — AI-powered place summaries
@@ -36,17 +39,15 @@ Source attribution is part of the product's display requirements. The current do
 
 The current full-grounding documentation also describes route-aware capabilities. **Find Directions** returns travel information backed by structured metadata, while **Search Along Route** finds places that are convenient to a planned journey and returns metadata for both the route and the places found.
 
-# Maps Grounding Lite
+# Maps Experience agent tools
 
-Maps Grounding Lite is a Google Maps Platform service with Model Context Protocol support. Its MCP server exposes tools to:
+The Maps Platform service previously documented as Maps Grounding Lite is now **Maps Experience agent tools**, which Google describes as "Maps Experience agent tools (formerly Maps Grounding Lite)". It is a Google Maps Platform service with Model Context Protocol and REST support, and Google announced it as "now generally available" on 3 December 2026, quoting "300M+ places, insights from user reviews, ETAs based on live traffic, environmental conditions like weather, air quality, and pollen, and familiar Google Maps visualizations".[^google-maps-platform-agent-tools-launch]
 
-* search for places;
-* look up current and forecast weather; and
-* compute driving or walking route distance and duration.
+Documented tools: **search places** (AI-generated summaries plus place IDs, coordinates and Maps links), **search along route**, **lookup weather** (weather, air quality, pollen), **compute routes**, and the **Resolution API** (`resolve_names`, `resolve_maps_urls`).[^google-maps-platform-maps-experience-agent-tools]
 
-It does not provide step-by-step routing, directions, real-time traffic or navigation information.
+It is one product with two SKUs. **Essentials** — the former Maps Grounding Lite capability — covers up to five places per search, route distance and duration without live traffic, weather forecasts up to ten days with 24-hour hourly history, and current or four-day air-quality forecasts. **Pro** adds places searched along a route with detour time and distance, extended place details such as insights from reviews, up to ten places per search, routing with live traffic, more intermediate stops, five-day pollen forecasts with plant-species detail, and 30 days of hourly air-quality history. Both SKUs use the same tools, MCP server, REST methods and credentials, and every request is billed under Essentials unless it uses a Pro option.[^google-maps-platform-maps-experience-agent-tools]
 
-Maps Grounding Lite also provides a Resolution API, with `ResolveNames` and `ResolveMapsUrls` requests, that resolves free-form location text and Google Maps URLs to structured place identifiers.
+Two limits worth carrying: `search_along_route` is documented as Preview and is billed under the Pro SKU in every case, and the agentic data visualisation token that renders results through Places UI Kit at no additional cost is also labelled Preview. Resolution API requests are billed under the Places API Text Search (IDs Only) SKU at no charge.[^google-maps-platform-maps-experience-agent-tools]
 
 # Places API AI summaries
 
@@ -54,6 +55,6 @@ Places API (New) can return AI-powered place summaries through `generativeSummar
 
 # Why it matters
 
-These services let developers build location-aware applications with identifiable source material instead of relying only on a model's internal knowledge. They are developer products, not evidence that every consumer Maps answer uses the same API path. See [Ask Maps](/agentic/ask-maps.md).
+These services let developers build location-aware applications with identifiable source material instead of relying only on a model's internal knowledge. The December 2026 changes matter to anyone who described this service from earlier notes: the name is different, the product is generally available rather than labelled experimental, and the data set behind it now includes air quality and pollen alongside places, weather and routes. They remain developer products, not evidence that every consumer Maps answer uses the same API path. See [Ask Maps](/agentic/ask-maps.md).
 
 Source provenance for these products lives in the reference page [Google — Maps grounding for AI](/references/google-maps-grounding.md).

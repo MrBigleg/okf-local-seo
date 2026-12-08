@@ -36,7 +36,7 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 * [Google — Tips to improve your local ranking](/references/google-local-ranking.md) - Relevance, distance and prominence, as Google defines them.
 * [Google — Verify your business on Google](/references/google-gbp-verification.md) - Verification methods, auto-assignment, timelines and the API hand-off for recorded video.
 * [Google Business Profile APIs — Check edit status](/references/google-gbp-api-edit-status.md) - Merchant and public values, edit lifecycle and policy rejection reasons.
-* [Google Business Profile APIs — Notification topic ownership](/references/google-gbp-api-notifications.md) - Same-project topic requirement and cross-project delivery.
+* [Google Business Profile APIs — Notification topic ownership](/references/google-gbp-api-notifications.md) - 15 December 2026 delivery cut-off, topic re-verification and cross-project migration.
 * [Google — Manage Google Updates](/references/google-manage-google-updates.md) - Four-day suggested-edit notices, hasGoogleUpdated, diffMask and patch-based handling.
 * [Google — GMB to GBP rename announcement](/references/google-gbp-rename-2021.md) - The 4 November 2021 blog.google post; primary source for the rename.
 * [Google — Guidelines for representing your business on Google](/references/google-gbp-categories-description.md) - Category-selection and business-description content rules.

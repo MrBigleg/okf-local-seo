@@ -1,5 +1,5 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
 title: CTB Local SEO Knowledge Base
 description: A vendor-neutral OKF knowledge bundle covering local SEO, Google Business Profile, and maps intelligence.
 ---
@@ -27,3 +27,7 @@ description: A vendor-neutral OKF knowledge bundle covering local SEO, Google Bu
 # References
 
 * [References](/references/) - External sources and studies cited throughout this bundle.
+
+# Core & Technical SEO
+
+* [Core & Technical SEO](/seo/) - Crawling, indexing, technical SEO, on-page optimization, keyword research, link building, Search Console APIs, E-E-A-T, and spam policies.

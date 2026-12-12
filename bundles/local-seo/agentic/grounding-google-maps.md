@@ -17,6 +17,9 @@ sources:
   - id: google-maps-platform-ai-powered-place
     resource: /references/google-maps-grounding.md
     title: Google Maps Platform — AI-powered place summaries
+  - id: maps-experience-agent-tools
+    resource: https://developers.google.com/maps/ai/maps-experience-agent-tools
+    title: Google Maps Platform — Maps Experience agent tools
 ---
 
 Grounding with Google Maps connects Gemini models to Google Maps geospatial data. Google states that the service can use information on **more than 250 million places** and can be combined with Google Search grounding or private data sources.
@@ -36,9 +39,9 @@ Source attribution is part of the product's display requirements. The current do
 
 The current full-grounding documentation also describes route-aware capabilities. **Find Directions** returns travel information backed by structured metadata, while **Search Along Route** finds places that are convenient to a planned journey and returns metadata for both the route and the places found.
 
-# Maps Grounding Lite
+# Maps Grounding Lite (renamed Maps Experience agent tools)
 
-Maps Grounding Lite is a Google Maps Platform service with Model Context Protocol support. Its MCP server exposes tools to:
+Maps Grounding Lite is a Google Maps Platform service with Model Context Protocol support. On 3 December 2026, Google's developer documentation and Maps Platform blog announced it as **Maps Experience agent tools** (generally available, split into Essentials and Pro tiers, adding review-derived place insights and live-traffic routing at Pro).[^maps-experience-agent-tools] See also the earlier capability note in [Grounding Lite](/agentic/grounding-lite.md). Its MCP server originally exposed tools to:
 
 * search for places;
 * look up current and forecast weather; and

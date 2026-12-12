@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-12
+
+* **Consolidation export from private second brain**: Exported public SEO, Local SEO, Google Business Profile, Google Maps, Search Console, and primary-source reference documents out of the private vault into `bundles/local-seo/` (all private, client, and internal operational material excluded; new pages marked `status: draft` without `verified`). Added the `/seo/` section for core/technical SEO, Search Console APIs, quality rater guidelines, and spam policies, added `/local-seo/`, `/gbp/`, `/maps/`, `/agentic/`, and `/references/` concepts and primary sources, updated [Maps Grounding Lite / Maps Experience agent tools](/agentic/grounding-google-maps.md) and [Google Business Profile](/gbp/google-business-profile.md) with December 2026 bulletin/platform updates, and bumped root `index.md` metadata to `okf_version: "0.3"`. Added agentic-commerce protocol concepts for [AP2](/agentic/agent-payments-protocol.md), [ACP](/agentic/agentic-commerce-protocol.md), [UCP](/agentic/universal-commerce-protocol.md) and [x402](/agentic/x402.md), grounded in the verified [protocol reference](/references/agentic-commerce-protocols.md). Stripped vault ingest bookkeeping, wikilinks, internal product notes and personal attribution from the exported pages.
+
 ## 2026-12-05
 
 * **Four-day review window for notified edits**: [Google Help](https://support.google.com/business/answer/3480441) gives teams four days from notification to respond to certain user suggestions. Google's 16 April announcement introduced proactive alerts without a response period, and reporting on 23 September documented the added Help wording. Confirmed on 5 December. Updated [Profile Shielding](/gbp/profile-shielding.md) and its [source notes](/references/google-manage-google-updates.md) with a branch audit, daily cover and client advice. The window applies to suggestions Google sends for review.

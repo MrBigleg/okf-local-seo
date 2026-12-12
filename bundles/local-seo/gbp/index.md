@@ -16,3 +16,15 @@ GBP depth: what the profile is, how each surface works, and the operational play
 * [Verification](/gbp/verification.md) - The verification methods, how Google assigns them, timing, claiming, service-area cases and the API video hand-off.
 * [Profile shielding](/gbp/profile-shielding.md) - Four-day suggested-edit reviews, rejected fields and network alerts.
 * [Multi-location appeals](/gbp/multi-location-appeals.md) - Evidence, bulk appeals and market routing.
+
+# Additional GBP Surfaces & Operations
+
+* [Business Notebooks (Google)](/gbp/business-notebooks-google.md) - Google's persistent Gemini workspace per small business — synthesises GBP and website data into a brand blueprint that Gemini uses for ongoing strategy, content, and scenario planning.
+* [CASA Tier 2 Security Assessment](/gbp/casa-tier-2-security.md) - CASA (Cloud Application Security Assessment) is Google's mandatory security review for apps that request sensitive or restricted OAuth scopes. Tier 2 is the assisted-assessment lev.
+* [Claude Co-work](/gbp/claude-cowork-gbp.md) - Claude Co-work refers to using Claude (Anthropic) with computer-use capability (browser automation) to execute SEO workflows — particularly local SEO/GBP management tasks. The term.
+* [GBP Messaging (AI Chatbot)](/gbp/gbp-messaging-ai-chatbot.md) - Native Google Business Profile messaging, shut down in July 2024, returning in 2026 as an always-on AI agent built on RCS Business Messaging — answering customers from profile/website data, handing off to a human, and (in pilot) opening chats from Search ads.
+* [GBP-Aware Gemini Chat](/gbp/gbp-aware-gemini-chat.md) - Conversational interface that lets a small business owner chat with Gemini about their live Google Business Profile — drafting, auditing, and answering in their own voice.
+* [Local SEO Negative Attacks](/gbp/negative-attacks-defense.md) - Local SEO negative attacks are actions intended to damage another business's visibility, trust, profile integrity, or platform eligibility rather than improve the attacker's own le.
+* [RCS Business Messaging](/gbp/rcs-business-messaging.md) - RCS for Business — Google's rich messaging protocol with verified sender badges, rich media, read receipts, and cross-platform analytics; the technical foundation of the 2026 GBP messaging AI agent.
+* [Service-Area Business](/gbp/service-area-business.md) - A service-area business (SAB) is a business that visits or delivers to customers directly and does not serve customers at its business address. Google distinguishes it from a hybri.
+* [Structured Menu](/gbp/structured-menu.md) - The item-by-item, machine-readable menu format on a restaurant's Google Business Profile. Distinct from a menu link (URL to the site) or a menu photo/PDF. Structured menus are the .

@@ -14,3 +14,10 @@
 # Maps Discovery
 
 * [Google Maps lists](/maps/google-maps-lists.md) - Top, Trending and Gems city lists and publisher lists: what entries show, how the types differ, what a business can check. Draft.
+
+# Additional Maps Features & Analysis
+
+* [EV Trip Planning](/maps/ev-trip-planning.md) - EV Trip Planning is route planning that accounts for battery state, vehicle characteristics, traffic, elevation, weather, charger availability, charging time, and estimated arrival.
+* [Google Maps Contributions](/maps/google-maps-contributions.md) - Google Maps Contributions are user-submitted photos, videos, captions, reviews, edits, reports, and other signals that keep Google Maps fresh.
+* [Immersive Navigation](/maps/immersive-navigation.md) - Immersive Navigation is Google's richer Maps navigation experience using detailed 3D route rendering, route-context voice guidance, broader route previews, and AI-assisted interpre.
+* [Research: Google grounding with Maps APIs](/maps/grounding-maps-apis-research.md) - Research note comparing Google's Maps-grounded AI surfaces across Vertex AI, Grounding Lite, Contextual View, and Places API summaries.

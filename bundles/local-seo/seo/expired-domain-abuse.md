@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Expired Domain Abuse"
-description: "Buying an expired domain name and repurposing it to benefit the new owner by inheriting the ranking signals the previous site earned. Codified in SQRG §4.6.3 as a Lowest-rated spam."
+description: "Buying an expired domain name and repurposing it to benefit the new owner by inheriting the ranking signals the previous site earned, codified in SQRG §4.6.3 as a Lowest-rated spam category."
 tags: [concept, google, search-quality, seo, spam]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

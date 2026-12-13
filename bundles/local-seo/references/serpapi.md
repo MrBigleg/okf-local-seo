@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "SerpApi"
-description: "SerpApi is a real-time API platform for scraping search engine results pages (SERPs) across multiple search engines. Offers specialized APIs for Google AI Overviews, Google Maps, G."
+description: "SerpApi is a real-time API platform for scraping search engine results pages (SERPs) across multiple search engines, with specialized APIs for Google AI Overviews, Google Maps, Google Maps Photos, and other SERP features."
 resource: https://serpapi.com/
 publisher: "SerpApi"
 published: "2026-05-21"

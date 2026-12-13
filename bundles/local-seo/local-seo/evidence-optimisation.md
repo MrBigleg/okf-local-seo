@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Evidence Optimisation"
-description: "Evidence Optimisation is the process of making sure Google can clearly see, verify, and connect the real-world proof around a business — so it can confidently include that business."
+description: "Evidence Optimisation is the process of making sure Google can clearly see, verify, and connect the real-world proof around a business, so it can confidently include that business in Maps lists, recommendations, and AI-powered local answers."
 tags: [agentic-commerce, evidence-optimisation, gbp, local-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

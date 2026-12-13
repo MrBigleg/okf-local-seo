@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "New Gemini Features for Small Businesses | Grow with Google"
-description: "Live demo by Grow with Google showing Gemini's new, free AI tooling aimed at single-location small businesses — solopreneurs, retailers, restaurants, service trades. The headline c."
+description: "Live demo by Grow with Google showing Gemini's free AI tooling for single-location small businesses, headlined by GBP-aware Gemini, which reads the live profile to answer questions, audit missing fields, draft review replies, and build strategy."
 resource: https://www.youtube.com/watch?v=y2izXDTUMCA
 publisher: "External publisher"
 published: "2026-07-31"

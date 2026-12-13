@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Landing Page Optimization"
-description: "Landing Page Optimization is the discipline of improving a page built for a specific conversion action: signup, purchase, booking, demo, lead capture, click-through, or other measu."
+description: "Landing Page Optimization is the discipline of improving a page built for a specific conversion action: signup, purchase, booking, demo, lead capture, click-through, or other measurable event."
 tags: [conversion-rate-optimization, landing-pages, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "OneUp"
-description: "OneUp is a social media scheduling and management tool. For local SEO, its most relevant angle is Google Business Profile post scheduling for What's New posts, Event posts, and Off."
+description: "OneUp is a social media scheduling and management tool whose most relevant local SEO angle is Google Business Profile post scheduling for What's New, Event, and Offer posts."
 resource: https://www.oneupapp.io/
 publisher: "OneUp"
 published: "2026-05-20"

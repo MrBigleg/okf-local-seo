@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "SEO Competitor Analysis"
-description: "SEO competitor analysis is the practice of researching the sites that win organic visibility for target queries, then using their keywords, content, SERP positions, and backlinks t."
+description: "SEO competitor analysis is the practice of researching the sites that win organic visibility for target queries, then using their keywords, content, SERP positions, and backlinks to prioritize a better SEO strategy."
 tags: [competitor-analysis, seo, strategy]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

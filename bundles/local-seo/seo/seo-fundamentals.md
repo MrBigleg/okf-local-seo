@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "SEO"
-description: "Search engine optimization is the practice of improving organic search visibility, qualified traffic, and business outcomes by making pages useful for people and understandable to ."
+description: "Search engine optimization is the practice of improving organic search visibility, qualified traffic, and business outcomes by making pages useful for people and understandable to search engines."
 tags: [search, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

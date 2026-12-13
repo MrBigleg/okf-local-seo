@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Maps Code Assist"
-description: "Google Maps Code Assist is an experimental Model Context Protocol server for LLM clients building with Google Maps Platform. It retrieves current official documentation, terms, tru."
+description: "Google Maps Code Assist is an experimental Model Context Protocol server for LLM clients building with Google Maps Platform that retrieves current official documentation, terms, trust material, code samples, and official GitHub context at prompt time."
 resource: https://developers.google.com/maps/documentation/code-assist
 publisher: "Google Maps Platform"
 published: "2026-05-20"

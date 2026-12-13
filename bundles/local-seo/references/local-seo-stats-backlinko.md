@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "24 Must-Know Local SEO Statistics"
-description: "Source: Backlinko | Published: 2024-05-29 | Author: Backlinko (owned by Semrush)."
+description: "Backlinko's curated collection of local SEO statistics (published 2024-05-29) drawn from SOCi, Google, Whitespark, BrightLocal, and eMarketer."
 resource: https://backlinko.com/local-seo-stats
 publisher: "Backlinko (Semrush)"
 published: "2024-05-29"

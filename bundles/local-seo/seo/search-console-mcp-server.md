@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Search Console MCP Server"
-description: "A Search Console MCP Server is a Model Context Protocol (MCP) compliant bridge that exposes Google Search Console API methods as tools to LLM agents (such as Claude), allowing them."
+description: "A Search Console MCP Server is a Model Context Protocol bridge that exposes Google Search Console API methods as tools to LLM agents, allowing them to query site analytics, inspect indexing status, and manage sitemaps."
 tags: [concept, mcp, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

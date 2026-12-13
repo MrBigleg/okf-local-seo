@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "WP-Tonic — SEO Link building in 2026 THAT WORKS!"
-description: "In this WP-Tonic episode, Jonathan Denwood interviews David Quaid on link building in 2026. Quaid argues that the mechanics of PageRank have not fundamentally changed: Google still."
+description: "In this WP-Tonic episode, Jonathan Denwood interviews David Quaid on link building in 2026; Quaid argues that the mechanics of PageRank have not fundamentally changed and Google still relies on third-party validation because it does not fully trust publisher self-description."
 resource: https://youtu.be/UifPYNjMG78
 publisher: "External publisher"
 published: "2026-06-30"

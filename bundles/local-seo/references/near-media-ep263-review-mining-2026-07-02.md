@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "EP 263 - Stop Counting Stars: How to Mine Competitor Reviews for High-Converting Content Ideas"
-description: "Near Media Episode 263, published 2026-07-02. Guest: Celeste Gonzalez of Last Mile Retail. Hosted by Near Media (Mike Blumenthal, Greg Sterling). Duration and full audio: subscribe."
+description: "Near Media Episode 263 (2026-07-02) with Celeste Gonzalez of Last Mile Retail on using NLP APIs and scraping stacks to turn competitor review text into website FAQs, operational updates, and brand differentiators."
 resource: https://www.nearmedia.co/ep-263-stop-counting-stars-how-to-mine-competitor-reviews-for-high-converting-local-pages
 publisher: "External publisher"
 published: "2026-07-31"

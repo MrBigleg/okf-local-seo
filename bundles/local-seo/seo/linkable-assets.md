@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Linkable Assets"
-description: "A linkable asset is a simple, fun, useful, or interesting tool that people naturally want to share and link to. Unlike traditional content marketing, linkable assets are interactiv."
+description: "A linkable asset is a simple, fun, useful, or interesting tool that people naturally want to share and link to, typically an interactive tool that solves an immediate problem or provides entertainment."
 tags: [content-marketing, link-building, seo, tools, viral-marketing]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

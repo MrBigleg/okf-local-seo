@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Maps Platform Builder Agent"
-description: "This sparse clip captures Google's 'build with AI' entry point for Google Maps Platform. The available text is minimal, but it belongs with the Maps developer AI tooling cluster al."
+description: "A sparse clip of Google's 'build with AI' entry point for Google Maps Platform, belonging with the Maps developer AI tooling cluster alongside Google Maps Code Assist, Grounding Lite, Contextual View, and Grounding with Google Maps."
 resource: https://developers.google.com/maps/ai/build-with-ai
 publisher: "External publisher"
 published: "2026-05-20"

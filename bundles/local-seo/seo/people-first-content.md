@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "People-First Content"
-description: "Content created primarily to help people, not to manipulate search engine rankings. The framing Google Search Central uses to distinguish content its systems seek to reward from co."
+description: "Content created primarily to help people, not to manipulate search engine rankings: the framing Google Search Central uses to distinguish content its systems seek to reward from content they demote."
 tags: [concept, content-strategy, google, helpful-content, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Location-Based Landing Pages - Step by Step Guide (Alina Sabah)"
-description: "Source: onlinemarketinginct.com | Author: Alina Sabah."
+description: "Alina Sabah's narrative, content-writer-oriented guide to location landing pages."
 resource: https://onlinemarketinginct.com/how-to-write-location-based-landing-pages
 publisher: "Alina Sabah"
 published: "2025-04-05"

@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Restaurant Schema"
-description: "The Restaurant Schema.org type: the LocalBusiness subtype Google rewards with the most generous rich-result surface (review stars, hours, price range, menu link, reservations). Inh."
+description: "The Restaurant Schema.org type: the LocalBusiness subtype Google rewards with the most generous rich-result surface, inheriting the full LocalBusiness property set plus four restaurant-specific properties from FoodEstablishment."
 tags: [local-seo, on-page-seo, restaurants, schema, structured-data]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

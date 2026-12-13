@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Claude Co-work"
-description: "Claude Co-work refers to using Claude (Anthropic) with computer-use capability (browser automation) to execute SEO workflows — particularly local SEO/GBP management tasks. The term."
+description: "Claude Co-work refers to using Claude (Anthropic) with computer-use capability (browser automation) to execute SEO workflows, particularly local SEO and Google Business Profile management tasks."
 tags: [agent, ai, automation, local-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

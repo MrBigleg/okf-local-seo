@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "AI Assistant Business Profiles"
-description: "A claimable business profile inside an AI assistant is a distinct surface from a Google Business Profile: the assistant presents the business, the business can correct what it pres."
+description: "A claimable business profile inside an AI assistant is a distinct surface from a Google Business Profile: the assistant presents the business, the business can correct what it presents, and the assistant keeps its own qualified reporting on how it was presented."
 tags: [agentic, ai-search, business-profile, concept, local-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

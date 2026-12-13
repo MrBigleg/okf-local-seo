@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Introducing Search Generative AI performance reports in Search Console"
-description: "Google Search Central blog post, Wednesday, June 3, 2026. Author: Google Search Central team. URL: https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports."
+description: "Google Search Central blog post (3 June 2026) introducing Search Console reports for visibility in generative AI features, the first first-party Google measurement surface for AI-search visibility."
 resource: https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports
 publisher: "External publisher"
 published: "2026-07-31"

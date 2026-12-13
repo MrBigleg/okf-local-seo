@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "SEO Myth Debunking"
-description: "SEO myth debunking is the discipline of separating documented Google policy, observable search mechanics, and practical evidence from repeated SEO folklore. The value is not contra."
+description: "SEO myth debunking is the discipline of separating documented Google policy, observable search mechanics, and practical evidence from repeated SEO folklore, to keep weak diagnoses and bad client advice out of the work."
 tags: [concept, search-quality, seo, technical-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

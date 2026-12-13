@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Mika Lepisto — Reported SAB Location-Edit Attack Route"
-description: "Mika Lepisto reports a potential negative-SEO route against Google Maps service-area businesses (SABs). A URL parameter can expose the normally hidden Wrong Pin Location or Address."
+description: "Mika Lepisto reports a potential negative-SEO route against Google Maps service-area businesses, where a URL parameter can expose the normally hidden Wrong Pin Location or Address editor and let a user submit an address and pin change for review."
 resource: https://www.linkedin.com/posts/mikalepisto_i-found-a-local-seo-negative-attack-for-service-activity-7483534609775804417-4Je8
 publisher: "Mika Lepisto"
 published: "2026-07-25"

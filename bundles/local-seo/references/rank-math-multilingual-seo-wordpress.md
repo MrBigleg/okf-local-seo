@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Best SEO Practices for Multilingual Websites"
-description: "Jack from Rank Math SEO frames Multilingual SEO as a demand-led technical SEO decision, not a cosmetic site feature. The correct workflow is: prove market/language demand in analyt."
+description: "Jack from Rank Math SEO frames Multilingual SEO as a demand-led technical SEO decision, not a cosmetic site feature: prove language demand, choose a maintainable URL architecture, implement hreflang with self-canonicals, and localize each translated version."
 resource: https://youtu.be/9qH_8LbP6_Q
 publisher: "Rank Math SEO"
 published: "2026-05-20"

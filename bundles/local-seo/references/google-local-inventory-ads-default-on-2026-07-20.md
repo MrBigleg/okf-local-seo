@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google enabling Local Inventory Ads by default (effective Aug 2026)"
-description: "Google Ads Developer Blog, published 2026-07-20, effective 2026-08-31: https://ads-developers.googleblog.com/2026/07/enabling-local-inventory-ads-by-default.html."
+description: "Google Ads Developer Blog post (20 July 2026, effective 31 August 2026) announcing that Local Inventory Ads will be enabled by default in Shopping campaigns to align them with Performance Max Retail."
 resource: https://ads-developers.googleblog.com/2026/07/enabling-local-inventory-ads-by-default.html
 publisher: "External publisher"
 published: "2026-07-20"

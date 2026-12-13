@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Maps about page - Ask Maps"
-description: "Google's consumer-facing Maps page now foregrounds Ask Maps as part of 'your guide to anywhere,' emphasizing conversational local discovery, personalized recommendations, lists, an."
+description: "Google's consumer-facing Maps page now foregrounds Ask Maps as part of 'your guide to anywhere,' emphasizing conversational local discovery, personalized recommendations, lists, and group planning."
 resource: https://www.google.com/maps/about
 publisher: "Google Maps"
 published: "2026-05-25"

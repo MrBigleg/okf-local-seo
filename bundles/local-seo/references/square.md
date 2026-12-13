@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Square"
-description: "Square is named by Google as an initial partner for the U.S. rollout of food ordering in Ask Maps. The cited announcement does not define Square's exact integration scope, merchant."
+description: "Square is named by Google as an initial partner for the U.S. rollout of food ordering in Ask Maps; the cited announcement does not define Square's integration scope, merchant eligibility, economics, or geographic expansion."
 resource: https://squareup.com/
 publisher: "Square"
 published: "2026-08-08"

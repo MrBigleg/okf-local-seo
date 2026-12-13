@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "YMYL"
-description: "Topics whose content could significantly impact a person's health, financial stability, safety, or the welfare or well-being of society. Google holds pages on clear YMYL topics to ."
+description: "Topics whose content could significantly impact a person's health, financial stability, safety, or the welfare or well-being of society, which Google holds to the strictest quality bar because inaccuracies can cause real-world harm."
 tags: [concept, google, search-quality, seo, trust]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

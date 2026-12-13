@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Local Services Ads D-U-N-S verification requirements"
-description: "Google's Local Services Ads screening-and-verification help page was accessed on 2026-08-02. Search Engine Roundtable reported the newly surfaced requirement on 2026-07-31; the dur."
+description: "Google's Local Services Ads screening-and-verification help page, accessed on 2026-08-02 after Search Engine Roundtable reported a newly surfaced D-U-N-S verification requirement; the durable claims are limited to Google's own help page."
 resource: https://support.google.com/assistant/answer/6226575?hl=en
 publisher: "External publisher"
 published: "2026-07-31"

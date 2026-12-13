@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Semantic Completeness"
-description: "The forward-looking claim of the 2026 Geostore analysis: proximity, relevance, and prominence remain valid, but AI-driven local search adds a further requirement — enough structure."
+description: "The forward-looking claim of the 2026 Geostore analysis: proximity, relevance, and prominence remain valid, but AI-driven local search adds a further requirement of enough structured evidence for the system to reason about a place."
 tags: [ai-search, concept, local-seo, strategy]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

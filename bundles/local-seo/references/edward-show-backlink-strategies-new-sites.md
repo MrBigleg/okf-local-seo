@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "The Edward Show #1048 — Backlink Strategies for New Sites"
-description: "Edward responds to a Reddit post from Samuel Niesen (entrepreneur subreddit) asking how a brand-new AI tools directory site (DA ~5) can earn its first backlinks. He layers his own ."
+description: "Edward responds to a Reddit post asking how a brand-new AI tools directory site (DA ~5) can earn its first backlinks, layering his own commentary over the top Reddit responses."
 resource: https://youtu.be/5TE2mXQxuTU
 publisher: "External publisher"
 published: "2026-05-19"

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Business Profile Small Business Bulletin (July 2026)"
-description: "Official Google Business Profile Small Business Bulletin, dated 2026-07-10: https://support.google.com/business/thread/449491743?hl=en."
+description: "The 10 July 2026 Google Business Profile Small Business Bulletin, which reports that Google's automated calls to a business may collect operational details such as curbside pickup, parking, and walk-in acceptance and surface them on the profile in Search and Maps."
 resource: https://support.google.com/business/thread/449491743?hl=en
 publisher: "External publisher"
 published: "2026-07-10"

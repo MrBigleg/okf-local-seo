@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Local Pack"
-description: "The Local Pack (also called the 'Map Pack' or '3-Pack') is the block of local business results Google shows near the top of a SERP with local intent: a map plus typically three Goo."
+description: "The Local Pack (also called the 'Map Pack' or '3-Pack') is the block of local business results Google shows near the top of a SERP with local intent: a map plus typically three Google Business Profile listings with ratings, hours, and directions."
 tags: [google-business-profile, google-maps, local-seo, serp]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

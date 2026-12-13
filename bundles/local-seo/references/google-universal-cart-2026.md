@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Universal Cart 2026"
-description: "Google introduced Universal Cart as an intelligent shopping cart across Google surfaces, tying Gemini, Shopping Graph, UCP checkout, Google Pay, loyalty/payment perks, and AP2-styl."
+description: "Google introduced Universal Cart as an intelligent shopping cart across Google surfaces, tying Gemini, Shopping Graph, UCP checkout, Google Pay, loyalty/payment perks, and AP2-style agentic purchase controls together."
 resource: https://blog.google/products-and-platforms/products/shopping/google-shopping-cart
 publisher: "Vidhya Srinivasan"
 published: "2026-05-20"

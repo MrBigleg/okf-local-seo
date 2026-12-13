@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Content Strategy for Local SEO"
-description: "1. Education Before Selling: Knowledge transfer builds trust and authority."
+description: "Content framework and messaging strategies designed for local businesses and Local SEO agencies to build authority, attract local customers, and establish market expertise."
 tags: [authority-building, consultation-first, content-strategy, local-content, local-seo, trust-signals]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

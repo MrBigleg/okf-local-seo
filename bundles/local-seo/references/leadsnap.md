@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "LeadSnap"
-description: "LeadSnap is a CRM and rank-tracking / lead-generation platform. The clipped features page is thin, so this page should be treated as a seed market-intelligence note rather than a f."
+description: "LeadSnap is a CRM and rank-tracking / lead-generation platform; the clipped features page is thin, so this page is a seed market-intelligence note rather than a full product evaluation."
 resource: https://leadsnap.com/
 publisher: "LeadSnap"
 published: "2026-05-25"

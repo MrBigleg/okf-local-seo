@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google 'Review not posted' rejection emails with appeal path (observed)"
-description: "Contributors whose Google Maps reviews are rejected by Google's automated policy systems have been reported receiving a 'Review not posted' email that includes an appeal / second-a."
+description: "Contributors whose Google Maps reviews are rejected by Google's automated policy systems have been reported receiving a 'Review not posted' email that offers the review author an appeal or second-assessment path."
 resource: https://www.seroundtable.com/google-review-not-posted-email-41734.html
 publisher: "External publisher"
 published: "2026-07-23"

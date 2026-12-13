@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Inferred Personalization"
-description: "Inferred personalization is personalization derived from observed behavior and existing platform data rather than an explicit user opt-in to a richer personal-data feature. In the ."
+description: "Inferred personalization is personalization derived from observed behavior and existing platform data, such as search history, location behavior, AI-chat memory and usage patterns, rather than an explicit user opt-in to a richer personal-data feature."
 tags: [ai-search, google, local-seo, personalization, privacy]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

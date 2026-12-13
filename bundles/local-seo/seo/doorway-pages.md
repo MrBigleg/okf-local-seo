@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Doorway Pages"
-description: "A Google spam policy violation: sites or pages created to rank for specific, highly similar queries and funnel users into a common destination. The canonical example in the local S."
+description: "A Google spam policy violation: sites or pages created to rank for specific, highly similar queries and funnel users into a common destination, such as near-identical city pages that differ only in the city name."
 tags: [content-quality, google-spam-policy, local-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

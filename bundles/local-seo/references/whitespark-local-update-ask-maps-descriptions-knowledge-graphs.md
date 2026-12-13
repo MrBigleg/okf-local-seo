@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Whitespark Local Update — Ask Maps Analysis, GBP Descriptions Matter, Schema for Knowledge Graphs"
-description: "Whitespark Local Update with Claire Carlisle and Darren Shaw. Covers Rich Sänger's Ask Maps analysis (listings → recommendations; 3-5 results), Darren's reversed 12-year stance on ."
+description: "Whitespark Local Update with Claire Carlisle and Darren Shaw covering Ask Maps analysis, Darren's reversed stance on GBP descriptions, schema for internal knowledge graphs, ghost citation research, and Google's review moderation stats."
 resource: https://youtu.be/VbGAtEp0geA
 publisher: "External publisher"
 published: "2026-05-19"

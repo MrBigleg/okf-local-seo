@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Structured Menu"
-description: "The item-by-item, machine-readable menu format on a restaurant's Google Business Profile. Distinct from a menu link (URL to the site) or a menu photo/PDF. Structured menus are the ."
+description: "The item-by-item, machine-readable menu format on a restaurant's Google Business Profile, distinct from a menu link or a menu photo/PDF and described as the highest-signal menu format for GBP ranking and consumer conversion."
 tags: [gbp, local-seo, menu, restaurants]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

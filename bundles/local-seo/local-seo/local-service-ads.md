@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Local Service Ads"
-description: "Google's pay-per-lead ad format for service businesses. Distinct from Google Ads (pay-per-click) and from organic Google Business Profile optimization. LSAs place a business at the."
+description: "Google's pay-per-lead ad format for service businesses, distinct from pay-per-click Google Ads and organic Google Business Profile optimization, which places a business at the very top of Google Search results for high-intent local service queries."
 tags: [gbp, google-ads, local-seo, paid]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

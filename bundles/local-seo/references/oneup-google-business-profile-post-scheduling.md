@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "OneUp Google Business Profile Post Scheduling"
-description: "OneUp positions this page around scheduling Google Business Profile posts, including What's New posts, Event posts, and Offer posts. This is directly relevant to Google Posts and m."
+description: "OneUp's page on scheduling Google Business Profile What's New, Event, and Offer posts, relevant to Google Posts and multi-location GBP operations where manual posting does not scale."
 resource: https://www.oneupapp.io/google-my-business
 publisher: "External publisher"
 published: "2026-05-20"

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Sterling Sky — review posting blocks, patterns and durations (September 2026)"
-description: "Practitioner analysis published 2026-09-28 on Sterling Sky by Claudia Tomina (founder of Reputation Arm; Platinum Google Product Expert): https://www.sterlingsky.ca/review-posting-."
+description: "Practitioner analysis published 2026-09-28 on Sterling Sky by Claudia Tomina (founder of Reputation Arm; Platinum Google Product Expert) on the surge in Google review-posting blocks and the patterns behind them."
 resource: https://www.sterlingsky.ca/review-posting-blocks-are-surging-heres-the-data-plus-the-patterns-behind-them
 publisher: "Claudia Tomina"
 published: "2026-09-28"

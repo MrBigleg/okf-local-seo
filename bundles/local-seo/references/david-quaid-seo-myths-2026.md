@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Top SEO Myths of 2026 FULLY DEBUNKED!"
-description: "David Quaid frames 2026 SEO myth-busting as an evidence-discipline problem: SEOs, content writers, web developers, and LLM answers often repeat consensus claims without checking wh."
+description: "David Quaid frames 2026 SEO myth-busting as an evidence-discipline problem: SEOs, content writers, web developers, and LLM answers often repeat consensus claims without checking whether Google actually documents them."
 resource: https://youtu.be/4MYGhk1BcIY
 publisher: "David Quaid"
 published: "2026-05-25"

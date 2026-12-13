@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "The Edward Show — Sarvesh on Claude Co-work for Local SEO (22-Prompt Stack)"
-description: "Sarvesh (Alentra Marketing, 40-person agency) returns to The Edward Show to share his refined 22-prompt Claude Co-work stack for local SEO. He demonstrates how Claude's computer-us."
+description: "Sarvesh (Alentra Marketing) shares his 22-prompt Claude Co-work stack for local SEO on The Edward Show, demonstrating how Claude's computer-use capability automates GBP audits, competitor analysis, backlink research, and content strategy."
 resource: https://youtu.be/TM0BNUD5uh4
 publisher: "External publisher"
 published: "2026-05-19"

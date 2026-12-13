@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Near Media — Google Maps AI Shift: Why Brand Building, Reviews & Social Presence Are the New Local SEO"
-description: "The episode argues that Maps is shifting from direct directory lookup into algorithmic and AI-assisted discovery: Google-generated lists, publisher/creator lists, and Curated with ."
+description: "The episode argues that Maps is shifting from directory lookup to algorithmic and AI-assisted discovery, where Google-generated lists, publisher/creator lists, and Curated with Gemini facets make reviews, photos, UGC, brand searches, and community evidence more visible than keyword/profile optimisation alone."
 resource: https://youtu.be/1QRFMCvFQww
 publisher: "External publisher"
 published: "2026-06-19"

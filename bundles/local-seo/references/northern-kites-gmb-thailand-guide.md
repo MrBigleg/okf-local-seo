@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "The Complete Guide to Google My Business in Thailand (2025)"
-description: "A comprehensive guide to Google My Business in Thailand by Northern Kites, published May 2025. Covers GMB setup, optimization, reviews, posts, photos, Q&A, and local SEO strategy s."
+description: "A guide to Google My Business in Thailand by Northern Kites, published May 2025, covering GMB setup, optimization, reviews, posts, photos, Q&A, and local SEO strategy for the Thai market."
 resource: https://northernkites.com/the-complete-guide-to-google-my-business
 publisher: "External publisher"
 published: "2026-05-21"

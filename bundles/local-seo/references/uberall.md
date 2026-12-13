@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Uberall"
-description: "Uberall is a multi-location marketing platform positioned around listings management, location data, reviews/reputation, local social, local pages/store locator, analytics, integra."
+description: "Uberall is a multi-location marketing platform positioned around listings management, location data, reviews/reputation, local social, local pages/store locator, analytics, integrations, and AI-era local search visibility."
 resource: https://uberall.com/
 publisher: "Uberall"
 published: "2026-05-22"

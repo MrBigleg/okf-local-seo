@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Location Performance Optimization"
-description: "Location Performance Optimization (LPO) is Uberall’s enterprise framing for winning local and AI-mediated discovery across many physical locations. It wraps classic local SEO, list."
+description: "Location Performance Optimization (LPO) is Uberall's enterprise framing for winning local and AI-mediated discovery across many physical locations, wrapping local SEO, listings hygiene, reputation, local social, local pages, analytics, and AI/GEO monitoring into a single performance narrative."
 tags: [ai-search, concept, local-seo, multi-location]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

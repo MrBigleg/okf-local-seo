@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Local Landing Pages: A Guide to Creating Pages That Converts (Neil Patel)"
-description: "Source: neilpatel.com | Author: Neil Patel."
+description: "Neil Patel's 7-step framework for local landing pages, weighted toward conversion rate optimization rather than pure on-page SEO."
 resource: https://neilpatel.com/blog/the-step-by-step-guide-to-designing-local-landing-pages-that-convert
 publisher: "Neil Patel"
 published: "2026-02-12"

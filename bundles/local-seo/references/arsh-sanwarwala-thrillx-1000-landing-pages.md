@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "I studied 1000 landing pages and learned this"
-description: "Arsh Sanwarwala argues that the landing-page patterns winning in 2026 have moved beyond the old baseline CRO checklist. A benefit-driven above-the-fold section, social proof, outco."
+description: "Arsh Sanwarwala argues that the landing-page patterns winning in 2026 have moved beyond the old baseline CRO checklist, whose benefit-driven above-the-fold section, social proof, outcome imagery, and clear CTA are now table stakes."
 resource: https://youtu.be/_xo8LLa2JUY
 publisher: "Arsh Sanwarwala"
 published: "2026-05-20"

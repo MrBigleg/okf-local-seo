@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "E-E-A-T"
-description: "Not all YMYL information must come from credentialed experts. The guidelines explicitly carve out space for first-hand experience:."
+description: "Experience, Expertise, Authoritativeness, and Trust: the framework Google Search Quality Raters use to assess whether a page can be relied on for its stated purpose, with Trust at the center."
 tags: [concept, google, search-quality, seo, trust]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

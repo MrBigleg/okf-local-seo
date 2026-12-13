@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Search Quality Rater Guidelines (January 2025)"
-description: "The official manual Google gives its global army of human 'Search Quality Raters.' Not a ranking algorithm, but the evaluative framework Google itself uses to measure whether its a."
+description: "The official manual Google gives its human Search Quality Raters: not a ranking algorithm, but the evaluative framework Google uses to measure whether its algorithms are producing helpful results."
 resource: https://developers.google.com/search/docs/essentials/spam-policies
 publisher: "Google"
 published: "2025-01-23"

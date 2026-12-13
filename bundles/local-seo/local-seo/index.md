@@ -39,5 +39,4 @@
 * [Restaurant Schema](/local-seo/restaurant-schema.md) - The Restaurant Schema.org type: the LocalBusiness subtype Google rewards with the most generous rich-result surface (review stars, hours, price range, menu link, reservations). Inh.
 * [Second-Hand Evidence](/local-seo/second-hand-evidence.md) - This is the companion idea to Evidence Optimisation. Evidence Optimisation asks can Google see the proof that you're good? Second-Hand Evidence asks is Google being fed duff inform.
 * [Semantic Completeness](/local-seo/semantic-completeness.md) - The forward-looking claim of the 2026 Geostore analysis: proximity, relevance, and prominence remain valid, but AI-driven local search adds a further requirement — enough structure.
-* [Thai Localisation Glossary](/local-seo/thai-localisation-glossary.md) - Terminology inconsistency is the fastest way to break trust in Thai localisation — a brand name rendered three ways, or register swinging between overly casual and overly stiff, re.
 * [Webref](/local-seo/webref.md) - Google's layer that associates web documents with entities. It stores topicality, confidence, geographic metadata, and document-level scores.

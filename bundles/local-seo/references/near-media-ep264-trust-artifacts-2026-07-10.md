@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Near Media EP 264 — Why Small Businesses Need 'Trust Artifacts' in the Age of AI Search Friction (Raj Singh, Mozilla)"
-description: "Three local-SEO-relevant points:."
+description: "Near Media Episode 264 (2026-07-10) with Raj Singh of Mozilla argues that small business websites are now trust artifacts used to verify legitimacy, that llms.txt and MCP form the technical floor for AI-agent readability, and that LLM scraping and click fraud now shape hosting decisions."
 resource: https://www.nearmedia.co/ep-264-why-small-businesses-need-trust-artifacts-in-the-age-of-ai-search-friction-raj-raj-singh-mozilla
 publisher: "External publisher"
 published: "2026-07-10"

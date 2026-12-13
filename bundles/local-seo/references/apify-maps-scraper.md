@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Apify Maps Scraper"
-description: "A Google Maps scraper available on the Apify platform (via Compass). Extracts addresses, contact details, business leads with emails and job titles, reviews, prices, menus, and coo."
+description: "A Google Maps scraper available on the Apify platform (via Compass) that extracts addresses, contact details, business leads with emails and job titles, reviews, prices, menus, and coordinates from Google Maps."
 resource: https://apify.com/compass/crawler-google-places
 publisher: "Apify"
 published: "2026-05-21"

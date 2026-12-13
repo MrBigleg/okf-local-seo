@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "GConcepts"
-description: "A shared conceptual vocabulary inside Google that describes businesses, dishes, attributes, cuisines, service modes, and other concepts. It sits above the primary category visible ."
+description: "A shared conceptual vocabulary inside Google that describes businesses, dishes, attributes, cuisines, service modes, and other concepts, sitting above the primary category visible on a listing."
 tags: [concept, google-maps, local-seo, semantics]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

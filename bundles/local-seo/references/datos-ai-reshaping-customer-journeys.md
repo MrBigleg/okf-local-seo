@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Datos — How AI is Reshaping Customer Journeys"
-description: "The public landing page and linked preview PDF were accessible. The preview PDF includes introduction, executive summary, early AI-adoption findings, and the report outline, but no."
+description: "The public landing page and preview PDF of the Datos report on AI reshaping customer journeys, which include the introduction, executive summary, early AI-adoption findings, and report outline but not the later detailed journey examples and final takeaways."
 resource: https://datos.live/report/how-ai-is-reshaping-customer-journeys
 publisher: "External publisher"
 published: "2026-07-01"

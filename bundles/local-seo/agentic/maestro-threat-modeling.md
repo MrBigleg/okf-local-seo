@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "MAESTRO Threat Modeling"
-description: "MAESTRO is the Cloud Security Alliance's threat-modeling framework for agentic AI systems. It was created because traditional STRIDE analysis — Spoofing, Tampering, Repudiation, In."
+description: "MAESTRO is the Cloud Security Alliance's threat-modeling framework for agentic AI systems, created because traditional STRIDE analysis overlooks the multi-agent dynamics and emergent behaviours that arise once autonomous agents coordinate, retry, and act with delegated authority."
 tags: [ai-agents, payments, security, threat-modeling]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Zane Clements — GBP Consultant & Coach Website"
-description: "Zane Clements' personal website at zaneclements.co.uk. Zane is a GBP specialist offering coaching sessions, a 30-day GBP worksheet action plan, YouTube content, and email newslette."
+description: "Zane Clements' personal website at zaneclements.co.uk, where the GBP specialist offers coaching sessions, a 30-day GBP worksheet action plan, YouTube content, and an email newsletter."
 resource: https://zaneclements.co.uk
 publisher: "External publisher"
 published: "2026-05-21"

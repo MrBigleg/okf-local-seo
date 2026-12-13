@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Universal Commerce Protocol Guide"
-description: "Google's UCP guide describes Universal Commerce Protocol as an open standard for exposing merchant actions to AI Mode and Gemini, starting with direct buying. The clip is sparse, b."
+description: "Google's UCP guide describes Universal Commerce Protocol as an open standard for exposing merchant actions to AI Mode and Gemini, starting with direct buying, meant to turn AI interactions into transaction-capable commerce flows."
 resource: https://developers.google.com/merchant/ucp
 publisher: "External publisher"
 published: "2026-05-20"

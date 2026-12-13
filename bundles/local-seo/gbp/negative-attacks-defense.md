@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Local SEO Negative Attacks"
-description: "Local SEO negative attacks are actions intended to damage another business's visibility, trust, profile integrity, or platform eligibility rather than improve the attacker's own le."
+description: "Local SEO negative attacks are actions intended to damage another business's visibility, trust, profile integrity, or platform eligibility rather than improve the attacker's own legitimate evidence."
 tags: [black-hat, defensive-seo, gbp-security, local-seo, negative-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

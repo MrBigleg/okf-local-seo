@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Toast"
-description: "Toast is named by Google as an initial partner for the U.S. rollout of food ordering in Ask Maps. The cited announcement does not define Toast's exact integration scope, merchant e."
+description: "Toast is named by Google as an initial partner for the U.S. rollout of food ordering in Ask Maps; the cited announcement does not define Toast's integration scope, merchant eligibility, economics, or geographic expansion."
 resource: https://pos.toasttab.com/
 publisher: "Toast"
 published: "2026-08-08"

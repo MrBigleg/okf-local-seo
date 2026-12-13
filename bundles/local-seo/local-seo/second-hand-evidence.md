@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Second-Hand Evidence"
-description: "This is the companion idea to Evidence Optimisation. Evidence Optimisation asks can Google see the proof that you're good? Second-Hand Evidence asks is Google being fed duff inform."
+description: "The companion idea to Evidence Optimisation: where Evidence Optimisation asks whether Google can see the proof that you're good, Second-Hand Evidence asks whether Google is being fed duff information about you by someone else."
 tags: [aeo, ai-search, concept, evidence, reputation]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

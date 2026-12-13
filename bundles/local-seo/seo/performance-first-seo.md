@@ -34,10 +34,10 @@ sources:
 ### Code Splitting Strategy
 ```typescript
 // Dynamic imports for below-the-fold components
-const FAQ = dynamic(() => import("@/components/blocks/faq"));
-const GoogleBadgesCloud = dynamic(() => import("@/components/blocks/google-badges-cloud"));
-const HowItWorks = dynamic(() => import("@/components/blocks/how-it-works"));
-const LocalVisibilitySystem = dynamic(() => import("@/components/blocks/local-visibility-system"));
+const Faq = dynamic(() => import("@/components/Faq"));
+const Testimonials = dynamic(() => import("@/components/Testimonials"));
+const ServiceAreaMap = dynamic(() => import("@/components/ServiceAreaMap"));
+const ContactForm = dynamic(() => import("@/components/ContactForm"));
 ```
 
 **Benefits**:

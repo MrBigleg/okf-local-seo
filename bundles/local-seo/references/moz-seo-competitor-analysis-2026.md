@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Moz SEO Competitor Analysis Guide"
-description: "Moz's SEO competitor analysis guide is a six-file source collection that turns general SEO practice into a competitive research workflow: identify true search rivals, find keyword ."
+description: "Moz's SEO competitor analysis guide turns general SEO practice into a competitive research workflow: identify true search rivals, find keyword gaps, read the SERP, inspect competing content, and pursue realistic backlink opportunities."
 resource: https://moz.com/seo-competitor-analysis
 publisher: "Moz"
 published: "2026-04-15"

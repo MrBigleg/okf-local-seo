@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Google Dorks"
-description: "Google Dorks are advanced Google search operator queries used to inspect what Google has publicly indexed. In technical SEO, they are useful for quick reconnaissance of index expos."
+description: "Google Dorks are advanced Google search operator queries used to inspect what Google has publicly indexed, useful in technical SEO for quick reconnaissance of index exposure such as staging sites, parameter URLs, and public files."
 tags: [indexing, security, seo, technical-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

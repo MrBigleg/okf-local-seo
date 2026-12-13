@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Service-Area Business"
-description: "A service-area business (SAB) is a business that visits or delivers to customers directly and does not serve customers at its business address. Google distinguishes it from a hybri."
+description: "A service-area business (SAB) is a business that visits or delivers to customers directly and does not serve customers at its business address, which Google distinguishes from a hybrid business that also serves customers at a storefront."
 tags: [google-business-profile, local-seo, service-area-business]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

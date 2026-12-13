@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Keyword Research"
-description: "Keyword research is the process of discovering how an audience searches: the words they use, the demand behind those words, the intent of the query, and the format of content searc."
+description: "Keyword research is the process of discovering how an audience searches: the words they use, the demand behind those words, the intent of the query, and the format of content search engines currently reward."
 tags: [content-strategy, keyword-research, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

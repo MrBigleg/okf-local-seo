@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Local Search Forum GBP Post Scheduling Tools"
-description: "This forum clip captures the practical agency question: what software can schedule Google Business Profile posts across multiple locations?."
+description: "This forum clip captures the practical agency question of what software can schedule Google Business Profile posts across multiple locations."
 resource: https://localsearchforum.com/threads/scheduling-posts-for-multiple-locations.58978/#post-180170
 publisher: "External publisher"
 published: "2026-05-20"

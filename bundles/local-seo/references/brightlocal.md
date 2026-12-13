@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "BrightLocal"
-description: "A local SEO platform and research company. Known for annual consumer surveys (Local Consumer Review Survey, Local Business Discovery and Trust Report) that are the primary data sou."
+description: "A local SEO platform and research company known for annual consumer surveys (Local Consumer Review Survey, Local Business Discovery and Trust Report) that are primary data sources for local search behavior statistics."
 resource: https://www.brightlocal.com/
 publisher: "BrightLocal"
 published: "2026-04-13"

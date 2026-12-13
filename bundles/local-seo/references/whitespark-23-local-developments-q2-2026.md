@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Whitespark — 23 Local Developments You Need to Know About From Q2 2026"
-description: "The forwarded email from Darren Shaw / Whitespark Local Insider says:."
+description: "Whitespark's roundup of 23 local search developments from Q2 2026, including Gemini for GBP management, Ask Maps, social surfaces feeding GBP, schema for LLM recommendations, and escalating review risk."
 resource: https://whitespark.ca/blog/23-local-developments-you-need-to-know-about-from-q2-2026
 publisher: "Whitespark"
 published: "2026-06-26"

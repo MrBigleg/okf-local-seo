@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Uber Eats"
-description: "Uber Eats is named by Google as a coming-soon partner for food ordering in Ask Maps. The cited announcement does not give a launch date, market scope, merchant eligibility, integra."
+description: "Uber Eats is named by Google as a coming-soon partner for food ordering in Ask Maps; the cited announcement does not give a launch date, market scope, merchant eligibility, integration design, or commercial terms."
 resource: https://merchants.ubereats.com/
 publisher: "Uber"
 published: "2026-08-08"

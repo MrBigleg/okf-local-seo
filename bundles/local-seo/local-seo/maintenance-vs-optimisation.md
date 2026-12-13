@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Maintenance vs Optimisation"
-description: "Google Business Profile is not a setup task — it's a living system. Most 'optimisation' advice treats it as a checklist to tick once. But Google rewards predictability over time, n."
+description: "Google Business Profile is a living system, not a setup task: most 'optimisation' advice treats it as a checklist to tick once, but Google rewards predictability over time, not effort in bursts."
 tags: [concept, gbp, local-seo, philosophy]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

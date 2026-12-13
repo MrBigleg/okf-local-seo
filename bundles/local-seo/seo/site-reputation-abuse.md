@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Site Reputation Abuse"
-description: "A spam tactic where third-party content is published on a host site mainly to exploit the host's already-established ranking signals (which the host earned primarily from its first."
+description: "A spam tactic where third-party content is published on a host site mainly to exploit the host's already-established ranking signals, which the host earned primarily from its first-party content."
 tags: [concept, google, search-quality, seo, spam]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

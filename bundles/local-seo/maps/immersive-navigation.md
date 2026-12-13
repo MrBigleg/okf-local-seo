@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Immersive Navigation"
-description: "Immersive Navigation is Google's richer Maps navigation experience using detailed 3D route rendering, route-context voice guidance, broader route previews, and AI-assisted interpre."
+description: "Immersive Navigation is Google's richer Maps navigation experience using detailed 3D route rendering, route-context voice guidance, broader route previews, and AI-assisted interpretation of real-world route imagery."
 tags: [ai, google-maps, navigation]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

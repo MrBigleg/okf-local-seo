@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Cloud Agentic Commerce Retail AI"
-description: "Google Cloud frames agentic commerce as a shift from passive browsing to AI agents that can plan, recommend, build carts, support customers, and execute consented actions. The arti."
+description: "Google Cloud frames agentic commerce as a shift from passive browsing to AI agents that can plan, recommend, build carts, support customers, and execute consented actions, compressing discovery, service, and conversion into agent-mediated flows."
 resource: https://cloud.google.com/transform/a-new-era-agentic-commerce-retail-ai
 publisher: "Carrie Tharp and Darshan Kantak"
 published: "2026-01-11"

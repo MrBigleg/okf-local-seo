@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Page Quality Rating"
-description: "The Google rater's independent assessment of how well a page achieves its purpose. Scored on a sliding scale, independent of any specific query. Distinct from Needs Met Rating, whi."
+description: "The Google rater's independent assessment of how well a page achieves its purpose, scored on a sliding scale independent of any specific query, unlike the query-dependent Needs Met Rating."
 tags: [concept, google, search-quality, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

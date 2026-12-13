@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Local Brand Fame"
-description: "Introduced by Darren Shaw, 'local brand fame' represents how well-known a business brand is in its local community beyond traditional SEO metrics. This concept becomes crucial for ."
+description: "Introduced by Darren Shaw, 'local brand fame' represents how well-known a business brand is in its local community beyond traditional SEO metrics, a concept that becomes crucial for success in Ask Maps, AI Mode, and conversational local search systems."
 tags: [ai-search, ask-maps, brand-building, local-seo, ranking-factors]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

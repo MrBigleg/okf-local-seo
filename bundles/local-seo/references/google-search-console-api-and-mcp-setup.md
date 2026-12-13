@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Search Console API and MCP Setup"
-description: "This source outlines developer-level technical details for programmatically connecting websites/domains to Google Search Console (GSC). It defines the distinct APIs required (Searc."
+description: "Developer-level details for programmatically connecting websites to Google Search Console, covering the Search Console API and Google Site Verification API and setup configurations for community MCP servers that let AI agents query GSC properties."
 resource: https://developers.google.com/search/apis/indexing-api/v3/getting-started
 publisher: "External publisher"
 published: "2026-07-09"

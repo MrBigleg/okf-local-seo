@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Claude Code for SEO: 35 Use Cases"
-description: "Ahrefs' catalogue of 35 working Claude Code SEO workflows, each credited to the."
+description: "Ahrefs' catalogue of 35 working Claude Code SEO workflows, each credited to the practitioner who built it."
 resource: https://ahrefs.com/blog/claude-code-for-seo
 publisher: "Ahrefs Blog"
 published: "2026-09-30"

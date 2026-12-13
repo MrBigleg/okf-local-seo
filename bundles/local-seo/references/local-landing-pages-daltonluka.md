@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "How To Create Local Landing Pages That Rank (2026 Guide)"
-description: "Source: daltonluka.com | Author: Dalton Luka."
+description: "Dalton Luka's tactical on-page SEO checklist for local landing pages."
 resource: https://daltonluka.com/blog/local-landing-pages
 publisher: "Dalton Luka"
 published: "2022-07-28"

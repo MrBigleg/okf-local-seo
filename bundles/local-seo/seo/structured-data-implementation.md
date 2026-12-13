@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Structured Data Implementation"
-description: "// Centralized schema generation."
+description: "Technical framework and development patterns for implementing Schema.org structured data in websites to improve search engine understanding and rich snippet eligibility."
 tags: [implementation-patterns, json-ld, local-business, schema-org, structured-data, technical-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

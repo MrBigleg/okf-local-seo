@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Search Quality Rater"
-description: "A contracted human evaluator who assesses search results against Google's quality criteria. Raters work on many types of rating projects; the two most common are Page Quality (PQ) ."
+description: "A contracted human evaluator who assesses search results against Google's quality criteria, most commonly through Page Quality (PQ) rating and Needs Met (NM) rating projects."
 tags: [concept, google, role, search-quality, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

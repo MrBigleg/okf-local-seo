@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Maps Platform Places Insights expansion (July 2026)"
-description: "Official Google Maps Platform blog, 2026-07-23: https://mapsplatform.google.com/resources/blog/turning-raw-data-into-spatial-intelligence/."
+description: "Google Maps Platform blog post (23 July 2026) announcing that Places Insights is available in 50 countries and adds brand-presence data in the US, UK, Canada, and Australia."
 resource: https://mapsplatform.google.com/resources/blog/turning-raw-data-into-spatial-intelligence
 publisher: "External publisher"
 published: "2026-07-23"

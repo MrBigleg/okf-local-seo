@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "OpenAI 'Businesses in ChatGPT' — claimable business profiles, 28-day insights and Business Agents"
-description: "OpenAI introduced Businesses in ChatGPT in beta on 10 November 2026. The material below comes from three OpenAI first-party documents plus the supporting Terms and policy pages, al."
+description: "OpenAI introduced Businesses in ChatGPT in beta on 10 November 2026; this page draws on three OpenAI first-party documents plus the supporting Terms and policy pages, all fetched live on 2026-11-22."
 resource: https://openai.com/index/introducing-businesses-chatgpt
 publisher: "External publisher"
 published: "2026-11-10"

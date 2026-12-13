@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Near Media EP 266 — What Local Brand Means to Google and AI"
-description: "Near Media episode 266 features Cyrus Shepard, founder of Zyppy, with Greg Sterling and Mike Blumenthal. It frames local brand as an entity-and-demand problem: Google and AI system."
+description: "Near Media episode 266 with Cyrus Shepard frames local brand as an entity-and-demand problem: Google and AI systems need to distinguish the business, understand what it is relevant for, see third-party reputation evidence, and observe genuine demand."
 resource: https://www.nearmedia.co/ep-266-cyrus-shepard-what-local-brand-actually-means-to-google-and-ai
 publisher: "Near Media"
 published: "2026-07-22"

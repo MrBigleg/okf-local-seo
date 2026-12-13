@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Release Notes: All-New Google Maps — Ask Maps + Immersive Navigation Deep Dive"
-description: "Google Release Notes interview on the all-new Google Maps experience: Ask Maps for Gemini-powered conversational local discovery, and Immersive Navigation for richer AI-rendered dr."
+description: "Google Release Notes interview on the all-new Google Maps experience: Ask Maps for Gemini-powered conversational local discovery, and Immersive Navigation for richer AI-rendered driving guidance."
 resource: https://www.youtube.com/watch?v=YzZFdHzx-Y4
 publisher: "Google Release Notes — Logan Kilpatrick with Miriam Daniel and David Cronin"
 published: "2026-05-21"

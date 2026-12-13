@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "How to Sync Bing Places with Google Business Profile"
-description: "Source: daltonluka.com | Author: Dalton Luka."
+description: "Dalton Luka's step-by-step guide to importing Google Business Profile data into Bing Places instead of manually recreating a local listing from scratch."
 resource: https://daltonluka.com/blog/sync-bing-places-with-google-my-business
 publisher: "Dalton Luka"
 published: "2023-09-17"

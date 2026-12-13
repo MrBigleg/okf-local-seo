@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Zero-Click Content Strategy"
-description: "Traditional content marketing focused on driving clicks from search results to websites. Zero-click search features (featured snippets, AI overviews, local packs, knowledge panels)."
+description: "Content strategy for a search landscape where zero-click features such as featured snippets, AI Overviews, local packs, and knowledge panels answer queries directly in SERPs, reducing click-through to source content."
 tags: [ai-optimization, content-strategy, seo, zero-click]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

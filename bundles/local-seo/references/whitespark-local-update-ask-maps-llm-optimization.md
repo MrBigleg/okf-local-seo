@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Whitespark Local Update - Ask Maps, LLM Content Optimization & AI Mode for Local Businesses"
-description: "This Whitespark Local Update podcast episode covers six critical developments in local search and AI-driven discovery. Key themes include content strategy evolution for the zero-cl."
+description: "This Whitespark Local Update podcast episode covers six developments in local search and AI-driven discovery, including content strategy for a zero-click future, LLM content consumption, Ask Maps, and AI Mode optimization for local businesses."
 resource: https://youtu.be/9AaDmdjPpg0
 publisher: "External publisher"
 published: "2026-05-19"

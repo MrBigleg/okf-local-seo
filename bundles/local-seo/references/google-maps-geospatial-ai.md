@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Maps Geospatial AI"
-description: "Google Maps Platform's Geospatial AI page packages Builder Agent, Code Assist Toolkit, Grounding Lite, and Maps AI components as a developer stack for building AI-powered location ."
+description: "Google Maps Platform's Geospatial AI page packages Builder Agent, Code Assist Toolkit, Grounding Lite, and Maps AI components as a developer stack for building AI-powered location experiences."
 resource: https://mapsplatform.google.com/ai
 publisher: "Google Maps Platform"
 published: "2026-05-25"

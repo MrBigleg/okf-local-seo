@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Entity vs Listing"
-description: "The central thesis of the 2026 Geostore analysis, and the claim with the longest shelf life in it:."
+description: "The central thesis of the 2026 Geostore analysis: the listing is the interface and the entity sits underneath it, so the better objective is improving the representation Google can build of the entity itself."
 tags: [concept, google-maps, local-seo, strategy]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

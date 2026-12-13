@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Search Console"
-description: "Google Search Console (GSC) is a free web service provided by Google that allows webmasters to monitor indexing status, search analytics, core web vitals, and optimize visibility o."
+description: "Google Search Console (GSC) is a free Google web service that lets webmasters monitor indexing status, search analytics, and Core Web Vitals and optimize the visibility of their websites."
 resource: https://search.google.com/search-console/about
 publisher: "Google"
 published: "2026-07-09"

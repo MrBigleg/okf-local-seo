@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "How To Write A Google Business Profile Description For SEO"
-description: "Source: daltonluka.com | Author: Dalton Luka."
+description: "Dalton Luka's tactical copywriting checklist for the Google Business Profile description field."
 resource: https://daltonluka.com/blog/google-my-business-description
 publisher: "Dalton Luka"
 published: "2022-03-03"

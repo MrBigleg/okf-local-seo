@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "GBP Messaging is Back, Now with an AI Chatbot for Your Business"
-description: "Launchcodex article (by Tanner Medina, reviewed by Derick Do, updated 2026-06-26) tracing native Google Business Profile messaging from its July 2024 shutdown to its 2026 rebirth a."
+description: "Launchcodex article (by Tanner Medina, reviewed by Derick Do, updated 2026-06-26) tracing native Google Business Profile messaging from its July 2024 shutdown to its 2026 rebirth as an AI agent."
 resource: https://launchcodex.com/blog/seo-geo-ai/gbp-messaging-ai-chatbot
 publisher: "External publisher"
 published: "2026-07-31"

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Red Taxi: Scaling regional ride-hailing with Google Maps Platform"
-description: "Customer story on the Google Maps Platform blog. Deepak U Subramaniam (Director, Red Taxi) describes how a 13-year-old regional ride-hailing company in Tamil Nadu, India migrated f."
+description: "Google Maps Platform customer story describing how Red Taxi, a 13-year-old regional ride-hailing company in Tamil Nadu, India, migrated from raw Google Maps Platform APIs to the Mobility services bundle."
 resource: https://mapsplatform.google.com/resources/blog/red-taxi-scaling-regional-ride-hailing-with-google-maps-platform/?linkId=62572437
 publisher: "Google Maps Platform blog"
 published: "2026-07-01"

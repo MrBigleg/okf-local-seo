@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Near Media"
-description: "Near Media is a local-search and digital-commerce media/podcast publisher associated with Mike Blumenthal and Greg Sterling. In this wiki it is a high-signal source for Google Maps."
+description: "Near Media is a local-search and digital-commerce media/podcast publisher associated with Mike Blumenthal and Greg Sterling, used in this wiki as a high-signal source for Google Maps, local search, Google Business Profile, AI Search, ads, privacy, and platform-governance analysis."
 resource: https://www.nearmedia.co/
 publisher: "Near Media"
 published: "2026-06-02"

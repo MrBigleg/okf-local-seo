@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Small Business Bulletin (November 2026) — Maps messaging, Gemini Workspace access, AI hours, restaurant ordering controls"
-description: "Official Google Business Profile Small Business Bulletin, titled 'Google Small Business Bulletin 🎁 Holiday Checklist & New Features', posted 2026-11-05 14:07 by a named Google empl."
+description: "The November 2026 Google Business Profile Small Business Bulletin, covering the Message button on Google Maps listings, Workspace access and media uploads for Google Business Profile in Gemini, natural-language hours generation, restaurant ordering-link controls, and other feature updates."
 resource: https://support.google.com/business/thread/476642299
 publisher: "External publisher"
 published: "2026-11-05"

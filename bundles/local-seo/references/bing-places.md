@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Bing Places"
-description: "Bing Places for Business is Bing's local business listing product. It gives local businesses a profile surface for Bing local search results, similar in role to Google Business Pro."
+description: "Bing Places for Business is Bing's local business listing product, giving local businesses a profile surface for Bing local search results similar in role to Google Business Profile on Google."
 resource: https://www.bingplaces.com/
 publisher: "Microsoft"
 published: "2026-04-15"

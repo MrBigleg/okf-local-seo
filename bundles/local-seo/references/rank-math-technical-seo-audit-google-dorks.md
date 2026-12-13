@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Technical SEO Audit with Google Dorks (Step-by-Step Tutorial)"
-description: "Rank Math presents a lightweight technical SEO audit workflow using only Google Search operators. These checks are especially useful as a pre-audit triage layer for small-business,."
+description: "Rank Math presents a lightweight technical SEO audit workflow using only Google Search operators, useful as a pre-audit triage layer for small-business, WordPress, ecommerce, and local-service sites."
 resource: https://youtu.be/zS4m5UDikW4
 publisher: "Rank Math SEO"
 published: "2026-05-20"

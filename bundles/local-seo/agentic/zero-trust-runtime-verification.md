@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Zero-Trust Runtime Verification"
-description: "Zero-Trust Runtime Verification (ZTRV) is the source's security gateway pattern for agentic payment flows. It checks whether a mandate is being used once, in the correct context, b."
+description: "Zero-Trust Runtime Verification (ZTRV) is the source's security gateway pattern for agentic payment flows, checking whether a mandate is being used once, in the correct context, by the expected agent, for the expected task and merchant."
 tags: [ai-agents, payments, security]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-13
+
+* **Thai localisation glossary removed**: Deleted `local-seo/thai-localisation-glossary.md` and its entry in the [Local SEO index](/local-seo/index.md). The page was an empty seed scaffold for an internal translation workflow, not public agency knowledge, so it did not belong in the exported bundle. No other page linked to it.
+
 ## 2026-12-12
 
 * **Consolidation export from private second brain**: Exported public SEO, Local SEO, Google Business Profile, Google Maps, Search Console, and primary-source reference documents out of the private vault into `bundles/local-seo/` (all private, client, and internal operational material excluded; new pages marked `status: draft` without `verified`). Added the `/seo/` section for core/technical SEO, Search Console APIs, quality rater guidelines, and spam policies, added `/local-seo/`, `/gbp/`, `/maps/`, `/agentic/`, and `/references/` concepts and primary sources, updated [Maps Grounding Lite / Maps Experience agent tools](/agentic/grounding-google-maps.md) and [Google Business Profile](/gbp/google-business-profile.md) with December 2026 bulletin/platform updates, and bumped root `index.md` metadata to `okf_version: "0.3"`. Added agentic-commerce protocol concepts for [AP2](/agentic/agent-payments-protocol.md), [ACP](/agentic/agentic-commerce-protocol.md), [UCP](/agentic/universal-commerce-protocol.md) and [x402](/agentic/x402.md), grounded in the verified [protocol reference](/references/agentic-commerce-protocols.md). Stripped vault ingest bookkeeping, wikilinks, internal product notes and personal attribution from the exported pages.

@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Scaled Content Abuse"
-description: "Generating many pages with little effort or originality, no editing, and no manual curation, primarily to benefit the site owner rather than visitors. Codified in SQRG §4.6.5 as a ."
+description: "Generating many pages with little effort or originality, no editing, and no manual curation, primarily to benefit the site owner rather than visitors, codified in SQRG §4.6.5 as a Lowest-quality spam category."
 tags: [ai, concept, google, search-quality, seo, spam]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "A new resource for optimizing for generative AI in Google Search"
-description: "Google Search Central blog post by John Mueller, Friday, May 15, 2026. URL: https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing."
+description: "Google Search Central blog post by John Mueller (15 May 2026) introducing the first dedicated top-level Google Search Central guide page for generative-AI-search optimization."
 resource: https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing
 publisher: "External publisher"
 published: "2026-07-31"

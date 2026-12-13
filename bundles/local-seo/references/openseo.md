@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "OpenSEO"
-description: "OpenSEO (every-app/open-seo,."
+description: "OpenSEO (every-app/open-seo, openseo.so) is an open-source, MIT-licensed SEO tool positioned as a pay-as-you-go alternative to Semrush and Ahrefs."
 resource: https://github.com/open-seo-project/openseo
 publisher: "Open-source project"
 published: "2026-09-26"

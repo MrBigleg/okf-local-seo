@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "URL Inspection API"
-description: "A Google-provided API that returns the index status for a URL — the same information shown when inspecting a URL in the Search Console UI, but callable programmatically and therefo."
+description: "A Google-provided API that returns the index status for a URL, the same information shown when inspecting a URL in the Search Console UI, but callable programmatically and therefore in bulk."
 tags: [api, google-search-console, indexing, seo, technical-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

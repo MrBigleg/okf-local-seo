@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Claude Code and Google Search Console SEO Reporting"
-description: "The article describes using Claude Code as a local reporting environment for Google Search Console data. Instead of building rigid dashboards ahead of time, the workflow uses a cod."
+description: "The article describes using Claude Code as a local reporting environment for Google Search Console data, with a coding agent connecting to GSC exports or APIs, processing data locally, and generating custom charts or reports for stakeholder questions."
 resource: https://searchengineland.com/build-custom-seo-reports-claude-code-google-search-console-477894
 publisher: "Bruce Clay"
 published: "2026-05-19"

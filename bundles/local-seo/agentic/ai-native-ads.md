@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "AI-Native Ads"
-description: "AI-native ads are ad formats designed to appear inside conversational, generated, or AI-mediated answer experiences rather than around a traditional search-results page. They can b."
+description: "AI-native ads are ad formats designed to appear inside conversational, generated, or AI-mediated answer experiences rather than around a traditional search-results page, and can be dynamically generated, context-aware, and blended into AI Mode, shopping flows, recommendations, or highlighted answers."
 tags: [ads, agentic-commerce, ai-search, google, google-maps]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

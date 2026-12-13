@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Already Knows Everything About You — And Their New AI Features Make It Worse"
-description: "Mike Blumenthal summarizes the DOJ complaint against BEST / Premium Home Service and CEO Yossef Bernath. The allegation is unusually large for local search: roughly 15,000 fake Goo."
+description: "Mike Blumenthal summarizes the DOJ complaint against BEST / Premium Home Service and CEO Yossef Bernath, alleging roughly 15,000 fake Google Business Profiles, fake reviews, and about $79M in illicit gains."
 resource: https://youtu.be/ppSjHpGJkfg
 publisher: "Mike Blumenthal and Greg Sterling"
 published: "2026-05-21"

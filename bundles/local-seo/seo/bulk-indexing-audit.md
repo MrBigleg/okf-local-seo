@@ -38,8 +38,8 @@ Step 3 is where the value is: the **intersection of "had traffic" and "no longer
 
 ## Design notes worth keeping
 
-- **The threshold is ~1,000 URLs.** Below it, the GSC UI with a regex filter does the job and no code is needed. Above it, the API is mandatory. Do not build a pipeline for a site that doesn't need one.
-- **The URL export must be complete, not sampled.** A partial input list makes the output unusable for the question being asked.
+- **The threshold is ~1,000 URLs.** Below it, the GSC UI with a regex filter does the job and no code is needed. Above it, the API is the practical route, though it has its own limits (next point). Do not build a pipeline for a site that doesn't need one.
+- **Aim for a complete URL export, and know where the API stops.** A partial input list leaves the "how many of ours are gone?" question only partly answered. The Search Analytics API returns at most 25,000 rows a request (page with `startRow`) and Google documents a cap of 50,000 rows a day for each search type in a property, so on large sites the export can be incomplete even when paged. Treat it as "URLs Search Console reports" and fill the gaps from sitemaps, a crawl, and URL Inspection checks. See [Completeness limits](/seo/search-analytics-api.md#completeness-limits).
 - **Quota is per property, not per site.** The daily URL Inspection cap multiplies across domain / directory / URL-prefix properties. See [URL Inspection API](/seo/url-inspection-api.md).
 - **The same template runs in reverse for recovery.** The source notes it identifies URLs that dropped *and came back* — so re-running it after a while is a recovery tracker, not only a loss report.
 - **Output is a table, so it filters.** Group by `coverageState` and the shape of the problem appears immediately: one dominant reason usually implies one cause.

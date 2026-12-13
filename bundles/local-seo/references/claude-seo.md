@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Claude SEO"
-description: "Claude SEO is an open-source Claude Code-oriented SEO tooling project by Daniel Agrici. The clipped audit page describes a multi-agent SEO audit workflow with specialized agents an."
+description: "Claude SEO is an open-source Claude Code-oriented SEO tooling project by Daniel Agrici whose audit page describes a multi-agent SEO audit workflow with specialized agents and a 0-100 health score."
 resource: https://github.com/AgriciDaniel/claude-seo
 publisher: "Open-source project"
 published: "2026-05-25"

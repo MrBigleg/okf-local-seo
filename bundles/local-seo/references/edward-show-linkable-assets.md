@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "The Edward Show #1037 — Linkable Assets"
-description: "Edward demonstrates the power of linkable assets through three compelling case studies, showing how simple tools can earn thousands of backlinks organically. He provides practical ."
+description: "Edward demonstrates through three case studies how simple tools can earn thousands of backlinks organically, with practical AI prompts for ideation and specific distribution strategies."
 resource: https://youtu.be/-1Q5HHatvoc
 publisher: "External publisher"
 published: "2026-05-19"

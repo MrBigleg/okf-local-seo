@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Agentic Web Traffic"
-description: "Agentic Web Traffic is the shift from the web being mostly visited by humans to being substantially visited by bots, crawlers, and AI agents acting on behalf of humans, companies, ."
+description: "Agentic Web Traffic is the shift from the web being mostly visited by humans to being substantially visited by bots, crawlers, and AI agents acting on behalf of humans, companies, and models."
 tags: [agentic-web, ai-search, economics, infrastructure]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

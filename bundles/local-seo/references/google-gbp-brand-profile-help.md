@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "About Google Business Profile & Brand Profile"
-description: "Google Help article explaining the difference between Business Profiles and Brand Profiles on Google. GBP helps businesses connect with customers through Maps and Search, while Bra."
+description: "Google Help article explaining the difference between Business Profiles, which help businesses connect with customers through Maps and Search, and Brand Profiles, which manage brand-level presence on Google."
 resource: https://support.google.com/business/answer/16394780?hl=en
 publisher: "External publisher"
 published: "2026-05-21"

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Datos"
-description: "Datos is a clickstream and consumer-behavior data provider associated with Semrush. In this wiki it matters as a source for real-world journey, panel, and clickstream evidence abou."
+description: "Datos is a clickstream and consumer-behavior data provider associated with Semrush, used in this wiki as a source for real-world journey, panel, and clickstream evidence about how people move between AI assistants, search engines, ecommerce, communities, and brand websites."
 resource: https://datos.live/
 publisher: "Datos"
 published: "2026-07-01"

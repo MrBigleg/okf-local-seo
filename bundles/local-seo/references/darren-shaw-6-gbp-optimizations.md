@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "6 Google Business Profile Optimizations Almost Nobody Is Using"
-description: "Most GBP listings underperform not because they're bad, but because everyone optimizes them the same way. Darren Shaw shares six advanced GBP optimizations that provide a genuine c."
+description: "Darren Shaw shares six advanced Google Business Profile optimizations that provide a genuine competitive edge, many of which are almost never used by businesses."
 resource: https://youtu.be/HvOwAYj1AHU
 publisher: "Darren Shaw"
 published: "2026-05-19"

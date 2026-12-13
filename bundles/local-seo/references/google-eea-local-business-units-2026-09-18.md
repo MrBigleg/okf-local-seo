@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google EEA aggregator and supplier units add local business queries (Search Central changelog, 2026-09-18)"
-description: "Google's Search Central changelog entry for 18 September 2026 records that the aggregator unit and supplier unit — the two Search result units built for the European Economic Area ."
+description: "Google's Search Central changelog entry for 18 September 2026 records that the aggregator unit and supplier unit, the two Search result units built for the European Economic Area (EEA), were updated to include support for local business queries."
 resource: https://developers.google.com/search/updates
 publisher: "Google (Search Central + Actions Center — Local Vertical Search Service)"
 published: "2026-09-18"

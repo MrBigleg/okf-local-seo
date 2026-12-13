@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Net-New Local Knowledge"
-description: "Net-New Local Knowledge is specific, reputable, real-world information that AI models and generic web summaries do not already know: the small local details, constraints, proof poi."
+description: "Net-New Local Knowledge is specific, reputable, real-world information that AI models and generic web summaries do not already know: the small local details, constraints, proof points, and lived context that help an assistant answer a user's exact situation."
 tags: [ai-search, content, evidence, local-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

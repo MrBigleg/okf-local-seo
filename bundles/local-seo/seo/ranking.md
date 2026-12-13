@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Ranking"
-description: "Ranking is the ordering of indexed content by expected usefulness for a query. In Moz's framing, ranking happens after Search Engine Crawling and Indexing: a page must first be fou."
+description: "Ranking is the ordering of indexed content by expected usefulness for a query, which in Moz's framing happens after crawling and indexing: a page must first be found and stored before it can compete."
 tags: [ranking, search, seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

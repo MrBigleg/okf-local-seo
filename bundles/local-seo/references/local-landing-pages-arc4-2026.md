@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Local Landing Pages: Complete Guide to Boost Local SEO Rankings in 2026 (Arc4)"
-description: "Source: arc4.com | Author: Arc4."
+description: "Arc4's 2026 local landing page guide, the most multi-location operationally-focused of the four 2026 landing page guides."
 resource: https://arc4.com/local-landing-pages
 publisher: "Arc4"
 published: "2025-11-13"

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "The CEO of Google Just Warned Home Service Businesses About AI Search"
-description: "Phlash Consulting argues that home service businesses should treat agentic search as an approaching demand-shift, not a cosmetic SEO update. The video’s practical claim is that bus."
+description: "Phlash Consulting argues that home service businesses should treat agentic search as an approaching demand shift, because AI systems that complete tasks will select businesses on reviews, availability, pricing, proof, and booking paths rather than keyword rankings."
 resource: https://www.youtube.com/watch?v=c6IdnGx4Ots
 publisher: "Phlash Consulting"
 published: "2026-05-26"

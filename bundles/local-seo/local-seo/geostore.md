@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Geostore"
-description: "Google's internal system for representing geographic entities. It is the layer that sits underneath the Maps listing. Where the listing is an assembled interface, Geostore holds th."
+description: "Google's internal system for representing geographic entities: the layer underneath the Maps listing that holds the canonical representation of the place, where the listing is only an assembled interface."
 tags: [concept, geostore, google-maps, local-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

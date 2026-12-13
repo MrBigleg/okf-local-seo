@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Maps Platform Code Assist Toolkit"
-description: "Google Maps Code Assist is an experimental MCP server that lets LLM clients retrieve official Google Maps Platform documentation, terms, trust-center material, code samples, and of."
+description: "Google Maps Code Assist is an experimental MCP server that lets LLM clients retrieve official Google Maps Platform documentation, terms, trust-center material, code samples, and official GitHub repository context at prompt time."
 resource: https://developers.google.com/maps/ai/code-assist
 publisher: "External publisher"
 published: "2026-05-20"

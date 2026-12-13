@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "EV Trip Planning"
-description: "EV Trip Planning is route planning that accounts for battery state, vehicle characteristics, traffic, elevation, weather, charger availability, charging time, and estimated arrival."
+description: "EV Trip Planning is route planning that accounts for battery state, vehicle characteristics, traffic, elevation, weather, charger availability, charging time, and estimated arrival charge."
 tags: [ev, google-maps, navigation]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Moz"
-description: "SEO software company (founded 2004 as SEOmoz by Rand Fishkin) known for educational content, the Moz Blog, Moz Academy, and a product suite covering organic SEO (Moz Pro), local SE."
+description: "SEO software company (founded 2004 as SEOmoz by Rand Fishkin) known for educational content, the Moz Blog, Moz Academy, and a product suite covering organic SEO (Moz Pro), local SEO (Moz Local), and link data (Link Explorer)."
 resource: https://moz.com/
 publisher: "Moz"
 published: "2026-04-13"

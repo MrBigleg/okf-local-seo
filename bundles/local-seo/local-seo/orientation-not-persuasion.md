@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Orientation Not Persuasion"
-description: "Most decisions on Google Maps are orientation problems, not persuasion problems. Customers don't want to be convinced — they want to feel steady about a choice they've already half."
+description: "Most decisions on Google Maps are orientation problems, not persuasion problems: customers don't want to be convinced, they want to feel steady about a choice they've already half-made."
 tags: [concept, gbp, local-seo, philosophy]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

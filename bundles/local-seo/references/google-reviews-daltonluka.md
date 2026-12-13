@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "How to Get More Google Reviews (2026 Guide)"
-description: "Source: daltonluka.com | Author: Dalton Luka."
+description: "Dalton Luka's tactical guide for building repeatable Google Business Profile review acquisition workflows."
 resource: https://daltonluka.com/blog/how-to-get-more-google-reviews
 publisher: "Dalton Luka"
 published: "2023-07-13"

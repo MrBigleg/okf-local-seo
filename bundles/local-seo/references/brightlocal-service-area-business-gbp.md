@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "How to Set Up and Optimize Your Service-Area Business in GBP"
-description: "BrightLocal guide by Stephanie Newton covering pure service-area businesses, hidden-address setup, local ranking implications, Maps visibility, spam trust signals, and ongoing opti."
+description: "BrightLocal guide by Stephanie Newton covering pure service-area businesses, hidden-address setup, local ranking implications, Maps visibility, spam trust signals, and ongoing optimization."
 resource: https://www.brightlocal.com/learn/gbp-for-service-area-businesses
 publisher: "Stephanie Newton"
 published: "2020-01-22"

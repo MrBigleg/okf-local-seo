@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Payment Mandates"
-description: "Payment mandates are signed authorization artifacts used in Agent Payments Protocol flows. They encode what a user approved, what an AI agent may do, and what payment networks or i."
+description: "Payment mandates are signed authorization artifacts used in Agent Payments Protocol flows that encode what a user approved, what an AI agent may do, and what payment networks or issuers should evaluate before allowing an agentic transaction."
 tags: [ai-agents, payments, security]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

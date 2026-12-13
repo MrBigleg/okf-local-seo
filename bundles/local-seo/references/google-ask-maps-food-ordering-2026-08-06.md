@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Ask Maps food ordering and agentic actions"
-description: "Google's 6 August 2026 announcement moves Ask Maps beyond conversational recommendations into multi-step local action. The clearest example is restaurant ordering: a user can speci."
+description: "Google's 6 August 2026 announcement moves Ask Maps beyond conversational recommendations into multi-step local action, led by restaurant ordering in which Ask Maps finds suitable open restaurants and adds the requested dish to a cart for the user to review and complete."
 resource: https://blog.google/products-and-platforms/products/maps/order-food-in-ask-maps
 publisher: "Google"
 published: "2026-08-06"

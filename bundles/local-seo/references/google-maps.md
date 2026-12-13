@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Maps"
-description: "Google Maps is Google's local discovery and navigation platform. It is the main consumer surface where Google Business Profile data appears in map results, place pages, directions,."
+description: "Google Maps is Google's local discovery and navigation platform and the main consumer surface where Google Business Profile data appears in map results, place pages, directions, reviews, photos, menus, and booking or ordering flows."
 resource: https://maps.google.com/
 publisher: "Google"
 published: "2026-04-15"

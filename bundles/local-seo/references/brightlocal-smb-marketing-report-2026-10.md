@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "BrightLocal — Small Business Marketing Report 2026: owners underrate Google, consumers still verify there"
-description: "Two BrightLocal research releases, read together because they measure the same journey from opposite ends:."
+description: "Two 2026 BrightLocal research releases read together: small business owners rank Google fifth as a source of new customers, while 61% of consumers started their most recent local search on Google."
 resource: https://www.brightlocal.com/research/smb-report-google
 publisher: "External publisher"
 published: "2026-10-21"

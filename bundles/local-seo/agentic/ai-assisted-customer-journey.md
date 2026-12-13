@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "AI-Assisted Customer Journey"
-description: "An AI-assisted customer journey is a buying or decision journey where AI systems participate alongside search engines, social platforms, communities, marketplaces, ecommerce sites,."
+description: "An AI-assisted customer journey is a buying or decision journey where AI systems participate alongside search engines, social platforms, communities, marketplaces, ecommerce sites, brand websites, and review surfaces."
 tags: [ai-search, commerce, consumer-behavior, customer-journeys, local-seo]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft

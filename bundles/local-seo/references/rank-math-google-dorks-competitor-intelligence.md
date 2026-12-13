@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Google Dorking for Competitor SEO Intelligence"
-description: "Jack from Rank Math demonstrates how to use Google Dorks (advanced search operators) as a free competitive intelligence layer — no paid SEO tools required. The video covers 10+ dor."
+description: "Jack from Rank Math demonstrates how to use Google Dorks (advanced search operators) as a free competitive intelligence layer, with 10+ dork templates for uncovering competitor keyword clusters, mentions, citations, and content output."
 resource: https://youtu.be/YQd0dPLQow8
 publisher: "Rank Math SEO"
 published: "2026-05-20"

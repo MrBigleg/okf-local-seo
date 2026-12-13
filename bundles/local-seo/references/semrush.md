@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Semrush"
-description: "Semrush is an SEO and digital marketing platform. In this wiki, Semrush appears as the parent/context provider for Datos and the Semrush Journeys data referenced in datos-ai-reshap."
+description: "Semrush is an SEO and digital marketing platform that appears in this wiki as the parent/context provider for Datos and the Semrush Journeys data on AI reshaping customer journeys."
 resource: https://www.semrush.com/
 publisher: "Semrush"
 published: "2026-07-01"

@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Whitespark — 22 Local SEO Developments From Q3 2026 (quarterly roundup)"
-description: "Whitespark's quarterly local-search roundup (Miriam Ellis, 2026-10-08) covering Q3 2026. This page records only the deltas — the items whose substance is not already in the wiki — ."
+description: "Whitespark's quarterly local-search roundup (Miriam Ellis, 2026-10-08) covering Q3 2026, recorded here only for the items not already in the wiki, together with their evidence class."
 resource: https://whitespark.ca/blog/22-local-seo-developments-you-need-to-know-about-from-q3-2026
 publisher: "Whitespark"
 published: "2026-10-08"

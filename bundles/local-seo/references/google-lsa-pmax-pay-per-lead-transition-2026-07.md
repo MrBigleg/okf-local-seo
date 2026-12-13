@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Local Services Ads transition to Performance Max campaigns with pay-per-lead goals"
-description: "Google Ads Help document accessed 2026-07-26: https://support.google.com/google-ads/answer/17213585."
+description: "Google Ads Help document (accessed 2026-07-26) stating that Google is moving existing Local Services Ads campaigns into a specialised Performance Max campaign type with pay-per-lead goals."
 resource: https://support.google.com/google-ads/answer/17213585
 publisher: "External publisher"
 published: "2026-07"

@@ -16,3 +16,7 @@
 # AI Search
 
 * [AI search impact on local](/local-seo/ai-search-local.md) - How AI assistants change local discovery, and where they source business facts.
+
+# Regional search surfaces
+
+* [EEA and South Africa aggregator and supplier features](/local-seo/eea-aggregator-supplier-features.md) - The multi-provider block and its direct-provider neighbour, the query types each covers, and the conditions for appearing in AI Mode and AI Overviews.

@@ -19,11 +19,15 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 * [Google AI features & your website](/references/google-ai-optimization-guide.md) - Google's primary-source guidance on AI search.
 * [Google — Influencing title links](/references/google-title-links.md) - How Google builds and rewrites search result titles; best practices for `<title>` elements.
 
+# Regional search surfaces (EEA & South Africa)
+
+* [Google — Aggregator and supplier features in Search](/references/google-aggregator-supplier-features.md) - The multi-provider aggregator feature and the direct-provider supplier feature: EEA and South Africa availability, the AI Mode and AI Overviews extension, data-feed routes, and the Search Console generative-AI inclusion condition.
+
 # Agentic & maps AI (primary sources)
 
 * [Google — Ask Maps announcement](/references/google-ask-maps.md) - Primary announcement of the Gemini-powered Ask Maps experience.
 * [Agentic commerce protocols](/references/agentic-commerce-protocols.md) - UCP, AP2, ACP and x402 — specs, backers and scope.
-* [Google — Maps grounding for AI](/references/google-maps-grounding.md) - Full grounding, Grounding Lite, and Places API AI summaries.
+* [Google — Maps grounding for AI](/references/google-maps-grounding.md) - Full grounding, Maps Experience agent tools (formerly Maps Grounding Lite), and Places API AI summaries.
 * [Google — Get started with Business Agent](/references/google-business-agent.md) - Eligibility and data sources for Business Agent.
 * [Lastmile Retail high-dollar purchase survey](/references/lastmile-high-dollar-survey.md) - Consumer demand for real-time local availability.
 * [Google — curated lists in Google Maps](/references/google-maps-curated-lists.md) - March 2024 announcement of the Trending, Top and Gems city lists and publisher lists.
@@ -64,6 +68,7 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 
 # Bundle governance
 
+* [Verification report — 2026-12-06, Maps agent tools](/references/verification-report-2026-12-06-maps-agent-tools.md) - The Maps grounding concept and reference pages re-verified after Maps Grounding Lite became Maps Experience agent tools and launched as generally available; name, launch status, tool inventory and billing split corrected.
 * [Verification report — 2026-12-03, Google Posts](/references/verification-report-2026-12-03-google-posts.md) - The network-promotions and post view reporting sections checked claim by claim against Google's policy pages and the September 2026 bulletin; one wording alignment, `verified` restored.
 * [Verification report — 2026-12-03, GBP verification video hand-off](/references/verification-report-2026-12-03-gbp-verification-video-handoff.md) - The recorded-video API hand-off section of the GBP verification playbook checked claim by claim against Google's developer reference and help pages; no corrections, `verified` restored.
 * [Verification report — 2026-11-29, reference refresh](/references/verification-report-2026-11-29-reference-refresh.md) - Four reference pages reviewed claim by claim; Whitespark weightings claim corrected, DataForSEO Reviews endpoint qualified, Ads and LSA pages reconfirmed unchanged.

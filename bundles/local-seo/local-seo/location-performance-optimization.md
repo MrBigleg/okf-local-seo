@@ -23,7 +23,3 @@ Location Performance Optimization (LPO) is Uberall’s enterprise framing for wi
 - Local pages and store locator infrastructure.
 - Analytics, local performance scoring, and benchmarking.
 - AI search / GEO monitoring for how assistants and answer engines mention locations.
-
-## Why it matters competitively
-
-LPO is a strong boardroom label. It makes “GBP/listings management” sound bigger, more strategic, and more AI-era than traditional local SEO. A reseller can use it to sell centralized control to franchises, chains, and multi-location operators.

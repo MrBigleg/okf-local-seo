@@ -68,14 +68,10 @@ A repeatable, low-tech audit:
 
 The deliverable is not a score. It is a short list of specific false statements, where each came from, and what to do about it. That is Digital PR with a target rather than a spray.
 
-## Why it is a credible pitch
+## Why it fits Google's guidance
 
-Google Search Central's 2026-05-15 guidance (via John Mueller) publicly dismisses most vendor "AEO/GEO" toolkits and insists the real discipline is closer to classical [Local SEO](/local-seo/index.md). Any pitch framed as an AI ranking trick lands in the bucket Google has already rubbished.
+Google Search Central's 2026-05-15 guidance (via John Mueller) publicly dismisses most vendor "AEO/GEO" toolkits and insists the real discipline is closer to classical [Local SEO](/local-seo/index.md). Any approach framed as an AI ranking trick lands in the bucket Google has already rubbished.
 
 This one survives that test, because it is not a trick. It argues that accurate, well-evidenced primary sources should outrank distorted second-hand commentary — which is exactly what Google says it wants. Framed as *making sure the AI has its facts straight about you*, it pushes with Google's stated position rather than against it.
 
-It also generates its own [E-E-A-T](/seo/eeat.md) signal: publicly checking a primary source demonstrates the competence being sold.
-
-## Practical note
-
-Both Reddit and LinkedIn refuse Firecrawl. Use `last30days` and direct fetches with a browser user-agent for those sources.
+It also generates its own [E-E-A-T](/seo/eeat.md) signal: publicly checking a primary source demonstrates competence.

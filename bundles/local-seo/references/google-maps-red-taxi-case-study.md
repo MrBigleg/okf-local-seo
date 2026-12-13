@@ -37,10 +37,9 @@ Published 2026-07-01. Light-touch summary only — not a full ingestion. Useful 
 - Implementation partner: Lepton Software. Google's team visited Coimbatore, observed live trips, and flagged landmark/pickup-point problems onsite.
 - Roadmap: launched two-wheeler service 6 months ago, three-wheelers the month before publication; targeting 25M committed riders by 2028; expanding into Karnataka and Kerala.
 
-## Talking point — Thailand angle
+## Reusable ideas
 
 > "For regional players like us, having access to world-class mapping technology levels the playing field and allows us to focus on what we do best — providing reliable, high-quality rides to our customers across Tamil Nadu and beyond."
 
-Thailand's regional ride-hailing and delivery operators (Bolt, Grab, local motorcycle taxi apps, food-delivery fleets) face the same structural problem Red Taxi describes: competing against deeper-pocketed national/international platforms where trust, ETA reliability, and pickup accuracy are the differentiators — exactly the kinds of evidence-based signals that show up in Maps, Ask Maps, and now AI Overviews.
 
 The other reusable idea is the Navigation SDK story: drivers previously bounced out to the external Google Maps app, which caused route/fare mismatches and disputes. Embedding nav into the operator's own app eliminated the gap.

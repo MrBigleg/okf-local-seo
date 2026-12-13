@@ -32,6 +32,9 @@ sources:
   - id: whitespark-business-name-keywords-2026
     resource: /references/whitespark-business-name-keywords-2026.md
     title: Whitespark — Keywords in business names (September 2026 study)
+  - id: google-december-2026-bulletin
+    resource: https://support.google.com/business/thread/480040343
+    title: Google Small Business Bulletin — 3 December 2026 profile updates
 ---
 
 A Google Business Profile (GBP) is the free listing through which a business manages how it appears on Google Search and Google Maps. Google's own framing: "With a Business Profile on Google, you can manage how your business shows up on Maps and Search at no charge." Eligibility requires in-person contact with customers — a storefront customers visit, or a service-area business that travels to them; online-only businesses are not eligible.
@@ -78,3 +81,10 @@ Distance is fixed per search, so the controllable levers are relevance and promi
 * **Relevance** — primary category first, then completeness: services, attributes, hours, [business description](/gbp/business-description.md) and regular [posts](/gbp/google-posts.md). See [GBP signals](/local-seo/gbp-signals.md) for the relative weighting evidence.
 * **Prominence** — [reviews](/gbp/reviews.md) (count, rating, recency — see [reviews & reputation](/local-seo/reviews-reputation.md)), links, and consistent citations ([NAP & citations](/local-seo/nap-citations.md)).
 * **Trust** — a [verified](/gbp/verification.md) profile that is actively monitored ([profile shielding](/gbp/profile-shielding.md)) and clean of policy violations ([spam & fake listings](/gbp/spam-and-fake-listings.md)).
+
+# Chat channels and direct ordering favicons (December 2026)
+
+Google's 3 December 2026 Small Business Bulletin documented two profile-surface updates alongside branch-level booking provider switches ([manage local business links](/references/google-gbp-local-business-links.md)):[^google-december-2026-bulletin]
+
+* **Facebook Messenger chat channel:** Profiles in rolling-out select regions can configure a Facebook Messenger (`m.me`) link under *Contact → Chat → Facebook Messenger*, alongside WhatsApp and SMS/text. See [GBP Messaging (AI Chatbot)](/gbp/gbp-messaging-ai-chatbot.md).
+* **Restaurant ordering-link favicons:** Restaurants displaying a direct ordering link on their profile can show their own site favicon rather than a generic globe icon, provided the ordering link uses the profile's own domain and serves a square, crawlable favicon of at least 48×48 px.[^google-december-2026-bulletin]

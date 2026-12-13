@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-12
+
+* **Consolidation export from private second brain**: Exported public SEO, Local SEO, Google Business Profile, Google Maps, Search Console, and primary-source reference documents out of the private vault into `bundles/local-seo/` (all private, client, and internal operational material excluded; new pages marked `status: draft` without `verified`). Added the `/seo/` section for core/technical SEO, Search Console APIs, quality rater guidelines, and spam policies, added `/local-seo/`, `/gbp/`, `/maps/`, `/agentic/`, and `/references/` concepts and primary sources, updated [Maps Grounding Lite / Maps Experience agent tools](/agentic/grounding-google-maps.md) and [Google Business Profile](/gbp/google-business-profile.md) with December 2026 bulletin/platform updates, and bumped root `index.md` metadata to `okf_version: "0.3"`. Added agentic-commerce protocol concepts for [AP2](/agentic/agent-payments-protocol.md), [ACP](/agentic/agentic-commerce-protocol.md), [UCP](/agentic/universal-commerce-protocol.md) and [x402](/agentic/x402.md), grounded in the verified [protocol reference](/references/agentic-commerce-protocols.md). Stripped vault ingest bookkeeping, wikilinks, internal product notes and personal attribution from the exported pages.
+
 ## 2026-12-08
 
 * **GBP Notifications API cut-off**: Google’s [4 December security notice](https://developers.google.com/my-business/content/latest-updates#2026-12-04) requires partners to re-save existing Pub/Sub topic settings before **15 December 2026**. Google will stop delivery to unverified topics from that date. Updated the [API reference](/references/google-gbp-api-notifications.md) and [Profile Shielding](/gbp/profile-shielding.md) to add the per-account re-verification step, cross-project migration, audit checklist and client advice. The November guidance covered topic project ownership without a delivery cut-off.

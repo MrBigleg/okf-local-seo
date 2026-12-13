@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-08
+
+* **GBP Notifications API cut-off**: Google’s [4 December security notice](https://developers.google.com/my-business/content/latest-updates#2026-12-04) requires partners to re-save existing Pub/Sub topic settings before **15 December 2026**. Google will stop delivery to unverified topics from that date. Updated the [API reference](/references/google-gbp-api-notifications.md) and [Profile Shielding](/gbp/profile-shielding.md) to add the per-account re-verification step, cross-project migration, audit checklist and client advice. The November guidance covered topic project ownership without a delivery cut-off.
+
 ## 2026-12-05
 
 * **Four-day review window for notified edits**: [Google Help](https://support.google.com/business/answer/3480441) gives teams four days from notification to respond to certain user suggestions. Google's 16 April announcement introduced proactive alerts without a response period, and reporting on 23 September documented the added Help wording. Confirmed on 5 December. Updated [Profile Shielding](/gbp/profile-shielding.md) and its [source notes](/references/google-manage-google-updates.md) with a branch audit, daily cover and client advice. The window applies to suggestions Google sends for review.

@@ -3,7 +3,7 @@ type: Playbook
 title: Profile Shielding
 description: Review notified suggestions within four days and monitor Google-applied updates across Business Profiles.
 tags: [local-seo, gbp, monitoring, api]
-generated: { by: openai/gpt-6, at: 2026-12-05T02:50:00Z }
+generated: { by: openai/gpt-6, at: 2026-12-08T02:34:53Z }
 status: stable
 stale_after: 2027-01-05
 sources:
@@ -53,11 +53,13 @@ Google's [2 November 2026 edit status release](/references/google-gbp-api-edit-s
 * **Train the support team:** Leave pending edits queued. For rejections, check the named reason and the underlying policy or account restriction before resubmitting. If a client disputes the decision, use the [applicable appeal route](/references/google-gbp-appeals.md). Route a Google-updated value to the person responsible for the canonical location record.
 * **Advise clients:** Report whether a change is live, pending or rejected. For a rejected change, explain the policy or evidence issue and who needs to act. Teams without the alpha integration can compare the profile editor status with the public listing.
 
-Google's [November 2026 Notifications API guidance](/references/google-gbp-api-notifications.md) also affects central alerting:
+## Notifications API cut-off on 15 December 2026
 
-* **Audit notification setup:** Inventory every GBP account using the Notifications API, the calling OAuth client's Cloud project, its Pub/Sub topic project and the subscriber project. Flag cross-project topic bindings before onboarding or reconfiguration.
-* **Update the integration runbook:** Register a topic in the OAuth client's project and verify delivery for each configured account. If consumers are hosted in another project, use Google's cross-project subscription pattern. Route `PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT` to the integration owner for configuration review.
-* **Advise clients:** On agencies' and franchises' shared notification systems, confirm who owns the OAuth client and topic before changing account configuration. Include review and location alert delivery in acceptance testing.
+Google will pause delivery to unverified Pub/Sub topics from **15 December 2026**. Its [4 December security notice](/references/google-gbp-api-notifications.md#existing-notification-settings-must-be-re-saved-before-15-december) requires partners to re-save existing account settings before the cut-off.[^google-gbp-api-notifications]
+
+* **Audit notification setup:** Inventory each Business Profile account using the API, its OAuth client project, Pub/Sub topic and subscriber project. Record the latest re-save result, the owner of the fix and which branches rely on the alerts. Include accounts with apparently matching projects.
+* **Update the integration runbook:** Re-save each account's `pubsubTopic` with `accounts.updateNotificationSetting` and `updateMask=pubsubTopic`, using credentials from the project owning the topic. Record `200 OK` as verification. If Google returns `PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT`, provision the topic in the OAuth project and start the new consumer before switching accounts. Check that the configured events reach the new subscription and drain the old one before retiring it.
+* **Advise clients:** Confirm who owns re-verification with the agency, franchise HQ or software vendor. Warn operations teams that API-backed alerts can pause after the cut-off. Where delivery is unconfirmed, use the native Business Profile views relevant to the alerts until the integration team confirms end-to-end delivery.
 
 # Operational notes
 

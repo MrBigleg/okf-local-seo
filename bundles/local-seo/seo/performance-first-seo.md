@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: "Performance-First SEO"
-description: "// Dynamic imports for below-the-fold components."
+description: "Treating page speed and the Core Web Vitals (LCP, INP, CLS) as the starting point of technical SEO rather than a late fix."
 tags: [code-splitting, core-web-vitals, lazy-loading, performance-optimization, technical-seo, user-experience]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft
@@ -68,10 +68,11 @@ const LocalVisibilitySystem = dynamic(() => import("@/components/blocks/local-vi
 - **Critical Path**: Optimize critical rendering path for key content
 - **Preloading**: Preload critical resources for faster rendering
 
-### First Input Delay (FID)
-- **JavaScript Optimization**: Minimize blocking JavaScript execution
+### Interaction to Next Paint (INP)
+INP replaced First Input Delay (FID) as the responsiveness Core Web Vital in March 2024. FID only timed the delay before the first interaction was handled; INP looks at the latency of interactions across the whole visit, so a page that answers the first tap quickly but stalls later still fails.
+- **Break up long tasks**: Keep main-thread work short so input is handled promptly
 - **Code Splitting**: Reduce main thread blocking with dynamic imports
-- **Event Handler Efficiency**: Optimize event handling and processing
+- **Event Handler Efficiency**: Do the minimum in the handler and update the screen before slower follow-up work
 - **Progressive Enhancement**: Ensure basic functionality without heavy JavaScript
 
 ### Cumulative Layout Shift (CLS)

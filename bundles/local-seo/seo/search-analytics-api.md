@@ -12,6 +12,12 @@ sources:
   - id: google-search-console
     resource: /references/google-search-console.md
     title: "Google Search Console"
+  - id: searchanalytics-query
+    resource: https://developers.google.com/webmaster-tools/v1/searchanalytics/query
+    title: "Search Console API — Search Analytics: query"
+  - id: gsc-all-your-data
+    resource: https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data
+    title: "Search Console API — Getting all your data"
 ---
 
 # Search Analytics API
@@ -21,7 +27,7 @@ The Google-provided API behind Search Console's Performance report. Used here fo
 ## The 1,000-row wall
 
 > [!key-insight] The UI caps at 1,000 rows
-> Search Console's Performance UI returns **up to 1,000 rows**. Below that, no API is needed — filter the Pages report in the UI and you're done. Above it, the API is the only route to a complete list.
+> Search Console's Performance UI returns **up to 1,000 rows**. Below that, no API is needed — filter the Pages report in the UI and you're done. Above it, the API is the route to a much fuller list, though not a guaranteed complete one (see the limits below).
 
 This is the dividing line the source draws, and it is worth internalising: **~1,000 records is the threshold where a UI workflow stops being viable.**
 
@@ -46,13 +52,17 @@ Settings the source specifies:
 
 Export takes seconds; the result is the working list of URLs that were ranking.
 
+## Completeness limits
+
+The API returns the top rows for a query, not a guaranteed full inventory. Each request returns at most 25,000 rows, so larger exports page through results with `startRow`, and Google documents a cap of 50,000 rows a day for each search type in a property. On large sites, query one day at a time and split by page filters such as directories to get more of the long tail, and treat the result as "URLs Search Console reports", not every URL that ranked. Cross-check against sitemaps or a crawl when completeness matters.
+
 ## Tooling
 
 The source uses **Analytics Edge** to call the API from a spreadsheet. The API itself is tool-agnostic — any GSC API client works, including the GSC MCP servers noted in this bundle (ahonn, AminForou) or a direct HTTP client.
 
 ## Why the export matters more than the numbers
 
-The export is the **input list** for the indexing check. Its value is completeness: a partial list of URLs produces a partial picture of what was lost, and a sample makes a "how many of ours are gone?" question unanswerable.
+The export is the **input list** for the indexing check. Its value is coverage: the fuller it is, the better, because a partial list of URLs produces a partial picture of what was lost, and a sample makes a "how many of ours are gone?" question unanswerable.
 
 That makes the two APIs a pair, not alternatives:
 

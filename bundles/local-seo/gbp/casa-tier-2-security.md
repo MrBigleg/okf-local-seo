@@ -1,50 +1,36 @@
 ---
 type: Concept
 title: "CASA Tier 2 Security Assessment"
-description: "CASA (Cloud Application Security Assessment) is Google's mandatory security review for apps that request sensitive or restricted OAuth scopes. Tier 2 is the assisted-assessment lev."
+description: "How sensitive-scope OAuth verification and restricted-data security assessments apply to Business Profile integrations."
 tags: [ai-ops, compliance, gbp, security]
 generated: { by: google/gemini-4, at: 2026-12-12T00:00:00Z }
 status: draft
 sources:
-  - id: googleapiscomauthbusinessmanage
-    resource: https://www.googleapis.com/auth/business.manage`
-    title: "https://www.googleapis.com/auth/business.manage`"
-  - id: developersgooglecomidentityprotocolsoaut
+  - id: google-gbp-oauth
+    resource: https://developers.google.com/my-business/content/implement-oauth
+    title: "Google Business Profile APIs — Implement OAuth"
+  - id: google-sensitive-scope-verification
     resource: https://developers.google.com/identity/protocols/oauth2/production-readiness/sensitive-scope-verification
-    title: "https://developers.google.com/identity/protocols/oauth2/production-readiness/sensitive-scope-verification"
-  - id: deepstrikeiobloggoogle-casa-security-ass
-    resource: https://deepstrike.io/blog/google-casa-security-assessment-2025
-    title: "https://deepstrike.io/blog/google-casa-security-assessment-2025"
-  - id: switchlabsdevpostcasa-tier-2-tier-3-secu
-    resource: https://www.switchlabs.dev/post/casa-tier-2-tier-3-security-review-providers-pricing-and-the-cheapest-option
-    title: "https://www.switchlabs.dev/post/casa-tier-2-tier-3-security-review-providers-pricing-and-the-cheapest-option"
+    title: "Google — Sensitive scope verification"
+  - id: google-restricted-scope-verification
+    resource: https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification
+    title: "Google — Restricted scope verification"
+  - id: ada-casa-assurance-levels
+    resource: https://appdefensealliance.dev/casa/casa-tiering
+    title: "App Defense Alliance — CASA assurance levels"
 ---
 
 # CASA Tier 2 Security Assessment
 
-CASA (Cloud Application Security Assessment) is Google's mandatory security review for apps that request **sensitive or restricted OAuth scopes**. **Tier 2** is the assisted-assessment level required for sensitive scopes — including the `https://www.googleapis.com/auth/business.manage` scope needed for programmatic **write** access to a [Google Business Profile](/gbp/google-business-profile.md).
+Google documents `https://www.googleapis.com/auth/business.manage` as the current OAuth scope for managing a [Google Business Profile](/gbp/google-business-profile.md) through its APIs. Google classifies scopes in the Cloud Console under **Google Auth Platform → Data Access**. Sensitive scopes go through Google's OAuth verification unless an exception applies. Requesting a sensitive scope alone does not trigger CASA.
 
-## What it requires
+Google uses the Cloud Application Security Assessment (CASA) framework for apps that access restricted-scope data from or through a third-party server. When that requirement applies, use a Google-approved assessor and plan for reassessment at least every 12 months from approval. Follow Google's assessment notice for the assigned level and due date. At Tier 2, an authorised lab tests and validates the application, its deployment infrastructure and applicable data storage. Costs and timelines depend on the assessor and the scope of work.
 
-CASA Tier 2 is based on the **OWASP ASVS** (Application Security Verification Standard). The assessment typically involves:
+For an agency or chain integration, record the OAuth project's requested scopes, their Cloud Console classifications and how the app handles the data. Allow time for the applicable OAuth verification. Budget for a lab assessment only when the integration's restricted-data access or Google's instructions require one.
 
-- **DAST scanning** (dynamic application security testing)
-- A **Security Assessment Questionnaire (SAQ)**
-- A **video demonstration** of the end-to-end OAuth consent flow
-- Conducted by an **authorized lab** — e.g. TAC Security, Leviathan, Bishop Fox
+## Sources
 
-## Cost, timeline, cadence
-
-| Factor | Detail |
-| --- | --- |
-| Cost | ~**$540 – $1,500+** (lab-dependent) |
-| Timeline | **3 – 8 weeks** |
-| Re-verification | **Annual** — required to keep the scope |
-
-The `business.manage` scope is what lets a third-party tool publish review replies, posts, and profile reverts on the owner's behalf. CASA Tier 2 is therefore a non-trivial **cost and timeline line item** for any tool that offers a [human-in-the-loop GBP write path](/agentic/hitl-gbp-management.md): it must be budgeted before write features ship, and again every year. It sits alongside the runtime-side controls in the agentic-commerce security stack: [Zero-Trust Runtime Verification](/agentic/zero-trust-runtime-verification.md) and [MAESTRO Threat Modeling](/agentic/maestro-threat-modeling.md) govern *how an agent transacts safely*; CASA governs *whether the app is allowed the credentials in the first place*.
-
-## Sources & Citations
-
-- Sensitive scope verification: https://developers.google.com/identity/protocols/oauth2/production-readiness/sensitive-scope-verification
-- CASA assessment overview: https://deepstrike.io/blog/google-casa-security-assessment-2025
-- CASA Tier 2/3 providers & pricing: https://www.switchlabs.dev/post/casa-tier-2-tier-3-security-review-providers-pricing-and-the-cheapest-option
+- [Google Business Profile OAuth implementation](https://developers.google.com/my-business/content/implement-oauth)
+- [Google's sensitive scope verification process](https://developers.google.com/identity/protocols/oauth2/production-readiness/sensitive-scope-verification)
+- [Google's restricted scope and security assessment requirements](https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification)
+- [App Defense Alliance CASA assurance levels](https://appdefensealliance.dev/casa/casa-tiering)

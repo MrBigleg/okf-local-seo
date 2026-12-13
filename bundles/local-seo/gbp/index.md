@@ -20,7 +20,7 @@ GBP depth: what the profile is, how each surface works, and the operational play
 # Additional GBP Surfaces & Operations
 
 * [Business Notebooks (Google)](/gbp/business-notebooks-google.md) - Google's persistent Gemini workspace per small business — synthesises GBP and website data into a brand blueprint that Gemini uses for ongoing strategy, content, and scenario planning.
-* [CASA Tier 2 Security Assessment](/gbp/casa-tier-2-security.md) - CASA (Cloud Application Security Assessment) is Google's mandatory security review for apps that request sensitive or restricted OAuth scopes. Tier 2 is the assisted-assessment lev.
+* [CASA Tier 2 Security Assessment](/gbp/casa-tier-2-security.md) - Google OAuth verification and when restricted-data access requires a security assessment.
 * [Claude Co-work](/gbp/claude-cowork-gbp.md) - Claude Co-work refers to using Claude (Anthropic) with computer-use capability (browser automation) to execute SEO workflows — particularly local SEO/GBP management tasks. The term.
 * [GBP Messaging (AI Chatbot)](/gbp/gbp-messaging-ai-chatbot.md) - Native Google Business Profile messaging, shut down in July 2024, returning in 2026 as an always-on AI agent built on RCS Business Messaging — answering customers from profile/website data, handing off to a human, and (in pilot) opening chats from Search ads.
 * [GBP-Aware Gemini Chat](/gbp/gbp-aware-gemini-chat.md) - Conversational interface that lets a small business owner chat with Gemini about their live Google Business Profile — drafting, auditing, and answering in their own voice.

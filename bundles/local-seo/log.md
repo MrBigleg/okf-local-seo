@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-12-16
+
+* **GBP Notifications API cut-off extended**: Google [announced on 15 December 2026](https://developers.google.com/my-business/content/latest-updates#2026-12-15) that delivery to existing unverified Pub/Sub topics will stop from **31 January 2027**. The previously published cut-off was 15 December 2026. Same-project ownership is enforced for new and updated settings. Updated the [API reference](/references/google-gbp-api-notifications.md), [Profile Shielding](/gbp/profile-shielding.md) and their index entries with the deadline and the account audit, training and client advice. Checked against Google’s developer notices on 16 December.
+
 ## 2026-12-13
 
 * **Thai localisation glossary removed**: Deleted `local-seo/thai-localisation-glossary.md` and its entry in the [Local SEO index](/local-seo/index.md). The page was an empty seed scaffold for an internal translation workflow, not public agency knowledge, so it did not belong in the exported bundle. No other page linked to it.
@@ -10,7 +14,7 @@
 
 ## 2026-12-08
 
-* **GBP Notifications API cut-off**: Google’s [4 December security notice](https://developers.google.com/my-business/content/latest-updates#2026-12-04) requires partners to re-save existing Pub/Sub topic settings before **15 December 2026**. Google will stop delivery to unverified topics from that date. Updated the [API reference](/references/google-gbp-api-notifications.md) and [Profile Shielding](/gbp/profile-shielding.md) to add the per-account re-verification step, cross-project migration, audit checklist and client advice. The November guidance covered topic project ownership without a delivery cut-off.
+* **GBP Notifications API cut-off**: Google’s [4 December security notice](https://developers.google.com/my-business/content/latest-updates#2026-12-04) originally required partners to re-save existing Pub/Sub topic settings before **15 December 2026**. Google extended the deadline on 15 December, as recorded above. Updated the [API reference](/references/google-gbp-api-notifications.md) and [Profile Shielding](/gbp/profile-shielding.md) to add the per-account re-verification step, cross-project migration, audit checklist and client advice. The November guidance covered topic project ownership without a delivery cut-off.
 
 ## 2026-12-06
 

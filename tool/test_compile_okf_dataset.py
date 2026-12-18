@@ -203,6 +203,67 @@ class CompileOkfDatasetTests(unittest.TestCase):
             self.assertFalse(any(r["shard_id"] in target_ids for r in filtered_sft))
             self.assertFalse(any(r["target_shard_id"] in target_ids for r in filtered_raft))
 
+    def test_exclude_pattern_and_heading_pattern_filter_deterministically(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            bundle = Path(tmp) / "bundle"
+            bundle.mkdir()
+            (bundle / "index.md").write_text("---\nokf_version: \"0.2\"\n---\n# Demo\n", encoding="utf-8")
+            for idx, (slug, extra_heading, extra_body) in enumerate([
+                ("alpha", "Internal Runbook Protocol", "Call internal_tool_secret_write before saving."),
+                ("beta", "Standard Guidance", "Use standard public fields and internal_tool_private_sync carefully."),
+                ("gamma", "Public Checklist", "Document public fields accurately across listings and pages."),
+                ("delta", "Verification Basics", "Keep business hours, address, and contact details consistent."),
+            ]):
+                (bundle / f"{slug}.md").write_text(
+                    f"---\ntype: Playbook\ntitle: Doc {slug.title()}\nstatus: stable\n"
+                    f"generated: {{ by: human:author, at: 2026-10-01T00:00:00Z }}\n"
+                    f"verified: {{ by: human:author, at: 2026-10-05T00:00:00Z }}\n"
+                    f"sources:\n  - id: src-{idx}\n    resource: https://example.com/{slug}\n    title: Source {idx}\n"
+                    f"---\n\n"
+                    f"## Overview\n\n" + ("Public overview guidance for local documentation. " * 12) + "\n\n"
+                    f"## {extra_heading}\n\n" + (extra_body + " ") * 12 + "\n",
+                    encoding="utf-8",
+                )
+
+            out1 = Path(tmp) / "out1"
+            out2 = Path(tmp) / "out2"
+            body_pat = r"\binternal_tool_[a-z0-9_]+\b"
+            heading_pat = r"(?i)internal runbook protocol"
+
+            m1 = compile_bundle(
+                bundle,
+                out1,
+                as_of="2026-12-17",
+                seed=11,
+                exclude_patterns=[body_pat],
+                exclude_heading_patterns=[heading_pat],
+            )
+            m2 = compile_bundle(
+                bundle,
+                out2,
+                as_of="2026-12-17",
+                seed=11,
+                exclude_patterns=[body_pat],
+                exclude_heading_patterns=[heading_pat],
+            )
+
+            self.assertEqual(m1, m2)
+            for name in ("shards.jsonl", "sft_prompts.jsonl", "raft_prompts.jsonl", "manifest.json"):
+                self.assertEqual((out1 / name).read_bytes(), (out2 / name).read_bytes())
+
+            self.assertEqual(m1["counts"]["skipped_shards"]["heading_pattern_excluded"], 1)
+            self.assertEqual(m1["counts"]["skipped_shards"]["pattern_excluded"], 1)
+
+            shards = _read_jsonl(out1 / "shards.jsonl")
+            raft = _read_jsonl(out1 / "raft_prompts.jsonl")
+            # Neither excluded heading nor excluded body token may appear in shards OR RAFT contexts.
+            self.assertFalse(any("Internal Runbook Protocol" in " ".join(s["heading_path"]) for s in shards))
+            self.assertFalse(any("internal_tool_" in s["text"] for s in shards))
+            for row in raft:
+                for doc in row["context_docs"]:
+                    self.assertNotIn("internal_tool_", doc["text"])
+                    self.assertNotIn("Internal Runbook Protocol", " ".join(doc["heading_path"]))
+
 
 if __name__ == "__main__":
     unittest.main()

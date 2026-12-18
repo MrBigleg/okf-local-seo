@@ -583,6 +583,8 @@ def compile_bundle(
     upstream_manifest: Path | None = None,
     exclude_question_paths: list[Path] | None = None,
     leakage_threshold: float = 0.75,
+    exclude_patterns: list[str] | None = None,
+    exclude_heading_patterns: list[str] | None = None,
 ) -> dict[str, Any]:
     bundle = bundle_dir.resolve()
     if not bundle.is_dir():
@@ -591,6 +593,14 @@ def compile_bundle(
     dt.date.fromisoformat(as_of)
     okf_version = detect_okf_version(bundle)
     bundle_hash, file_hashes = tree_sha256(bundle)
+
+    raw_exclude_patterns = list(exclude_patterns or [])
+    raw_exclude_heading_patterns = list(exclude_heading_patterns or [])
+    try:
+        compiled_body_excludes = [re.compile(p) for p in raw_exclude_patterns]
+        compiled_heading_excludes = [re.compile(p) for p in raw_exclude_heading_patterns]
+    except re.error as exc:
+        raise CompileError(f"Invalid exclusion regex: {exc}") from exc
 
     upstream_commit = ""
     if upstream_manifest and upstream_manifest.is_file():
@@ -722,6 +732,7 @@ def compile_bundle(
     min_trust_rank = TRUST_RANK[min_trust]
     shards: list[dict[str, Any]] = []
     skipped_docs: collections.Counter[str] = collections.Counter()
+    skipped_shards: collections.Counter[str] = collections.Counter()
 
     for rec in docs:
         if exclude_deprecated and rec["status"] == "deprecated":
@@ -757,6 +768,18 @@ def compile_bundle(
             shard_id = f"{rec['concept_id']}#{section_slug}"
 
             text = chunk["text"]
+            heading_breadcrumb = " > ".join(chunk["heading_path"])
+            if compiled_heading_excludes and any(
+                pat.search(h) or pat.search(heading_breadcrumb)
+                for pat in compiled_heading_excludes
+                for h in chunk["heading_path"]
+            ):
+                skipped_shards["heading_pattern_excluded"] += 1
+                continue
+            if compiled_body_excludes and any(pat.search(text) for pat in compiled_body_excludes):
+                skipped_shards["pattern_excluded"] += 1
+                continue
+
             inline_ids = sorted(set(FOOTNOTE_REF.findall(text)))
             if inline_ids:
                 shard_sources = [sources_by_id[i] for i in inline_ids if i in sources_by_id]
@@ -1079,11 +1102,14 @@ def compile_bundle(
             "null_evidence_ratio": null_evidence_ratio,
             "seed": seed,
             "leakage_threshold": leakage_threshold,
+            "exclude_patterns": raw_exclude_patterns,
+            "exclude_heading_patterns": raw_exclude_heading_patterns,
         },
         "counts": {
             "total_md_files": len(all_md),
             "non_reserved_docs": len(docs),
             "skipped_docs": dict(sorted(skipped_docs.items())),
+            "skipped_shards": dict(sorted(skipped_shards.items())),
             "shards": len(shards),
             "sft_eligible_shards": sum(1 for s in shards if s["sft_eligible"]),
             "raft_eligible_shards": sum(1 for s in shards if s["raft_eligible"]),
@@ -1158,6 +1184,18 @@ def main(argv: list[str] | None = None) -> int:
         default=0.75,
         help="Token Jaccard threshold for anti-leakage exclusion (default: 0.75)",
     )
+    ap.add_argument(
+        "--exclude-pattern",
+        action="append",
+        default=[],
+        help="Exclude shards whose body matches this regex (repeatable)",
+    )
+    ap.add_argument(
+        "--exclude-heading-pattern",
+        action="append",
+        default=[],
+        help="Exclude shards whose heading path matches this regex (repeatable)",
+    )
     args = ap.parse_args(argv)
 
     try:
@@ -1181,6 +1219,8 @@ def main(argv: list[str] | None = None) -> int:
             upstream_manifest=args.upstream_manifest,
             exclude_question_paths=args.exclude_questions,
             leakage_threshold=args.leakage_threshold,
+            exclude_patterns=args.exclude_pattern,
+            exclude_heading_patterns=args.exclude_heading_pattern,
         )
     except (CompileError, OSError, ValueError, json.JSONDecodeError) as err:
         print(f"ERROR: {err}", file=sys.stderr)

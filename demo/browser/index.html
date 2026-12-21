@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mini G browser test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 24px; max-width: 900px; color: #0b2e50; background: #eef3e1; }
+  textarea { width: 100%; height: 70px; font: inherit; }
+  pre { white-space: pre-wrap; background: #fff; padding: 12px; border: 2px solid #0b2e50; }
+  #log { font: 13px/1.4 ui-monospace, monospace; color: #444; }
+  button { font: inherit; padding: 8px 16px; }
+</style>
+</head>
+<body>
+<h1>Mini G in the browser (WebGPU test)</h1>
+<p>Loads <code>rank-in-maps/okf-local-seo-1.7b-WebGPU</code> (944 MB) straight from Hugging Face and runs it on this computer's graphics chip with ONNX Runtime Web. Nothing is sent to a server.</p>
+<div id="env"></div>
+<textarea id="q">Does posting on Google Business Profile every week directly boost my Maps ranking?</textarea>
+<p><button id="go" disabled>Loading…</button></p>
+<pre id="out"></pre>
+<div id="log"></div>
+<script type="module">
+import * as ort from "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.mjs";
+import { PreTrainedTokenizer } from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2";
+
+const params = new URLSearchParams(location.search);
+const BASE = params.get("base") || "https://huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU/resolve/main/onnx/";
+const MAXNEW = +(params.get("max") || 200);
+const SYS = "You are Agent Gabriel, the grounded Local SEO specialist for Rank-in-Maps trained on the Open Knowledge Format (OKF) Local SEO corpus. Give direct, evidence-backed answers, reject Local SEO myths and withdrawn figures explicitly, cite exact OKF document paths (e.g., /gbp/example.md), flag draft/unverified/stale caveats clearly, and abstain honestly when evidence is absent.";
+const LAYERS = 28, KVH = 8, HD = 128, EOS = new Set([151645, 151643]);
+const $ = (id) => document.getElementById(id);
+const log = (m) => { $("log").innerHTML += m + "<br>"; console.log("[minig]", m); };
+window.minig = { status: "loading", log: [] };
+
+async function fetchWithProgress(url, label) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(label + " HTTP " + r.status);
+  const total = +r.headers.get("content-length") || 0;
+  const reader = r.body.getReader(); const chunks = []; let got = 0, last = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); got += value.length;
+    if (total && got - last > 50e6) { last = got; log(`${label}: ${(got/1e6).toFixed(0)} / ${(total/1e6).toFixed(0)} MB`); } }
+  const buf = new Uint8Array(got); let o = 0; for (const c of chunks) { buf.set(c, o); o += c.length; }
+  return buf;
+}
+
+let session, tok;
+async function load() {
+  const adapter = navigator.gpu && await navigator.gpu.requestAdapter();
+  const info = adapter ? (adapter.info || {}) : {};
+  $("env").textContent = adapter ? `WebGPU adapter: ${info.vendor || "?"} ${info.architecture || ""} ${info.description || ""}` : "No WebGPU in this browser";
+  window.minig.adapter = info.vendor ? `${info.vendor} ${info.architecture} ${info.description}` : (adapter ? "unknown" : "none");
+  if (!adapter) throw new Error("WebGPU not available");
+  const t0 = performance.now();
+  const [tj, tc] = await Promise.all([fetch(BASE + "tokenizer.json").then(r => r.json()), fetch(BASE + "tokenizer_config.json").then(r => r.json())]);
+  tok = new PreTrainedTokenizer(tj, tc);
+  const graph = await fetchWithProgress(BASE + "model.onnx", "graph");
+  const data = await fetchWithProgress(BASE + "model.onnx.data", "weights");
+  log(`downloaded in ${((performance.now()-t0)/1000).toFixed(1)} s`);
+  const t1 = performance.now();
+  session = await ort.InferenceSession.create(graph, {
+    executionProviders: ["webgpu"],
+    externalData: [{ path: "model.onnx.data", data }],
+    preferredOutputLocation: "gpu-buffer",
+  });
+  window.minig.loadSeconds = (performance.now() - t1) / 1000;
+  log(`session ready in ${window.minig.loadSeconds.toFixed(1)} s`);
+}
+
+function emptyKV() {
+  const feeds = {};
+  for (let i = 0; i < LAYERS; i++) for (const kv of ["key", "value"])
+    feeds[`past_key_values.${i}.${kv}`] = new ort.Tensor("float16", new Uint16Array(0), [1, KVH, 0, HD]);
+  return feeds;
+}
+
+async function generate(question) {
+  const prompt = `<|im_start|>system\n${SYS}<|im_end|>\n<|im_start|>user\n${question}<|im_end|>\n<|im_start|>assistant\n`;
+  let ids = tok.encode(prompt, { add_special_tokens: false });
+  let past = emptyKV(); let totalLen = 0; const outIds = [];
+  const t0 = performance.now(); let tFirst = 0;
+  let step = ids;
+  for (let n = 0; n < MAXNEW; n++) {
+    totalLen += step.length;
+    const feeds = {
+      input_ids: new ort.Tensor("int64", BigInt64Array.from(step.map(BigInt)), [1, step.length]),
+      attention_mask: new ort.Tensor("int64", new BigInt64Array(totalLen).fill(1n), [1, totalLen]),
+      ...past,
+    };
+    const res = await session.run(feeds);
+    // greedy pick from the last position
+    const logitsT = res.logits; const logits = await logitsT.getData();
+    const V = 151936, off = (step.length - 1) * V; let best = 0, bv = -Infinity;
+    for (let v = 0; v < V; v++) { const x = toF(logits, off + v); if (x > bv) { bv = x; best = v; } }
+    logitsT.dispose();
+    const next = {};
+    for (let i = 0; i < LAYERS; i++) for (const kv of ["key", "value"]) {
+      const old = past[`past_key_values.${i}.${kv}`]; if (old.location === "gpu-buffer") old.dispose();
+      next[`past_key_values.${i}.${kv}`] = res[`present.${i}.${kv}`];
+    }
+    past = next;
+    if (n === 0) tFirst = performance.now() - t0;
+    if (EOS.has(best)) break;
+    outIds.push(best); step = [best];
+    $("out").textContent = tok.decode(outIds, { skip_special_tokens: true });
+  }
+  const secs = (performance.now() - t0) / 1000;
+  const decodeTps = outIds.length > 1 ? (outIds.length - 1) / (secs - tFirst / 1000) : 0;
+  for (const k in past) if (past[k].location === "gpu-buffer") past[k].dispose();
+  return { question, answer: tok.decode(outIds, { skip_special_tokens: true }), tokens: outIds.length, seconds: secs, firstTokenMs: tFirst, decodeTps };
+}
+// logits may be float16 (Uint16Array) or float32
+function toF(arr, i) {
+  if (arr instanceof Float32Array) return arr[i];
+  const h = arr[i]; const s = h & 0x8000 ? -1 : 1, e = (h >> 10) & 0x1f, f = h & 0x3ff;
+  if (e === 0) return s * f * 2 ** -24; if (e === 31) return f ? NaN : s * Infinity;
+  return s * (1 + f / 1024) * 2 ** (e - 15);
+}
+
+window.minigAsk = async (q) => {
+  window.minig.status = "running";
+  try {
+    const r = await generate(q);
+    window.minig.results = (window.minig.results || []).concat(r);
+    log(`${r.tokens} tokens, first token ${r.firstTokenMs.toFixed(0)} ms, ${r.decodeTps.toFixed(1)} tokens/s`);
+    return r;
+  } catch (e) { window.minig.error = String(e && e.stack || e); log("ERROR: " + e); throw e; }
+  finally { window.minig.status = "ready"; }
+};
+
+try {
+  await load();
+  window.minig.status = "ready";
+  $("go").disabled = false; $("go").textContent = "Ask Mini G";
+  $("go").onclick = async () => { $("go").disabled = true; try { await window.minigAsk($("q").value); } catch {} finally { $("go").disabled = false; } };
+  if (params.get("auto")) await window.minigAsk($("q").value);
+} catch (e) { window.minig.status = "error"; window.minig.error = String(e && e.stack || e); log("ERROR: " + e); }
+</script>
+</body>
+</html>

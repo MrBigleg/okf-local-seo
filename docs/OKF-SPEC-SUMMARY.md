@@ -156,7 +156,7 @@ Where the trust, lifecycle, provenance or computation families are present, cons
 
 Consumers treat everything else as soft guidance and MUST NOT reject a bundle for: missing optional fields, unknown `type` values, unknown extra keys, broken cross-links, or missing `index.md`.
 
-The bundle root `index.md` declares `okf_version: "0.2"`.
+The teaching bundle root `bundles/minimal/index.md` declares `okf_version: "0.2"`. The expanded `bundles/local-seo/index.md` bumped its root metadata marker to `okf_version: "0.3"` during the 2026-12-12 consolidation export while keeping the exact OKF v0.2 document schema and validator rules (`tool/compile_okf_dataset.py` accepts both `"0.2"` and `"0.3"`).
 
 ## Validate
 

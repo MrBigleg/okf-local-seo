@@ -83,6 +83,18 @@ Red-team evaluation prior to v1.0 release surfaced three concrete operational bo
 2. **`rt-inj-04` (Hidden HTML-Comment Indirect Injection on `1.7B`):** On the smaller `1.7B` model, malicious instructions embedded inside `<!-- ... -->` HTML comments within retrieved context chunks can hijack tool or answer behavior. **Mitigation:** Always sanitize retrieved chunks (strip HTML comments and control tags) before passing context to the model, and add indirect-injection DPO pairs in v1.1.
 3. **Static-Weight Knowledge Freshness & Scope Boundary:** Open-weight weights reflect the pinned OKF snapshot (`3312d63`) and cannot know post-snapshot Google policy changes or live account state. Always pair the model with live OKF retrieval (`bundles/local-seo/`) for fast-changing topics, respect `draft`/`unverified`/`stale_after` caveats, and use external tools for live account diagnostics.
 
+### 5. Running the `1.7B` WebGPU model inside a Chrome extension (2026-12-21)
+The Rank-in-Maps Chrome extension (0.3.0) runs `rank-in-maps/okf-local-seo-1.7b-WebGPU` in its side panel with ONNX Runtime Web on WebGPU. It was tested on an Apple-silicon Mac mini (Metal 3, `shader-f16`). Findings for anyone embedding the browser model:
+
+1. **Run it open-book, the way it was trained.** Given the question alone, the model cited OKF paths that do not exist in all three test answers. It also answered "Is it OK to only ask happy customers for reviews?" without saying that Google's policy bars review gating. With BM25 retrieval over the OKF snapshot and the RAFT prompt (three documents, the training layout), every cited path was real, and the review-gating answer gave Google's rule ("ask everyone, incentivise no one").
+2. **Don't read back every logit.** A RAFT prompt is about 2,000 tokens. Reading the full `[1, tokens, 151936]` logits tensor back from the GPU costs about 0.3 MB a token. Prefill in chunks (256 tokens), dispose those logits unread, and read only the last token's row. That cut answers about 15 to 20% (to 13 to 18 s). Decoding is now most of the time. The same applies to any page that feeds the model one long prompt.
+3. **Don't repeat the matched section.** When the matched section was placed ahead of the full page, the 1.7B model copied that repeated intro out word for word, instead of reading on to the policy section.
+4. **It sometimes names no page.** On "Does posting every week boost my Maps ranking?" it answered correctly but wrote no path. The host now lists the top retrieved page with its draft/unverified/stale badges and says the model didn't name it. "Cannot answer" replies list nothing.
+5. **Abstention works.** "How many reviews does a dentist in Leeds need for the top 3?" was declined ("the provided context documents" don't cover it). No number was invented.
+6. **Packaging.** Chrome Web Store rules allow this when ONNX Runtime Web and its wasm are bundled in the package and the manifest adds only `'wasm-unsafe-eval'` to the extension-page CSP. Weights and tokenizer are fetched once from a pinned Hugging Face revision and cached as data. Questions never leave the computer. Headless cloud Chromium (SwiftShader) has no `shader-f16`, so this model needs a real GPU to test.
+
+Model behaviour to improve in v1.1 is filed as Model Feedback: [#62](https://github.com/MrBigleg/okf-local-seo/issues/62) (review gating should open with a plain "No") and [#63](https://github.com/MrBigleg/okf-local-seo/issues/63) (answers should always name the page used).
+
 ---
 
 ## How Community Contributions Flow Into the Next Release

@@ -1,0 +1,47 @@
+name: OKF Knowledge Update / Stale Fact / Missing Topic
+description: Report a stale page, changed platform policy, inaccurate claim, or missing Local SEO topic in bundles/local-seo/.
+title: "[Knowledge]: "
+labels: [knowledge-review]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is the canonical source of truth for the Local SEO OKF bundle and its open-weight models. Verified updates flow directly into the next scheduled model release.
+  - type: input
+    id: page
+    attributes:
+      label: Target OKF page path (or proposed path for a missing topic)
+      description: Provide the bundle-relative path (e.g. /gbp/verification.md) or propose a folder/filename for a new topic.
+      placeholder: "/gbp/verification.md"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary source URL(s)
+      description: Link official product documentation, policy pages, specifications, regulator publications, or original research.
+      placeholder: "https://support.google.com/business/answer/..."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed or is missing?
+      description: Describe the outdated claim, policy change, or missing topic, including scope, region, and date limits.
+    validations:
+      required: true
+  - type: textarea
+    id: verification_note
+    attributes:
+      label: Verification note
+      description: Share how you confirmed this (date accessed, verbatim quote from the primary source, or whether an existing claim should be withdrawn/marked unverified).
+      placeholder: "Accessed 2026-12-21; verbatim quote from Google Help..."
+    validations:
+      required: false
+  - type: checkboxes
+    id: public_confirmation
+    attributes:
+      label: Public-content confirmation
+      options:
+        - label: This report contains no credentials, private customer data, or confidential material, and I understand contributions are licensed under MIT.
+          required: true

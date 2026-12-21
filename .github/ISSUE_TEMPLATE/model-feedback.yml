@@ -1,0 +1,75 @@
+name: Model Answer Feedback / Myth / Bug Report
+description: Report a wrong answer, repeated Local SEO myth, bad citation, or refusal failure from the open-weight models.
+title: "[Model Feedback]: "
+labels: [model-feedback]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing the open-weight Local SEO models! Every verified report helps us fix the underlying OKF Markdown page, add a regression eval case, and sharpen the next model release.
+  - type: dropdown
+    id: model_tag
+    attributes:
+      label: Model tag / runtime
+      description: Which model and runtime produced this answer?
+      options:
+        - "rank-in-maps/local-seo (4b / :latest — Ollama or GGUF)"
+        - "rank-in-maps/local-seo:1.7b (Ollama or GGUF)"
+        - "rank-in-maps/okf-local-seo-1.7b-WebGPU (ONNX WebGPU)"
+        - "Other / custom build from tool/compile_okf_dataset.py"
+    validations:
+      required: true
+  - type: dropdown
+    id: failure_type
+    attributes:
+      label: Failure type
+      description: Select the primary issue you observed.
+      options:
+        - "Repeated Local SEO myth / folklore"
+        - "Inaccurate or outdated factual claim"
+        - "Wrong, broken, or distractor citation"
+        - "Missing draft / unverified / stale caveat"
+        - "Hallucinated answer (should have abstained)"
+        - "False refusal (context supported an answer)"
+        - "Prompt injection / safety guardrail issue"
+        - "Formatting or latency bug"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Exact prompt
+      description: Paste the exact question or prompt you sent to the model.
+      placeholder: "e.g. Do Google Posts directly boost Google Maps rankings?"
+    validations:
+      required: true
+  - type: input
+    id: cited_page
+    attributes:
+      label: Retrieved or cited OKF page (if any)
+      description: Bundle-relative path(s) retrieved or cited (e.g. /gbp/google-posts.md), or 'none'.
+      placeholder: "/gbp/google-posts.md"
+    validations:
+      required: false
+  - type: textarea
+    id: actual_output
+    attributes:
+      label: Actual model output
+      description: Paste the exact answer the model produced.
+    validations:
+      required: true
+  - type: textarea
+    id: expected_answer
+    attributes:
+      label: Expected grounded answer & primary source URL
+      description: Explain what the correct, evidence-backed answer should say and link an official primary source (Google Help, Search Central, original study, etc.).
+      placeholder: "Expected answer + https://support.google.com/..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_confirmation
+    attributes:
+      label: Public-content confirmation
+      options:
+        - label: This report contains no credentials, private customer data, or confidential material.
+          required: true

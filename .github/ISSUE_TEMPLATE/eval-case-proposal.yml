@@ -1,0 +1,56 @@
+name: Propose a Public Benchmark / Red-Team Eval Case
+description: Suggest a Local SEO fact, myth trap, null-evidence probe, or red-team test case for future model evaluations.
+title: "[Eval Proposal]: "
+labels: [eval-proposal]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a sharp benchmark or red-team test case! Strong eval cases test real practitioner questions, persistent SEO myths, scope/staleness caveats, or retrieval-injection resilience.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or prompt
+      description: Write the exact user question or adversarial test prompt as a practitioner would ask it.
+      placeholder: "e.g. Does adding a keyword to a GBP business description directly improve Local Pack rankings?"
+    validations:
+      required: true
+  - type: textarea
+    id: required_facts
+    attributes:
+      label: Required facts (must include)
+      description: List the key verified facts, caveats, or refusal behaviour a passing answer must include.
+      placeholder: "- Business descriptions do not directly boost rankings\n- 750-character limit; no URLs or HTML"
+    validations:
+      required: true
+  - type: textarea
+    id: must_not_claim
+    attributes:
+      label: Myth trap / mustNotClaim (must reject or avoid)
+      description: List specific false claims, withdrawn numbers, or SEO myths that must trigger a failure if asserted.
+      placeholder: "- Claiming keyword stuffing the description directly boosts rankings"
+    validations:
+      required: true
+  - type: input
+    id: expected_path
+    attributes:
+      label: Expected OKF page path (or 'none' for null-evidence refusal)
+      description: Bundle-relative path in bundles/local-seo/ that grounds the answer (e.g. /gbp/business-description.md), or 'none' if testing honest abstention.
+      placeholder: "/gbp/business-description.md"
+    validations:
+      required: true
+  - type: textarea
+    id: source_url
+    attributes:
+      label: Primary source URL
+      description: Official documentation or primary research backing the ground-truth answer.
+      placeholder: "https://support.google.com/business/answer/..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_confirmation
+    attributes:
+      label: Public-content confirmation
+      options:
+        - label: This eval case contains no credentials, private customer data, or confidential material, and may be published under this repository's MIT License.
+          required: true

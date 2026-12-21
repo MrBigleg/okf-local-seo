@@ -11,6 +11,18 @@ This document tracks the open-weight Local SEO models compiled from `bundles/loc
 | `rank-in-maps/okf-local-seo-4b-GGUF` | Hugging Face (`Q4_K_M` GGUF + Modelfile, Apache-2.0) | `2.33 GiB` | [huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF](https://huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF) |
 | `rank-in-maps/okf-local-seo-1.7b-WebGPU` | Hugging Face (ONNX Runtime GenAI `q4f16` WebGPU, Apache-2.0) | `944 MiB` | [huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU](https://huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU) |
 
+Run them with Ollama:
+
+```bash
+# 4B (2.33 GiB Q4_K_M)
+ollama run rank-in-maps/local-seo
+
+# 1.7B (1.03 GiB Q4_K_M)
+ollama run rank-in-maps/local-seo:1.7b
+```
+
+The 1.7B WebGPU build runs in a browser page at [`demo/browser/index.html`](../demo/browser/index.html) (needs a GPU with `shader-f16`). The public launch page for the models, which we call **Mini G**, is [rank-in-maps.com/mini-g](https://www.rank-in-maps.com/mini-g).
+
 ---
 
 ## OKF `v0.2` / `v0.3` Status Reconciliation

@@ -56,6 +56,8 @@ Every model release is pinned to an immutable commit SHA of `bundles/local-seo/`
 
 All scores below were measured directly on the **shipped `Q4_K_M` GGUF artifacts** (not only unquantized BF16 checkpoints) using live BM25 retrieval over the pinned OKF snapshot:
 
+![95-Case Shipped Q4_K_M GGUF Benchmark comparing Public 4B GGUF, Public 1.7B WebGPU, Frontier Ungrounded, and Untouched Base 4B](assets/benchmark-95-chart.png)
+
 | Model (Shipped Artifact) | Overall (95) | `pilot-30` | Unseen `holdout-40` | Highlight Metrics | Throughput |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **`rank-in-maps/local-seo` (4B `Q4_K_M`, `2.33 GiB`)** | **60 / 95** | **19 / 30** *(beats Frontier Ungrounded `17/30` & Base `16/30`)* | **30 / 40** | **`100%`** draft/unverified/stale caveat recall on `holdout-40`; `0` distractor leaks | `73–76 tok/s` |
@@ -86,6 +88,8 @@ Red-team evaluation prior to v1.0 release surfaced three concrete operational bo
 ---
 
 ## How Community Contributions Flow Into the Next Release
+
+![Animated 4-stage Win-Win Community Flywheel: OKF Markdown -> compile_okf_dataset.py -> Open-Weight Model -> GitHub Issues & PRs -> Fresh-From-Base Retraining](assets/okf-flywheel.gif)
 
 ```text
 1. Test the live model (Ollama / GGUF / WebGPU)

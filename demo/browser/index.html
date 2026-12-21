@@ -117,13 +117,22 @@ function toF(arr, i) {
   return s * (1 + f / 1024) * 2 ** (e - 15);
 }
 
-window.minigAsk = async (q) => { window.minig.status = "running"; const r = await generate(q); window.minig.results = (window.minig.results || []).concat(r); window.minig.status = "ready"; log(`${r.tokens} tokens, first token ${r.firstTokenMs.toFixed(0)} ms, ${r.decodeTps.toFixed(1)} tokens/s`); return r; };
+window.minigAsk = async (q) => {
+  window.minig.status = "running";
+  try {
+    const r = await generate(q);
+    window.minig.results = (window.minig.results || []).concat(r);
+    log(`${r.tokens} tokens, first token ${r.firstTokenMs.toFixed(0)} ms, ${r.decodeTps.toFixed(1)} tokens/s`);
+    return r;
+  } catch (e) { window.minig.error = String(e && e.stack || e); log("ERROR: " + e); throw e; }
+  finally { window.minig.status = "ready"; }
+};
 
 try {
   await load();
   window.minig.status = "ready";
   $("go").disabled = false; $("go").textContent = "Ask Mini G";
-  $("go").onclick = async () => { $("go").disabled = true; await window.minigAsk($("q").value); $("go").disabled = false; };
+  $("go").onclick = async () => { $("go").disabled = true; try { await window.minigAsk($("q").value); } catch {} finally { $("go").disabled = false; } };
   if (params.get("auto")) await window.minigAsk($("q").value);
 } catch (e) { window.minig.status = "error"; window.minig.error = String(e && e.stack || e); log("ERROR: " + e); }
 </script>

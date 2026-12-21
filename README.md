@@ -16,7 +16,7 @@ discovery. I wanted to build a next-gen shared space where Local SEOs can
 pool knowledge efficiently in the AI age.
 
 This repository is an attempt to create that. It is a public Local SEO knowledge base written
-in [Open Knowledge Format (OKF)](https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf):
+in [Open Knowledge Format (OKF)](https://github.com/open-knowledge-format/open-knowledge-format) v0.3:
 plain Markdown files, small indexes, links between related ideas, and sources
 you can check for yourself.
 
@@ -90,11 +90,7 @@ Benchmarked directly on the **shipped `Q4_K_M` GGUF models** against `bundles/lo
 
 ### Compile Deterministic Training Shards Yourself
 
-Merged in PR #52, `tool/compile_okf_dataset.py` is a dependency-free Python 3 compiler that turns any OKF `v0.2`/`v0.3` bundle into content-hashed section shards, closed-book SFT seeds (gated to `stable` + verified docs), and open-book RAFT seeds (`1` golden + `2` hard-negative distractors + null-evidence abstentions):
-
-```bash
-python3 tool/compile_okf_dataset.py bundles/local-seo --out-dir /tmp/okf-dataset
-```
+`tool/compile_okf_dataset.py` (merged in PR #52) turns any OKF `v0.2`/`v0.3` bundle into byte-deterministic section shards, closed-book SFT seeds, and open-book RAFT seeds — see [**Turn it into a training dataset**](#turn-it-into-a-training-dataset) below for the exact CLI and output files.
 
 See [**docs/MODEL-DEV-NOTES.md**](docs/MODEL-DEV-NOTES.md) for the full release timeline (v1.0 → v1.1 → v2.0), OKF `v0.2`/`v0.3` reconciliation, anti-forgetting pipeline, and v1.0 engineering notes.
 
@@ -114,6 +110,8 @@ See [**docs/MODEL-DEV-NOTES.md**](docs/MODEL-DEV-NOTES.md) for the full release 
   or operating procedures into structured knowledge.
 - Dependency-free tools for checking the structure, sources, links, and
   generated knowledge graph.
+- A dataset compiler that turns the bundle into training and retrieval data
+  for small models, with every row traced back to its page and sources.
 
 This is not a magic database and OKF is not another platform you have to buy.
 The source of truth is a folder of readable files. Git records what changed,
@@ -168,7 +166,7 @@ The open route is genuinely open. You do not need Rank-in-Maps to use this
 format or recreate the approach.
 
 If you want the supported route, the
-[official Rank-in-Maps MCP connector](https://www.rank-in-maps.com/tools/learn/rank-in-maps-mcp) (in private testing - coming soon)
+[official Rank-in-Maps MCP connector](https://www.rank-in-maps.com/tools/learn/rank-in-maps-mcp)
 connects compatible AI clients to the knowledge and tools available to your
 Rank-in-Maps account. Access depends on your account and the tools currently
 enabled; your MCP client's tool list is the source of truth.
@@ -204,8 +202,10 @@ The detailed guides are here:
   files, APIs, databases, wikis, or spreadsheets into a bundle.
 - [Consuming an OKF bundle](docs/CONSUMING-A-BUNDLE.md) explains how an agent
   can navigate, filter, cite, and monitor it.
-- [OKF v0.2 condensed reference](docs/OKF-SPEC-SUMMARY.md) covers the format,
-  the trust and provenance fields, and the conformance rules.
+- [OKF condensed reference](docs/OKF-SPEC-SUMMARY.md) covers the format,
+  the trust and provenance fields, and the conformance rules. It was written
+  for v0.2; the [official spec](https://github.com/open-knowledge-format/open-knowledge-format)
+  is the authority for v0.3.
 - [Open-weight model dev notes & release timeline](docs/MODEL-DEV-NOTES.md)
   covers the v1.0 → v1.1 → v2.0 roadmap, OKF `v0.2`/`v0.3` status, benchmark
   results, and red-team findings.
@@ -222,6 +222,11 @@ business knowledge should stay private.
 
 ## Read this bundle
 
+The bundle holds 324 knowledge pages across seven sections: Local SEO,
+Google Business Profile, Maps, SEO, agentic search and commerce, playbooks,
+and primary-source references. [`log.md`](bundles/local-seo/log.md) records
+every dated change.
+
 Start with [`bundles/local-seo/index.md`](bundles/local-seo/index.md). Choose
 a section, read its index, and open only the concepts relevant to your task.
 
@@ -235,6 +240,33 @@ the same graph is published at
 The files can be mounted directly in an agent workspace, imported into a
 documentation system, or cloned and used as ordinary Git content. No special
 reader is required.
+
+## Turn it into a training dataset
+
+`tool/compile_okf_dataset.py` compiles any OKF v0.2 or v0.3 bundle into data
+you can train or evaluate a small model on. It uses only the Python standard
+library, and the same bundle and seed always give byte-identical output.
+
+```bash
+python tool/compile_okf_dataset.py bundles/local-seo --out-dir out/
+```
+
+It writes four files:
+
+- `shards.jsonl`: each page split by heading into short sections, with the
+  page's sources, trust level, status and links kept on every row.
+- `sft_prompts.jsonl`: closed-book question seeds, taken only from pages that
+  are `stable` and verified.
+- `raft_prompts.jsonl`: open-book seeds that pair the right section with
+  similar but wrong ones, plus a share with no right answer at all, so a model
+  learns to say "the evidence isn't here".
+- `manifest.json`: settings, counts, and a SHA-256 hash for every input file,
+  so a dataset can be traced back to the exact commit it came from.
+
+Drafts, unverified and stale pages stay out of the closed-book set unless you
+ask for them. `--exclude-questions` drops anything too close to your test
+questions, so a model isn't graded on what it memorised. Run
+`python tool/compile_okf_dataset.py --help` for every option.
 
 ## Repository layout
 
@@ -253,21 +285,21 @@ okf-local-seo/
 │   └── seo/                    # core & technical SEO, Search Console, spam policies
 ├── bundles/minimal/            # small teaching bundle (okf_version: "0.2")
 ├── docs/                       # spec, producer/consumer guides, and model dev notes
-└── tool/                       # dependency-free verify, graph build, and dataset compiler
+└── tool/                       # dependency-free verify, build, review and dataset compiler tools
 ```
 
 ## Validate a change
 
 ```bash
+python3 -m unittest discover -s tool -p "test_*.py"
 python3 tool/okf_verify.py bundles/local-seo
 python3 tool/okf_verify.py bundles/local-seo --check-urls
 python3 tool/okf_build.py bundles/local-seo --name "Local SEO OKF"
-python3 -m unittest discover -s tool -p "test_*.py"
 ```
 
-The first command is the hard structural and provenance gate. URL probing is
-a review signal because publishers sometimes block automated requests. The
-third command builds the interactive graph and writes `viz.html` into the
+The first command runs the tools' own tests. The second is the hard
+structural and provenance gate. URL probing is a review signal because
+publishers sometimes block automated requests. The last command builds the interactive graph and writes `viz.html` into the
 bundle. That file is git-ignored, so there is nothing to commit; CI runs the
 same build to confirm it still succeeds.
 
@@ -280,9 +312,6 @@ Every factual update must identify its source and scope. Fast-changing product
 claims need a current primary source. Automation may prepare a draft
 review report or pull request, but it does not decide what is true. A person must
 verify and approve every claim before it is merged.
-
-AI can help draft and flag changes here, but it doesn't get the final say.
-A person checks and approves every factual claim before it's merged.
 
 ## License
 

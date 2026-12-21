@@ -38,6 +38,7 @@ and build a knowledge base around your own work.
 You do not need an account for any of this:
 
 - **Run the open-weight Local SEO models locally** via Ollama (`ollama run rank-in-maps/local-seo`) or download Apache-2.0 GGUF & WebGPU weights from Hugging Face (see [Open-Weight Local SEO Models & Community Flywheel](#open-weight-local-seo-models--community-flywheel) below).
+- **Meet Mini G**, the name we use for these models: ask him a question live and see every way to run him at [rank-in-maps.com/mini-g](https://www.rank-in-maps.com/mini-g).
 - Browse this knowledge base as an [interactive graph](https://www.rank-in-maps.com/knowledge-graph).
 - Clone this repo and read the Markdown directly.
 
@@ -67,6 +68,8 @@ ollama run rank-in-maps/local-seo:1.7b
 | **`rank-in-maps/local-seo`** (`4b` / `:latest`) | Ollama & `Q4_K_M` GGUF (Apache-2.0) | `2.33 GiB` | [Ollama](https://ollama.com/rank-in-maps/local-seo) · [Hugging Face (`okf-local-seo-4b-GGUF`)](https://huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF) |
 | **`rank-in-maps/local-seo:1.7b`** | Ollama & `Q4_K_M` GGUF (Apache-2.0) | `1.03 GiB` | [Ollama](https://ollama.com/rank-in-maps/local-seo) |
 | **`okf-local-seo-1.7b-WebGPU`** | ONNX Runtime GenAI `q4f16` WebGPU (Apache-2.0) | `944 MiB` | [Hugging Face (`okf-local-seo-1.7b-WebGPU`)](https://huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU) |
+
+The 1.7B WebGPU build also runs inside a browser page: [`demo/browser/index.html`](demo/browser/index.html). It needs a GPU with `shader-f16` support. The launch page for all of this is [rank-in-maps.com/mini-g](https://www.rank-in-maps.com/mini-g).
 
 ### The Win-Win Community Loop
 

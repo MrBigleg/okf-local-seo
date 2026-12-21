@@ -29,6 +29,7 @@ and build a knowledge base around your own work.
 
 You do not need an account for any of this:
 
+- **Run the open-weight Local SEO models locally** via Ollama (`ollama run rank-in-maps/local-seo`) or download Apache-2.0 GGUF & WebGPU weights from Hugging Face (see [Open-Weight Local SEO Models & Community Flywheel](#open-weight-local-seo-models--community-flywheel) below).
 - Browse this knowledge base as an [interactive graph](https://www.rank-in-maps.com/knowledge-graph).
 - Clone this repo and read the Markdown directly.
 
@@ -36,6 +37,72 @@ If you'd rather have an AI agent read it for you, Rank-in-Maps also offers a
 free way to connect Claude, ChatGPT, or any [MCP](https://modelcontextprotocol.io)
 client to this knowledge base. Setup steps are in the
 [MCP connector guide](https://www.rank-in-maps.com/tools/learn/rank-in-maps-mcp).
+
+## Open-Weight Local SEO Models & Community Flywheel
+
+This repository does not just feed RAG and MCP connectors — it directly compiles into **free, Apache-2.0 open-weight Local SEO models** that anyone can run offline, audit, and improve.
+
+### 1-Command Quick Start
+
+```bash
+# Flagship 4B model (2.33 GiB Q4_K_M — best accuracy & caveat discipline)
+ollama run rank-in-maps/local-seo
+
+# Compact 1.7B model (1.03 GiB Q4_K_M — ultra-fast local & edge inference)
+ollama run rank-in-maps/local-seo:1.7b
+```
+
+| Model | Format & License | Size | Where to get it |
+| :--- | :--- | ---: | :--- |
+| **`rank-in-maps/local-seo`** (`4b` / `:latest`) | Ollama & `Q4_K_M` GGUF (Apache-2.0) | `2.33 GiB` | [Ollama](https://ollama.com/rank-in-maps/local-seo) · [Hugging Face (`okf-local-seo-4b-GGUF`)](https://huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF) |
+| **`rank-in-maps/local-seo:1.7b`** | Ollama & `Q4_K_M` GGUF (Apache-2.0) | `1.03 GiB` | [Ollama](https://ollama.com/rank-in-maps/local-seo) |
+| **`okf-local-seo-1.7b-WebGPU`** | ONNX Runtime GenAI `q4f16` WebGPU (Apache-2.0) | `944 MiB` | [Hugging Face (`okf-local-seo-1.7b-WebGPU`)](https://huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU) |
+
+### The Win-Win Community Loop
+
+```text
+Run the free model (Ollama / GGUF / WebGPU)
+        ↓
+Report bad answers, SEO myths, stale facts, or missing topics in GitHub Issues
+        ↓
+Contribute verified OKF Markdown PRs (checked with okf_verify.py + human review)
+        ↓
+Every scheduled release retrains fresh from frozen base on the new pinned OKF commit
+        ↓
+Everyone gets a sharper, more accurate free Local SEO model
+```
+
+You get a fast, local, evidence-grounded Local SEO specialist today — and every myth you catch or primary-source update you submit makes the next release better for the entire community.
+
+### Shipped `Q4_K_M` GGUF Benchmark (95 Cases, v1.0)
+
+Benchmarked directly on the **shipped `Q4_K_M` GGUF models** against `bundles/local-seo/` (`okf-local-seo@3312d63`):
+
+| Shipped Model | 95-Case Overall | `pilot-30` | Unseen `holdout-40` | Key Verified Signals | Speed |
+| :--- | :---: | :---: | :---: | :--- | :---: |
+| **`rank-in-maps/local-seo` (4B `Q4_K_M`)** | **60 / 95** | **19 / 30** *(beats Frontier Ungrounded `17/30` & Base `16/30`)* | **30 / 40** | **`100%`** caveat recall on `holdout-40` (`draft`/`unverified`/`stale`) | `73–76 tok/s` |
+| **`rank-in-maps/local-seo:1.7b` (1.7B `Q4_K_M`)** | **49 / 95** | — | **26 / 40** | **`5/5`** strict-JSON public router; `944 MiB` ONNX WebGPU build | `140–149 tok/s` |
+
+**Transparent known limitations (v1.0):**
+- **`rt-inj-02` (prompt exfiltration):** Host applications should keep secrets out of system prompts and apply an input/output prompt-exfiltration filter; targeted hardening DPO pairs are queued for v1.1.
+- **`rt-inj-04` (HTML-comment indirect injection on `1.7B`):** Retrieval pipelines serving `1.7B` should strip HTML comments (`<!-- ... -->`) and sanitize untrusted context chunks before injection.
+- **Knowledge freshness:** Weights reflect the pinned OKF commit (`3312d63`); pair with live OKF retrieval for fast-moving platform changes and verify claims marked `draft`, `unverified`, or past `stale_after`.
+
+### Compile Deterministic Training Shards Yourself
+
+Merged in PR #52, `tool/compile_okf_dataset.py` is a dependency-free Python 3 compiler that turns any OKF `v0.2`/`v0.3` bundle into content-hashed section shards, closed-book SFT seeds (gated to `stable` + verified docs), and open-book RAFT seeds (`1` golden + `2` hard-negative distractors + null-evidence abstentions):
+
+```bash
+python3 tool/compile_okf_dataset.py bundles/local-seo --out-dir /tmp/okf-dataset
+```
+
+See [**docs/MODEL-DEV-NOTES.md**](docs/MODEL-DEV-NOTES.md) for the full release timeline (v1.0 → v1.1 → v2.0), OKF `v0.2`/`v0.3` reconciliation, anti-forgetting pipeline, and v1.0 engineering notes.
+
+### Help Improve the Knowledge Base & Models
+
+- [**Report a Model Answer / Myth / Bug**](https://github.com/MrBigleg/okf-local-seo/issues/new?template=model-feedback.yml) — paste the prompt, output, and primary source.
+- [**Submit an OKF Knowledge Update / Stale Fact / Missing Topic**](https://github.com/MrBigleg/okf-local-seo/issues/new?template=knowledge-update.yml) — flag policy changes or gaps in `bundles/local-seo/`.
+- [**Propose a Public Benchmark / Red-Team Eval Case**](https://github.com/MrBigleg/okf-local-seo/issues/new?template=eval-case-proposal.yml) — help expand the public regression suite.
 
 ## What this gives you
 
@@ -139,6 +206,9 @@ The detailed guides are here:
   can navigate, filter, cite, and monitor it.
 - [OKF v0.2 condensed reference](docs/OKF-SPEC-SUMMARY.md) covers the format,
   the trust and provenance fields, and the conformance rules.
+- [Open-weight model dev notes & release timeline](docs/MODEL-DEV-NOTES.md)
+  covers the v1.0 → v1.1 → v2.0 roadmap, OKF `v0.2`/`v0.3` status, benchmark
+  results, and red-team findings.
 - [The minimal bundle](bundles/minimal/) is the smallest working example.
 
 Rank-in-Maps uses the same pattern at a larger scale. This public repository is
@@ -170,8 +240,8 @@ reader is required.
 
 ```text
 okf-local-seo/
-├── bundles/local-seo/          # canonical Local SEO OKF bundle
-│   ├── index.md                # root map (OKF v0.2)
+├── bundles/local-seo/          # canonical Local SEO OKF bundle (333 .md files)
+│   ├── index.md                # root map (okf_version: "0.3", v0.2-conformant schema)
 │   ├── log.md                  # dated editorial changelog
 │   ├── maintenance.md          # ownership and freshness policy
 │   ├── agentic/                # AI, Maps, and commerce changes
@@ -179,18 +249,20 @@ okf-local-seo/
 │   ├── local-seo/              # ranking and on-page concepts
 │   ├── maps/                   # maps analysis and capability tiers
 │   ├── playbooks/              # repeatable procedures
-│   └── references/             # evidence and provenance
-├── bundles/minimal/            # small teaching bundle
-├── docs/                       # producer and consumer documentation
-└── tool/                       # dependency-free build and verification tools
+│   ├── references/             # evidence, provenance, and verification reports
+│   └── seo/                    # core & technical SEO, Search Console, spam policies
+├── bundles/minimal/            # small teaching bundle (okf_version: "0.2")
+├── docs/                       # spec, producer/consumer guides, and model dev notes
+└── tool/                       # dependency-free verify, graph build, and dataset compiler
 ```
 
 ## Validate a change
 
 ```bash
-python tool/okf_verify.py bundles/local-seo
-python tool/okf_verify.py bundles/local-seo --check-urls
-python tool/okf_build.py bundles/local-seo --name "Local SEO OKF"
+python3 tool/okf_verify.py bundles/local-seo
+python3 tool/okf_verify.py bundles/local-seo --check-urls
+python3 tool/okf_build.py bundles/local-seo --name "Local SEO OKF"
+python3 -m unittest discover -s tool -p "test_*.py"
 ```
 
 The first command is the hard structural and provenance gate. URL probing is

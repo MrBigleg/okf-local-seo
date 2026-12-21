@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Interactive Local SEO Knowledge Graph
+    url: https://www.rank-in-maps.com/knowledge-graph
+    about: Browse and search the live Local SEO OKF concept graph in your browser.
+  - name: Ollama — rank-in-maps/local-seo (4B & 1.7B)
+    url: https://ollama.com/rank-in-maps/local-seo
+    about: Run the open-weight Local SEO models locally with one Ollama command.
+  - name: Hugging Face — rank-in-maps Open-Weight Models
+    url: https://huggingface.co/rank-in-maps
+    about: Download Apache-2.0 GGUF and ONNX WebGPU model weights and model cards.

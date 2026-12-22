@@ -1,5 +1,13 @@
 # Local SEO OKF
 
+![Local SEO OKF v0.3 — 324 Verified Pages, Deterministic Dataset Compiler, Open-Weight Apache-2.0 Models, and Community Retraining Loop](docs/assets/okf-hero-banner.png)
+
+[![OKF v0.3](https://img.shields.io/badge/OKF-v0.3-0EA5E9?style=flat-square)](https://github.com/open-knowledge-format/open-knowledge-format)
+[![Corpus License: MIT](https://img.shields.io/badge/Corpus-MIT-10B981?style=flat-square)](LICENSE)
+[![Models: Apache-2.0](https://img.shields.io/badge/Models-Apache--2.0-3B82F6?style=flat-square)](https://huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF)
+[![Ollama](https://img.shields.io/badge/Ollama-rank--in--maps%2Flocal--seo-111827?style=flat-square)](https://ollama.com/rank-in-maps/local-seo)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-rank--in--maps-F59E0B?style=flat-square)](https://huggingface.co/rank-in-maps)
+
 I have spent years working in Local SEO and Digital Marketing and I'm methodical about collating information: Google documentation,
 research, working methods, things that changed, and things people repeat even
 though the evidence does not support them.
@@ -30,6 +38,7 @@ and build a knowledge base around your own work.
 You do not need an account for any of this:
 
 - **Run the open-weight Local SEO models locally** via Ollama (`ollama run rank-in-maps/local-seo`) or download Apache-2.0 GGUF & WebGPU weights from Hugging Face (see [Open-Weight Local SEO Models & Community Flywheel](#open-weight-local-seo-models--community-flywheel) below).
+- **Meet Mini G**, the name we use for these models: ask him a question live and see every way to run him at [rank-in-maps.com/mini-g](https://www.rank-in-maps.com/mini-g).
 - Browse this knowledge base as an [interactive graph](https://www.rank-in-maps.com/knowledge-graph).
 - Clone this repo and read the Markdown directly.
 
@@ -52,13 +61,19 @@ ollama run rank-in-maps/local-seo
 ollama run rank-in-maps/local-seo:1.7b
 ```
 
+![Animated terminal demo of ollama run rank-in-maps/local-seo answering a review gating policy question with /gbp/review-gating.md citation and refusing the withdrawn $53,088 FTC fine](docs/assets/ollama-demo.gif)
+
 | Model | Format & License | Size | Where to get it |
 | :--- | :--- | ---: | :--- |
 | **`rank-in-maps/local-seo`** (`4b` / `:latest`) | Ollama & `Q4_K_M` GGUF (Apache-2.0) | `2.33 GiB` | [Ollama](https://ollama.com/rank-in-maps/local-seo) · [Hugging Face (`okf-local-seo-4b-GGUF`)](https://huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF) |
 | **`rank-in-maps/local-seo:1.7b`** | Ollama & `Q4_K_M` GGUF (Apache-2.0) | `1.03 GiB` | [Ollama](https://ollama.com/rank-in-maps/local-seo) |
 | **`okf-local-seo-1.7b-WebGPU`** | ONNX Runtime GenAI `q4f16` WebGPU (Apache-2.0) | `944 MiB` | [Hugging Face (`okf-local-seo-1.7b-WebGPU`)](https://huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU) |
 
+The 1.7B WebGPU build also runs inside a browser page: [`demo/browser/index.html`](demo/browser/index.html). It needs a GPU with `shader-f16` support. The launch page for all of this is [rank-in-maps.com/mini-g](https://www.rank-in-maps.com/mini-g).
+
 ### The Win-Win Community Loop
+
+![Animated 4-stage Win-Win Community Flywheel: OKF Markdown -> compile_okf_dataset.py -> Open-Weight Model -> GitHub Issues & PRs -> Fresh-From-Base Retraining](docs/assets/okf-flywheel.gif)
 
 ```text
 Run the free model (Ollama / GGUF / WebGPU)
@@ -77,6 +92,8 @@ You get a fast, local, evidence-grounded Local SEO specialist today — and ever
 ### Shipped `Q4_K_M` GGUF Benchmark (95 Cases, v1.0)
 
 Benchmarked directly on the **shipped `Q4_K_M` GGUF models** against `bundles/local-seo/` (`okf-local-seo@3312d63`):
+
+![95-Case Shipped Q4_K_M GGUF Benchmark comparing Public 4B GGUF, Public 1.7B WebGPU, Frontier Ungrounded, and Untouched Base 4B](docs/assets/benchmark-95-chart.png)
 
 | Shipped Model | 95-Case Overall | `pilot-30` | Unseen `holdout-40` | Key Verified Signals | Speed |
 | :--- | :---: | :---: | :---: | :--- | :---: |

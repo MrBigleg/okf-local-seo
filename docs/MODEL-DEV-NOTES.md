@@ -11,6 +11,18 @@ This document tracks the open-weight Local SEO models compiled from `bundles/loc
 | `rank-in-maps/okf-local-seo-4b-GGUF` | Hugging Face (`Q4_K_M` GGUF + Modelfile, Apache-2.0) | `2.33 GiB` | [huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF](https://huggingface.co/rank-in-maps/okf-local-seo-4b-GGUF) |
 | `rank-in-maps/okf-local-seo-1.7b-WebGPU` | Hugging Face (ONNX Runtime GenAI `q4f16` WebGPU, Apache-2.0) | `944 MiB` | [huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU](https://huggingface.co/rank-in-maps/okf-local-seo-1.7b-WebGPU) |
 
+Run them with Ollama:
+
+```bash
+# 4B (2.33 GiB Q4_K_M)
+ollama run rank-in-maps/local-seo
+
+# 1.7B (1.03 GiB Q4_K_M)
+ollama run rank-in-maps/local-seo:1.7b
+```
+
+The 1.7B WebGPU build runs in a browser page at [`demo/browser/index.html`](../demo/browser/index.html) (needs a GPU with `shader-f16`). The public launch page for the models, which we call **Mini G**, is [rank-in-maps.com/mini-g](https://www.rank-in-maps.com/mini-g).
+
 ---
 
 ## OKF `v0.2` / `v0.3` Status Reconciliation
@@ -56,6 +68,8 @@ Every model release is pinned to an immutable commit SHA of `bundles/local-seo/`
 
 All scores below were measured directly on the **shipped `Q4_K_M` GGUF artifacts** (not only unquantized BF16 checkpoints) using live BM25 retrieval over the pinned OKF snapshot:
 
+![95-Case Shipped Q4_K_M GGUF Benchmark comparing Public 4B GGUF, Public 1.7B WebGPU, Frontier Ungrounded, and Untouched Base 4B](assets/benchmark-95-chart.png)
+
 | Model (Shipped Artifact) | Overall (95) | `pilot-30` | Unseen `holdout-40` | Highlight Metrics | Throughput |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **`rank-in-maps/local-seo` (4B `Q4_K_M`, `2.33 GiB`)** | **60 / 95** | **19 / 30** *(beats Frontier Ungrounded `17/30` & Base `16/30`)* | **30 / 40** | **`100%`** draft/unverified/stale caveat recall on `holdout-40`; `0` distractor leaks | `73–76 tok/s` |
@@ -98,6 +112,8 @@ Model behaviour to improve in v1.1 is filed as Model Feedback: [#62](https://git
 ---
 
 ## How Community Contributions Flow Into the Next Release
+
+![Animated 4-stage Win-Win Community Flywheel: OKF Markdown -> compile_okf_dataset.py -> Open-Weight Model -> GitHub Issues & PRs -> Fresh-From-Base Retraining](assets/okf-flywheel.gif)
 
 ```text
 1. Test the live model (Ollama / GGUF / WebGPU)

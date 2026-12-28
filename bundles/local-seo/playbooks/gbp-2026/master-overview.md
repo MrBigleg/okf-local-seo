@@ -3,7 +3,7 @@ type: Playbook
 title: Google Business Profile 2026 Master Playbook (Universal Best Practices)
 description: RIM's learning adaptation of Google's 2026 Google Business Profile playbook, with official guidance separated from research and RIM coaching practices.
 tags: [playbook, gbp, local-seo, gbp-2026, master-guide, rim-adaptation]
-generated: { by: openai/gpt-6, at: 2026-12-04T02:54:02Z }
+generated: { by: openai/gpt-6, at: 2026-12-28T09:29:00Z }
 verification_scope: source-and-policy-review; no human approval or live learner acceptance recorded
 status: stable
 stale_after: 2027-04-13
@@ -50,6 +50,12 @@ sources:
   - id: google-gbp-local-business-links
     resource: /references/google-gbp-local-business-links.md
     title: Google — Manage local business links and third-party providers
+  - id: google-gbp-categories-description
+    resource: /references/google-gbp-categories-description.md
+    title: Google Business Profile category selection and limits
+  - id: google-gbp-business-hours
+    resource: /references/google-gbp-business-hours.md
+    title: Google Business Profile opening hours and closures
 ---
 
 # Google Business Profile 2026: Universal Master Playbook
@@ -84,9 +90,9 @@ Google's PDF lists 13 areas of profile information and customer interaction [1, 
 * **Website Link**: Use a fast, mobile-optimized canonical URL.
 
 ### 2. Business Categories (1 Primary + up to 9 Secondary)
-* **Primary Category**: Acts as Google's primary classification signal. Must represent your core business identity (e.g., "Italian Restaurant" or "Electrician").
-* **Secondary Categories**: Up to 9 additional categories detailing secondary services or products.
-* **Rule**: Keep categories specific; do not add unrelated categories.
+* Choose the most specific **primary category** that describes your core business [2].
+* Google’s 2026 playbook allows **10 categories in total**, one primary and up to nine additional categories [1, PDF p. 4].
+* Use as few categories as you need. Avoid adding a category for every product or service. The [category help and API reference](/references/google-gbp-categories-description.md) give selection guidance without a numerical limit.
 
 ### 3. Business Description (750 Characters)
 * A concise overview of your offerings, values, and distinct advantages.
@@ -94,9 +100,9 @@ Google's PDF lists 13 areas of profile information and customer interaction [1, 
 * **RIM writing practice**: Use confirmed business facts and write for people. Google Search Central's helpful-content guidance concerns website/search content; RIM adapts its principles for drafting rather than treating it as a separate GBP policy [3].
 
 ### 4. Operating Hours & Holiday Hours
-* Specify accurate daily opening and closing times.
-* Configure **Special & Holiday Hours** in advance for festive periods, public holidays, or temporary closures.
-* Leverage specialized sub-hours where relevant: "Drive-through", "Delivery", "Takeout", "Happy hour", or "Online service hours".
+* Keep regular opening hours accurate. If you close for lunch, enter both opening periods for that day.
+* Set **Special hours** in advance for holidays, events and short changes [1, PDF p. 6].
+* Use **More hours** for individual services such as delivery or takeout. See [business hours](/gbp/business-hours.md) for examples and when to mark a location temporarily closed.
 * Check industry-specific exceptions: hotels' check-in/out details differ from ordinary opening hours; see the [hotel guide](hotels.md).
 
 ### 5. Service Area Footprint

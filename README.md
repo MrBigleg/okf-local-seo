@@ -1,6 +1,6 @@
 # Local SEO OKF
 
-![Local SEO OKF v0.3 — 324 Verified Pages, Deterministic Dataset Compiler, Open-Weight Apache-2.0 Models, and Community Retraining Loop](docs/assets/okf-hero-banner.png)
+![Local SEO OKF v0.3 — Knowledge Pages, Deterministic Dataset Compiler, Open-Weight Apache-2.0 Models, and Community Retraining Loop](docs/assets/okf-hero-banner.png)
 
 [![OKF v0.3](https://img.shields.io/badge/OKF-v0.3-0EA5E9?style=flat-square)](https://github.com/open-knowledge-format/open-knowledge-format)
 [![Corpus License: MIT](https://img.shields.io/badge/Corpus-MIT-10B981?style=flat-square)](LICENSE)
@@ -252,7 +252,7 @@ business knowledge should stay private.
 
 ## Read this bundle
 
-The bundle holds 324 knowledge pages across seven sections: Local SEO,
+The bundle holds 326 knowledge pages across seven sections: Local SEO,
 Google Business Profile, Maps, SEO, agentic search and commerce, playbooks,
 and primary-source references. [`log.md`](bundles/local-seo/log.md) records
 every dated change.
@@ -302,7 +302,7 @@ questions, so a model isn't graded on what it memorised. Run
 
 ```text
 okf-local-seo/
-├── bundles/local-seo/          # canonical Local SEO OKF bundle (333 .md files)
+├── bundles/local-seo/          # canonical Local SEO OKF bundle (335 .md files)
 │   ├── index.md                # root map (okf_version: "0.3", v0.2-conformant schema)
 │   ├── log.md                  # dated editorial changelog
 │   ├── maintenance.md          # ownership and freshness policy

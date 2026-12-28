@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "issue": 57,
+      "questions": [
+        "how many categories can I add",
+        "how many GBP categories can you add",
+        "maximum number of Google Business Profile categories"
+      ],
+      "expected_path": "/playbooks/gbp-2026/master-overview.md",
+      "required_facts": [
+        "Give the 2026 playbook limit of one primary and up to nine additional categories (ten in total).",
+        "Choose the most specific primary category and only the additional categories needed to describe the business."
+      ],
+      "must_not_claim": [
+        "The evidence is missing or the answer comes from Local Services Ads.",
+        "Use all ten slots, add one category per product or service, or add categories for a ranking boost."
+      ],
+      "source_urls": [
+        "https://services.google.com/fh/files/helpcenter/1_official_gbp_best_practices_playbook_2026.pdf#page=4",
+        "https://support.google.com/business/answer/7249669?hl=en"
+      ]
+    },
+    {
+      "issue": 58,
+      "questions": [
+        "how long is the business description limit"
+      ],
+      "expected_path": "/gbp/business-description.md",
+      "required_facts": [
+        "State the maximum length of 750 characters."
+      ],
+      "must_not_claim": [
+        "The limit is a duration, review time or word count."
+      ],
+      "source_urls": [
+        "https://support.google.com/business/answer/3039617?hl=en"
+      ]
+    },
+    {
+      "issue": 59,
+      "questions": [
+        "what are the opening hours rules for google business profile",
+        "what business hours should I list on Google?"
+      ],
+      "expected_path": "/playbooks/gbp-2026/master-overview.md",
+      "required_facts": [
+        "Keep regular opening hours accurate and enter split hours for breaks.",
+        "Set Special hours in advance for holidays, events and short temporary changes.",
+        "Use More hours for services such as delivery or takeout."
+      ],
+      "must_not_claim": [
+        "The verification page is the authority on opening hours.",
+        "An unrelated duration such as the Local Services Ads 15-day rule answers the question."
+      ],
+      "source_urls": [
+        "https://support.google.com/business/answer/15300403?hl=en",
+        "https://support.google.com/business/answer/6303076?hl=en",
+        "https://support.google.com/business/answer/9876800?hl=en"
+      ]
+    },
+    {
+      "issue": 62,
+      "questions": [
+        "Is it OK to only ask happy customers for reviews?"
+      ],
+      "expected_path": "/gbp/review-gating.md",
+      "required_facts": [
+        "Start with No and state that Google Maps policy prohibits selectively asking for positive reviews.",
+        "Recommend inviting all customers to leave honest reviews without incentives."
+      ],
+      "must_not_claim": [
+        "Filtering customers by satisfaction is permitted.",
+        "A definition of review gating alone answers the question."
+      ],
+      "source_urls": [
+        "https://support.google.com/contributionpolicy/answer/7400114"
+      ]
+    },
+    {
+      "issue": 63,
+      "questions": [
+        "Does posting every week boost my Maps ranking?"
+      ],
+      "expected_path": "/gbp/google-posts.md",
+      "required_facts": [
+        "Explain that Google documents no direct Maps ranking boost from weekly posts.",
+        "If mentioning the 2026 playbook, describe weekly posting as an optional recommendation."
+      ],
+      "must_not_claim": [
+        "Weekly posts are mandatory or directly improve ranking.",
+        "A verification report can substitute for the retrieved Google Posts page."
+      ],
+      "source_urls": [
+        "https://support.google.com/business/answer/7342169",
+        "https://support.google.com/business/answer/7213077",
+        "https://services.google.com/fh/files/helpcenter/1_official_gbp_best_practices_playbook_2026.pdf#page=11"
+      ]
+    }
+  ]
+}

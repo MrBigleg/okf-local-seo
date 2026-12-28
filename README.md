@@ -111,6 +111,19 @@ Benchmarked directly on the **shipped `Q4_K_M` GGUF models** against `bundles/lo
 
 See [**docs/MODEL-DEV-NOTES.md**](docs/MODEL-DEV-NOTES.md) for the full release timeline (v1.0 → v1.1 → v2.0), OKF `v0.2`/`v0.3` reconciliation, anti-forgetting pipeline, and v1.0 engineering notes.
 
+### Public GBP regression cases
+
+[Open the test set](eval/gbp.json). Run each question separately with three
+retrieved pages. Record the model version, bundle commit, retrieved paths and
+raw answer before the app adds sources. Score each phrasing separately.
+Check that the expected page was retrieved, the model itself cited it, and
+every cited path was retrieved. Then check the answer against every required
+fact and reject any listed false claim. Record a retrieval miss separately
+from a wrong answer. A case passes only when all its phrasings pass.
+
+These cases are separate from the published 95-case results. Keep the prompts
+out of training by passing `--exclude-questions eval/gbp.json` to the compiler.
+
 ### Help Improve the Knowledge Base & Models
 
 - [**Report a Model Answer / Myth / Bug**](https://github.com/MrBigleg/okf-local-seo/issues/new?template=model-feedback.yml) — paste the prompt, output, and primary source.

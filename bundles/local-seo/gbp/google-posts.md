@@ -4,7 +4,7 @@ title: Google Posts
 description: Update, Offer and Event posts on a Business Profile — mechanics, cadence, post view reporting, advanced tactics, and the visibility evidence.
 tags: [local-seo, gbp, posts, content]
 generated: { by: iris/2026-W48, at: 2026-11-29T00:00:00Z }
-verified:  { by: anthropic/claude-opus-5-5, at: 2026-12-03T00:00:00Z }
+verified:  { by: human:craigburton, at: 2026-12-28T10:36:29Z }
 status: stable
 stale_after: 2027-01-03
 sources:

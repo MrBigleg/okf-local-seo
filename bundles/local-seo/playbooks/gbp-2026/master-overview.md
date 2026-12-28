@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: Google Business Profile 2026 Master Playbook (Universal Best Practices)
-description: RIM's learning adaptation of Google's 2026 Google Business Profile playbook, with official guidance separated from research and RIM coaching practices.
+description: RIM's guide to Google's 2026 Business Profile playbook, covering the maximum number of categories, opening hours, posts and other profile settings. Official advice is separate from research and coaching.
 tags: [playbook, gbp, local-seo, gbp-2026, master-guide, rim-adaptation]
 generated: { by: openai/gpt-6, at: 2026-12-28T09:29:00Z }
 verification_scope: source-and-policy-review; no human approval or live learner acceptance recorded
@@ -90,7 +90,7 @@ Google's PDF lists 13 areas of profile information and customer interaction [1, 
 * **Website Link**: Use a fast, mobile-optimized canonical URL.
 
 ### 2. Business Categories (1 Primary + up to 9 Secondary)
-* Choose the most specific **primary category** that describes your core business [2].
+* Choose the most specific **primary category** that describes your [core business](/references/google-gbp-categories-description.md).
 * Google’s 2026 playbook allows **10 categories in total**, one primary and up to nine additional categories [1, PDF p. 4].
 * Use as few categories as you need. Avoid adding a category for every product or service. The [category help and API reference](/references/google-gbp-categories-description.md) give selection guidance without a numerical limit.
 

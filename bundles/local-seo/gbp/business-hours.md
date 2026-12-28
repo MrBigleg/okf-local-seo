@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: Google Business Profile opening hours
-description: Which business hours to list on Google, how to enter breaks and holiday hours, and when to mark a location temporarily closed.
+description: Use your regular customer-facing opening hours on Google Business Profile. Set up breaks, holidays, service hours and temporary closures.
 tags: [gbp, business-hours, opening-hours, special-hours, more-hours, holidays]
 generated: { by: openai/gpt-6, at: 2026-12-28T09:29:00Z }
 status: stable
@@ -38,7 +38,7 @@ sources:
 
 # What business hours should I list on Google?
 
-Use your regular customer-facing opening hours. Enter split hours for breaks, set **Special hours** ahead of holidays, events and short changes, and use **More hours** for services such as delivery or takeout. Update each location as soon as you know the dates. Google’s [2026 playbook, page 6](https://services.google.com/fh/files/helpcenter/1_official_gbp_best_practices_playbook_2026.pdf#page=6) recommends planning ahead.
+Use your regular customer-facing opening hours on Google Business Profile. Enter split hours for breaks. Set **Special hours** in advance for holidays, events and short changes. Use **More hours** for services such as delivery or takeout.
 
 ## Regular hours and breaks
 
@@ -48,7 +48,7 @@ If **Generate hours** appears, describe the weekly schedule and any breaks. Chec
 
 ## Special hours and temporary closures
 
-Keep the weekly schedule in place. With main hours set, use **Special hours** to change specific dates in advance. Confirm holiday hours even when they match the normal schedule.
+Google’s [2026 playbook, page 6](https://services.google.com/fh/files/helpcenter/1_official_gbp_best_practices_playbook_2026.pdf#page=6) recommends updating each location as soon as you know the dates. Keep the weekly schedule in place. With main hours set, use **Special hours** to change specific dates in advance. Confirm holiday hours even when they match the normal schedule.
 
 * **Up to six consecutive days closed.** Mark each affected date closed in Special hours.
 * **Exactly seven days closed.** Google’s [Special hours guide](https://support.google.com/business/answer/6303076?hl=en) says to mark the business temporarily closed. Its [closure guide](https://support.google.com/business/answer/15300196?hl=en) includes seven days under Special hours. Check the current editor and help before applying a week-long closure across locations. Confirm what customers see on Search and Maps.

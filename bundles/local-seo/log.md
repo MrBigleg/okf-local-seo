@@ -2,6 +2,7 @@
 
 ## 2026-12-28
 
+* Craig Burton reviewed and approved the [recorded-video hand-off](/references/verification-report-2026-12-03-gbp-verification-video-handoff.md) and [Google Posts promotions and view reporting](/references/verification-report-2026-12-03-google-posts.md) in #44. The next source checks remain due on 3 January 2027.
 * Cited page 4 of Google’s 2026 playbook for the [category limit](/playbooks/gbp-2026/master-overview.md) and distinguished it from the [category selection guidance](/references/google-gbp-categories-description.md).
 * Added [business hours](/gbp/business-hours.md) and a [source comparison](/references/google-gbp-business-hours.md) for regular, special and service hours. The two Google Help pages give different advice for a closure of exactly seven days.
 

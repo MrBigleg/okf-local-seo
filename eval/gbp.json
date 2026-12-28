@@ -43,7 +43,7 @@
         "what are the opening hours rules for google business profile",
         "what business hours should I list on Google?"
       ],
-      "expected_path": "/playbooks/gbp-2026/master-overview.md",
+      "expected_path": "/gbp/business-hours.md",
       "required_facts": [
         "Keep regular opening hours accurate and enter split hours for breaks.",
         "Set Special hours in advance for holidays, events and short temporary changes.",

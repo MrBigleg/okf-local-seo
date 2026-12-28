@@ -35,6 +35,7 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 
 # Google Business Profile (primary sources)
 
+* [Google - Business hours and closures](/references/google-gbp-business-hours.md) - Special hours, More hours and conflicting guidance for exactly seven days.
 * [Google — Manage your local business links](/references/google-gbp-local-business-links.md) - Reversible booking, reservation and ordering provider switches, plus removal at source.
 
 * [Google — Tips to improve your local ranking](/references/google-local-ranking.md) - Relevance, distance and prominence, as Google defines them.
@@ -43,7 +44,7 @@ Primary sources cited across this bundle. Every claim in the concept docs is ver
 * [Google Business Profile APIs — Notification topic ownership](/references/google-gbp-api-notifications.md) - 31 January 2027 delivery cut-off, topic re-verification and cross-project migration.
 * [Google — Manage Google Updates](/references/google-manage-google-updates.md) - Four-day suggested-edit notices, hasGoogleUpdated, diffMask and patch-based handling.
 * [Google — GMB to GBP rename announcement](/references/google-gbp-rename-2021.md) - The 4 November 2021 blog.google post; primary source for the rename.
-* [Google — Guidelines for representing your business on Google](/references/google-gbp-categories-description.md) - Category-selection and business-description content rules.
+* [Google — Guidelines for representing your business on Google](/references/google-gbp-categories-description.md) - Category limit, selection and business description rules.
 * [Google — Manage your service areas](/references/google-gbp-service-areas.md) - SAB vs hybrid address visibility and the 20-service-area limit.
 * [Google — Business name guidelines](/references/google-gbp-business-name-guidelines.md) - The prohibition on repeated bilingual names and script transliterations; single-script name requirement.
 * [Google Business Profile APIs — locations.patch](/references/google-locations-patch.md) - The update-mask-gated PATCH endpoint; no generic revert exists.

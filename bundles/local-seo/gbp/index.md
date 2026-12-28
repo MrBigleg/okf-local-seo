@@ -11,6 +11,7 @@ GBP depth: what the profile is, how each surface works, and the operational play
 # Playbooks
 
 * [Business description](/gbp/business-description.md) - The 750-character description field: rules, a working formula, anti-patterns.
+* [Business hours](/gbp/business-hours.md) - Regular and split opening hours, holidays, service hours and temporary closures.
 * [Reviews on GBP](/gbp/reviews.md) - Response flow, generation workflow, QR codes, and handling problematic reviews.
 * [Google Posts](/gbp/google-posts.md) - Update, Offer and Event posts, with merchant content rules and a multi-location publishing checklist.
 * [Verification](/gbp/verification.md) - The verification methods, how Google assigns them, timing, claiming, service-area cases and the API video hand-off.

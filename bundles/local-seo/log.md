@@ -1,5 +1,10 @@
 # Knowledge Base Update Log
 
+## 2026-12-28
+
+* Cited page 4 of Google’s 2026 playbook for the [category limit](/playbooks/gbp-2026/master-overview.md) and distinguished it from the [category selection guidance](/references/google-gbp-categories-description.md).
+* Added [business hours](/gbp/business-hours.md) and a [source comparison](/references/google-gbp-business-hours.md) for regular, special and service hours. The two Google Help pages give different advice for a closure of exactly seven days.
+
 ## 2026-12-16
 
 * **GBP Notifications API cut-off extended**: Google [announced on 15 December 2026](https://developers.google.com/my-business/content/latest-updates#2026-12-15) that delivery to existing unverified Pub/Sub topics will stop from **31 January 2027**. The previously published cut-off was 15 December 2026. Same-project ownership is enforced for new and updated settings. Updated the [API reference](/references/google-gbp-api-notifications.md), [Profile Shielding](/gbp/profile-shielding.md) and their index entries with the deadline and the account audit, training and client advice. Checked against Google’s developer notices on 16 December.
